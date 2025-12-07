@@ -41,7 +41,17 @@ Abilities will be activated at the beginning of the round.
 
 ### Game Modes
 
+Single Player -> Player battles an NPC until one loses
+
+
 ### Data Persistence
+
+All Characters will be saved to a CSV file
+They will have:
+Name, Type, (Image), Attack1 Name, Attack1 Type, Attack1 Power, Attack1 Stat Type, Attack2 Name, Attack Type, Attack2 Power, Attack2 Stat Type,
+Attack3 Name, Attack Type, Attack3 Power, Attack3 Stat Type, Attack4 Name, Attack Type, Attack4 Power, Attack4 Stat Type,
+
+Wins/Loss stats will be saved and can be copied
 
 ### Resources
 
