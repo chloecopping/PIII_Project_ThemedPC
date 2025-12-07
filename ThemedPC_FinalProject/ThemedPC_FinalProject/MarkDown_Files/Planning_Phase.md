@@ -29,7 +29,7 @@ Run -> Forfeits the match
 
 Rest -> Heals HP but Skips Attack
 
-Attack Damage is based on Attack/S.Attack, [STAB](https://pokemondb.net/type), Type Advantage/Disadvantage
+Attack Damage is based on Attack/S.Attack, [STAB](https://pokemondb.net/type), Type Advantage/Disadvantage (2D Array to find if 1x, 0.5x, 2x)
 
 ### Special Abilities
 
@@ -48,8 +48,20 @@ Single Player -> Player battles an NPC until one loses
 
 All Characters will be saved to a CSV file
 They will have:
-Name, Type, (Image), Attack1 Name, Attack1 Type, Attack1 Power, Attack1 Stat Type, Attack2 Name, Attack Type, Attack2 Power, Attack2 Stat Type,
-Attack3 Name, Attack Type, Attack3 Power, Attack3 Stat Type, Attack4 Name, Attack Type, Attack4 Power, Attack4 Stat Type,
+
+Name, Type, (Image),
+
+Attack1 Name, Attack1 Type, Attack1 Power, Attack1 Stat Type,
+
+Attack2 Name, Attack Type, Attack2 Power, Attack2 Stat Type,
+
+Attack3 Name, Attack Type, Attack3 Power, Attack3 Stat Type,
+
+Attack4 Name, Attack Type, Attack4 Power, Attack4 Stat Type,
+
+Attack Stat, S.Attack Stat, Defense Stat, S.Defense Stat, HP
+
+(To Make the Player not too overpowered, they can't have a TOTAL base stat higher than the Pokemon God: [Arceus](https://pokemondb.net/pokedex/arceus))
 
 Wins/Loss stats will be saved and can be copied
 
@@ -58,3 +70,5 @@ Wins/Loss stats will be saved and can be copied
 https://pokemondb.net/type
 
 https://pokemondb.net/pokedex/all
+
+https://pokemondb.net/pokedex/arceus
