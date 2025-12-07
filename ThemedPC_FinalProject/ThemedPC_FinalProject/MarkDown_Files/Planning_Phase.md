@@ -1,5 +1,11 @@
 # Battle Arena Game - Pokémon
 
+
+## Explanation
+The goal is to develop a turn based battle game starting with PvC (Player vs Computer).
+The Player can select a Pokémon or add/modify/delete them.
+Each Pokémon takes turns fighting until one loses all it's HP
+
 ## Functionality
 
 ### Characters/Pokémon
@@ -32,7 +38,6 @@ Abilities can boost/debuff one of 4 Stats (Total of 8 for each scenario,
 (Defense, Attack, Special Defense, Special Attack).
 HP Will have no debuffs/boosts, ** Speed will have no affect as it's turned base, not same time.
 Abilities will be activated at the beginning of the round.
-
 
 ### Game Modes
 
