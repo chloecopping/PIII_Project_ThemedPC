@@ -21,10 +21,10 @@ will be able to choose wich pokemon they would like to use to battle in that lis
 
 ### Management Window
 
-From the character selection window a double click on a charcter acts as modify, it will bring you to a pop up window
-to manage characters and reinput values or delete the pokemon entirely. On character slction there is a add button where you will
-be redirected t the previously mentined pop up window where you can input new values for a pokemon. In that pop up window,
-there is a sav button where you can save your changes after each use to the data file.
+In the the character selection window a double click on a character acts as modify, it will bring you to a pop up window
+to manage characters and reinput values or delete the pokemon entirely. On character selection there is a add button where you will
+be redirected to the previously mentioned pop up window where you can input new values for a pokemon. In that pop up window,
+there is a save button where you can save your changes after each use to the data file.
 
 ### Battle System
 
