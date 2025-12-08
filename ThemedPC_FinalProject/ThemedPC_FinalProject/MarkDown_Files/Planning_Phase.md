@@ -15,10 +15,14 @@ There are a total of 18 types.
 Each type can either be super effective, not very effective, or not effective at all to each other.
 Each pokémon has a sprite (pixel image), name, [pokédex](https://pokemondb.net/pokedex/all) entry (description of a characteristic either physical/mental)
 
-To Do For Chloe
+Each pokemon image in the character selection windo will be a button and have predefined values (name, type, image url, etc). The user 
+will be able to choose wich pokemon they would like to use to battle in that list.
+
 
 ### Management Window
-To Do For Chloe
+
+
+
 ### Battle System
 
 Each Turn a player will Select either Attack/Run/Rest
