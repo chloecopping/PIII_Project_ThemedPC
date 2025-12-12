@@ -10,7 +10,8 @@
         SizeToContent="Height" >
 
     <StackPanel Background="#00B7C7">
-        
+
+        <Button Content="Play" Width="100" Height="40" />
     </StackPanel>
 
 </Window>
