@@ -12,7 +12,7 @@
     <StackPanel Background="#00B7C7">
        <Image Source="/Images/Logo.png" Height="150" Width="368"/>
         <Image Source="/Images/StarterPokemon.png" Height="169" Width="630"/>
-        <Button Content="Play" Width="100" Height="40" />
+        <Button Content="Play" Width="100" Height="40" Click="Btn_PlayClicked" />
     </StackPanel>
 
 </Window>

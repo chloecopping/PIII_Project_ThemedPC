@@ -20,5 +20,10 @@ namespace ThemedPC_FinalProject
         {
             InitializeComponent();
         }
+
+        private void Btn_PlayClicked(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
