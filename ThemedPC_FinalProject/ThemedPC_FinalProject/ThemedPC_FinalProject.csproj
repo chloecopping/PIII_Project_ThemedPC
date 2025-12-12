@@ -8,4 +8,14 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="Images\Logo.png" />
+    <None Remove="Images\StarterPokemon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Logo.png" />
+    <Resource Include="Images\StarterPokemon.png" />
+  </ItemGroup>
+
 </Project>
