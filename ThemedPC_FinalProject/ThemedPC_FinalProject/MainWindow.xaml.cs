@@ -23,7 +23,9 @@ namespace ThemedPC_FinalProject
 
         private void Btn_PlayClicked(object sender, RoutedEventArgs e)
         {
-
+            CharacterSelectionWindow characterSelectionWindow = new CharacterSelectionWindow();
+            characterSelectionWindow.Show();
+            characterSelectionWindow.Close();
         }
     }
 }

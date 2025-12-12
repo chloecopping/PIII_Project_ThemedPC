@@ -15,11 +15,11 @@ using System.Windows.Shapes;
 namespace ThemedPC_FinalProject
 {
     /// <summary>
-    /// Interaction logic for CharacterSelectionWindowxaml.xaml
+    /// Interaction logic for CharacterSelectionWindow.xaml
     /// </summary>
-    public partial class CharacterSelectionWindowxaml : Window
+    public partial class CharacterSelectionWindow : Window
     {
-        public CharacterSelectionWindowxaml()
+        public CharacterSelectionWindow()
         {
             InitializeComponent();
         }
