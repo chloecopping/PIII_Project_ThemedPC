@@ -8,7 +8,9 @@
         Title="Play Screen Window" Height="400" Width="800"
         WindowStartupLocation="CenterScreen"
         SizeToContent="Height" >
-    <Grid>
 
-    </Grid>
+    <StackPanel Background="#00B7C7">
+        
+    </StackPanel>
+
 </Window>
