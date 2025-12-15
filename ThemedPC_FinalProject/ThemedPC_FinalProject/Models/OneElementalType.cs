@@ -36,5 +36,21 @@ namespace ThemedPC_FinalProject.Models
 
         private const int TYPE_COUNT = 18;
         #endregion
+        #region Properties & Methods
+        /// <summary>
+        /// Property for a Pokemon's Elemental Type
+        /// </summary>
+        public virtual PokemonType Type
+        {
+            get 
+            {
+                return _type; 
+            }
+            private set 
+            {
+                _type = value; 
+            }
+        }
+        #endregion
     }
 }
