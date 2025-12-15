@@ -51,6 +51,9 @@ namespace ThemedPC_FinalProject.Models
                 _type = value; 
             }
         }
+        /// <summary>
+        /// Get Only AdvantageChart
+        /// </summary>
         public static double[,] AdvantageChart
         {
             get
