@@ -8,5 +8,11 @@ namespace ThemedPC_FinalProject.Models
 {
     internal class Attack
     {
+        #region DataFields
+        private string _name;
+        private PokemonType _type;
+        private double _power;
+        private string _statType;
+        #endregion
     }
 }
