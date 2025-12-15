@@ -8,18 +8,20 @@
         Title="Character Screen Window" Height="400" Width="800"
         WindowStartupLocation="CenterScreen"
         SizeToContent="Height" >
-    <Grid Margin="10" x:Name="grdMainGrid">
+    <StackPanel>
         <Button Content="Add" Margin="2"/>
-        <Button Content="Load" Margin="2"/>
-
-
+        <Button Content="Load"/>
+    <Grid Margin="10" x:Name="grdMainGrid">
         <Grid.RowDefinitions>
+            <RowDefinition Height="auto" MinHeight="2"/>
             <RowDefinition Height="auto" MinHeight="0"/>
-            <RowDefinition Height="auto" MinHeight="0"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="38*"/>
+            <RowDefinition Height="71*"/>
+            <RowDefinition Height="231*"/>
         </Grid.RowDefinitions>
 
         <Grid.ColumnDefinitions>
@@ -31,7 +33,6 @@
             <ColumnDefinition Width="auto"/>
 
         </Grid.ColumnDefinitions>
-
-
-    </Grid>
+        </Grid>
+    </StackPanel>
 </Window>
