@@ -10,7 +10,8 @@
         private double _physicalDefenseStat;
         private double _specialDefenseStat;
         private TwoElementalType _pokemonType;
-        private string _image;
+        private string _imageFront;
+        private string _imageBack;
         private string _description;
         // Create Array of Attacks (class)
         #endregion
@@ -85,6 +86,10 @@
         public void TakeDamage()
         {
             // Implement when Attack class is created
+        }
+        public string CSVData
+        {
+            get { return $"{Name}, {HP}, {}"}
         }
         #endregion
         #region Constructor
