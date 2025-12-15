@@ -29,5 +29,8 @@ namespace ThemedPC_FinalProject.Models
     }
     internal class OneElementalType
     {
+        #region Data Fields & Constants
+
+        #endregion
     }
 }
