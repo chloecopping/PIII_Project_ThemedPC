@@ -83,6 +83,17 @@
                 _specialDefenseStat = value;
             }
         }
+        public string ImageFront
+        {
+            get
+            {
+                return _imageFront;
+            }
+            set
+            {
+                _imageFront = value;
+            }
+        }
         public void TakeDamage()
         {
             // Implement when Attack class is created
