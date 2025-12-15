@@ -1,34 +1,39 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ThemedPC_FinalProject.Models
+﻿namespace ThemedPC_FinalProject.Models
 {
     internal class Pokemon
     {
         #region Data Fields & Constants
         private string _name;
-        private string _hp;
-        private string _physcialAttackStat;
-        private string _speciallAttackStat;
-        private string _physcialDefenseStat;
-        private string _specialDefenseStat;
+        private double _hp;
+        private double _physcialAttackStat;
+        private double _speciallAttackStat;
+        private double _physcialDefenseStat;
+        private double _specialDefenseStat;
         // Create Array of Attacks (class)
         #endregion
         #region Properties & Methods
         public string Name
-        { 
-            get 
-            { 
-                return _name; 
-            } 
-            set 
-            { 
-                _name = value; 
-            } 
+        {
+            get
+            {
+                return _name;
+            }
+            set
+            {
+                _name = value;
+            }
         }
-        #endregion
+        public double HP
+        {
+            get
+            {
+                return _hp;
+            }
+            set
+            {
+                _hp = value;
+            }
+            #endregion
+        }
     }
 }
