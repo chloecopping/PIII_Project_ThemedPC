@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -87,7 +88,37 @@ namespace ThemedPC_FinalProject.Models
             return AdvantageChart[(int)attackType,(int)Type];
             // Example if the attack if Fire and the opponent is Grass, it returns 2 for 2x damage
         }
+        /// <summary>
+        /// Populates the AdvantageChart Array
+        /// </summary>
+        /// <exception cref="Exception"></exception>
+        public void PopulateAdvantageArray()
+        {
+            const int ROW = 0;
+            const int COLUMN = 1;
 
+            StreamReader reader = null;
+            if (File.Exists(_charData))
+            {
+                try
+                {
+                    reader = new StreamReader(_charData);
+                    string page = reader.ReadToEnd();
+                    string[] advantages = page.Split(',');
+                    for (int i = 0; i < AdvantageChart.GetLength(ROW); i++)
+                    {
+                        for (int j = 0; j < AdvantageChart.GetLength(COLUMN); j++)
+                        {
+                            AdvantageChart[i, j] = double.Parse(advantages[j]);
+                        }
+                    }
+                }
+                catch (Exception e)
+                {
+                    throw new Exception("Error");
+                }
+            }
+        }
         #endregion
     }
 }
