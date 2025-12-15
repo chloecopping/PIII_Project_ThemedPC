@@ -61,6 +61,10 @@ namespace ThemedPC_FinalProject.Models
             {
                 return _advantageChart;
             }
+            private set
+            {
+                _advantageChart = value;
+            }
         }
         /// <summary>
         /// Checks if the Pokemon has a same Attack Type Bonus
@@ -118,6 +122,13 @@ namespace ThemedPC_FinalProject.Models
                     throw new Exception("Error");
                 }
             }
+        }
+        #endregion
+        #region Constructor
+        public OneElementalType(PokemonType type)
+        {
+            Type = type;
+            AdvantageChart = new double[TYPE_COUNT, TYPE_COUNT];
         }
         #endregion
     }
