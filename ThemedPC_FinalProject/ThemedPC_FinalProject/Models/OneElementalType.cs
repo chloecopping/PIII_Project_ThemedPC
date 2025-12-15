@@ -51,6 +51,13 @@ namespace ThemedPC_FinalProject.Models
                 _type = value; 
             }
         }
+        public static double[,] AdvantageChart
+        {
+            get
+            {
+                return _advantageChart;
+            }
+        }
         #endregion
     }
 }
