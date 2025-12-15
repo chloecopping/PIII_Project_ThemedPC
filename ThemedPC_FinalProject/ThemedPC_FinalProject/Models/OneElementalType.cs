@@ -96,7 +96,7 @@ namespace ThemedPC_FinalProject.Models
         /// Populates the AdvantageChart Array
         /// </summary>
         /// <exception cref="Exception"></exception>
-        public void PopulateAdvantageArray()
+        private void PopulateAdvantageArray()
         {
             const int ROW = 0;
             const int COLUMN = 1;
@@ -129,6 +129,7 @@ namespace ThemedPC_FinalProject.Models
         {
             Type = type;
             AdvantageChart = new double[TYPE_COUNT, TYPE_COUNT];
+            PopulateAdvantageArray();
         }
         #endregion
     }
