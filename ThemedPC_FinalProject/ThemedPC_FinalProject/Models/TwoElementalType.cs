@@ -12,5 +12,8 @@ namespace ThemedPC_FinalProject.Models
         #region Data Fields & Constants
         private PokemonType _Type;
         #endregion
+        #region Properties & Methods
+        public override PokemonType Type => base.Type;
+        #endregion
     }
 }
