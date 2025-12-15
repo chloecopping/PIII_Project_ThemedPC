@@ -8,9 +8,23 @@
         Title="Character Screen Window" Height="400" Width="800"
         WindowStartupLocation="CenterScreen"
         SizeToContent="Height" >
-    <StackPanel Background="#00B7C7">
-        <Image Source="/Images/Logo.png" Height="150"/>
-        <Image Source="/Images/StarterPokemon.png" Height="169"/>
-        <Button Content="Play" Width="100" Height="40"/>
-    </StackPanel>
+    <Grid Margin="10" x:Name="grdMainGrid">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto" MinHeight="0"/>
+            <RowDefinition Height="auto" MinHeight="0"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+        </Grid.ColumnDefinitions>
+    </Grid>
 </Window>
