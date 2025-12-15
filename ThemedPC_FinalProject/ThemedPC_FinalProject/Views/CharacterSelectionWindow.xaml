@@ -8,7 +8,9 @@
         Title="Character Screen Window" Height="400" Width="800"
         WindowStartupLocation="CenterScreen"
         SizeToContent="Height" >
-    <Grid>
-        
-    </Grid>
+    <StackPanel Background="#00B7C7">
+        <Image Source="/Images/Logo.png" Height="150"/>
+        <Image Source="/Images/StarterPokemon.png" Height="169"/>
+        <Button Content="Play" Width="100" Height="40"/>
+    </StackPanel>
 </Window>
