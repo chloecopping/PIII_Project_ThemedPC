@@ -30,7 +30,9 @@ namespace ThemedPC_FinalProject.Models
     internal class OneElementalType
     {
         #region Data Fields & Constants
-
+        private PokemonType _type;
+        private static double[,] _advantageChart;
+        private string _charData = "./AppData/AdvantageChart.csv";
         #endregion
     }
 }
