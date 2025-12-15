@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ThemedPC_FinalProject.Models
+{
+    internal class Attack
+    {
+        #region DataFields
+        private string _name;
+        private PokemonType _type = PokemonType.Normal;
+        private double _power;
+        private string _statType;
+        #endregion
+    }
+}

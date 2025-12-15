@@ -5,10 +5,13 @@
         #region Data Fields & Constants
         private string _name;
         private double _hp;
-        private double _physcialAttackStat;
+        private double _physicalAttackStat;
         private double _specialAttackStat;
-        private double _physcialDefenseStat;
+        private double _physicalDefenseStat;
         private double _specialDefenseStat;
+        private TwoElementalType _pokemonType;
+        private string _image;
+        private string _description;
         // Create Array of Attacks (class)
         #endregion
         #region Properties & Methods
@@ -34,15 +37,15 @@
                 _hp = value;
             }
         }
-        public double PhyscialAttackStat
+        public double PhysicalAttackStat
         {
             get
             {
-                return _physcialAttackStat;
+                return _physicalAttackStat;
             }
             set
             {
-                _physcialAttackStat = value;
+                _physicalAttackStat = value;
             }
         }
         public double SpecialAttackStat
@@ -56,15 +59,15 @@
                 _specialAttackStat = value;
             }
         }
-        public double PhyscialDefenseStat
+        public double PhysicalDefenseStat
         {
             get
             {
-                return _physcialDefenseStat;
+                return _physicalDefenseStat;
             }
             set
             {
-                _physcialDefenseStat = value;
+                _physicalDefenseStat = value;
             }
 
         }
@@ -82,6 +85,18 @@
         public void TakeDamage()
         {
             // Implement when Attack class is created
+        }
+        #endregion
+        #region Constructor
+        public Pokemon(TwoElementalType type, string name, double pAttack, double sAttack, double pDefense, double sDefense)
+        {
+            _pokemonType = type;
+            Name = name;
+            PhysicalAttackStat = pAttack;
+            SpecialAttackStat = sAttack;
+            PhysicalDefenseStat = pDefense;
+            SpecialDefenseStat = sDefense;
+
         }
         #endregion
 
