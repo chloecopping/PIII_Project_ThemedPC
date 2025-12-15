@@ -9,7 +9,7 @@
         private double _specialAttackStat;
         private double _physicalDefenseStat;
         private double _specialDefenseStat;
-        private TwoElementalType _pokemonType;
+        private OneElementalType _pokemonType;
         private string _imageFront;
         private string _imageBack;
         private string _description;
@@ -94,13 +94,75 @@
                 _imageFront = value;
             }
         }
+        public string ImageBack
+        {
+            get
+            {
+                return _imageBack;
+            }
+            set
+            {
+                _imageBack = value;
+            }
+        }
+        public string Description
+        {
+            get
+            {
+                return _description;
+            }
+            set
+            {
+                _description = value;
+            }
+        }
         public void TakeDamage()
         {
             // Implement when Attack class is created
         }
         public string CSVData
         {
-            get { return $"{Name}, {HP}, {}"}
+            get 
+            {
+                return $"{Name}, {HP}, {ImageFront}"; 
+            }
+            set
+            {
+                const int NAME = 0, TYPE1 = 1, TYPE2 = 2, IMAGEFRONT = 3, IMAGEBACK = 4, HP = 5, PATTACK = 6, PDEFENSE = 7, SATTACK = 8, SDEFENSE = 9, DESCRIPTION = 10;
+
+                try
+                {
+                    string[] pokemonInfo = value.Split(",");
+                    Name = pokemonInfo[NAME];
+                    if (pokemonInfo[TYPE2] == "None")
+                    {
+                        PokemonType primaryType = new PokemonType();
+                        primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
+                        _pokemonType = new OneElementalType(primaryType);
+                    }
+                    else
+                    {
+                        PokemonType primaryType = new PokemonType();
+                        PokemonType secondaryType = new PokemonType();
+                        primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
+                        secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
+                        _pokemonType = new TwoElementalType(primaryType, secondaryType);
+                    }
+                    ImageFront = pokemonInfo[IMAGEFRONT];
+                    ImageBack = pokemonInfo[IMAGEBACK];
+                    this.HP = double.Parse(pokemonInfo[HP]);
+                    PhysicalAttackStat = double.Parse(pokemonInfo[PATTACK]);
+                    SpecialAttackStat = double.Parse(pokemonInfo[SATTACK]);
+                    PhysicalDefenseStat = double.Parse(pokemonInfo[PDEFENSE]);
+                    SpecialDefenseStat = double.Parse(pokemonInfo[SDEFENSE]);
+                    Description = pokemonInfo[DESCRIPTION];
+
+                }
+                catch (Exception e)
+                {
+                    throw new ArgumentException($"CSV Visitor Data is invalid\n{e.Message}");
+                }
+            }
         }
         #endregion
         #region Constructor
