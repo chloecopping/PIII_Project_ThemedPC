@@ -19,6 +19,10 @@ namespace ThemedPC_FinalProject.Models
             {
                 return _Type;
             }
+            set
+            {
+                _Type = value;
+            }
         }
         public override double STAB(PokemonType attackType)
         {
@@ -34,6 +38,12 @@ namespace ThemedPC_FinalProject.Models
         public override double TypeAdvantage(PokemonType attackType)
         {
             return base.TypeAdvantage(attackType) * AdvantageChart[(int)attackType, (int)Type];
+        }
+        #endregion
+        #region Constructor
+        public TwoElementalType(PokemonType primaryType, PokemonType secondaryType) : base(primaryType)
+        {
+            Type = secondaryType;
         }
         #endregion
     }

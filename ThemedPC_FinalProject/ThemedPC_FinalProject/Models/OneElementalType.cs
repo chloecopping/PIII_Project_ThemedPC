@@ -47,7 +47,7 @@ namespace ThemedPC_FinalProject.Models
             {
                 return _type; 
             }
-            private set 
+            set 
             {
                 _type = value; 
             }
