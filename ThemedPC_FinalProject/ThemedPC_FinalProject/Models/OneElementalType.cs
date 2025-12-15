@@ -61,6 +61,22 @@ namespace ThemedPC_FinalProject.Models
                 return _advantageChart;
             }
         }
+        /// <summary>
+        /// Checks if the Pokemon has a same Attack Type Bonus
+        /// </summary>
+        /// <param name="attackType"></param>
+        /// <returns>double</returns>
+        public virtual double STAB(PokemonType attackType)
+        {
+            const double REUGULAR_ATTACK = 1;
+            const double BONUS_ATTACK = 1.5;
+
+            if (attackType == this.Type)
+            {
+                return BONUS_ATTACK;
+            }
+            return REUGULAR_ATTACK;
+        }
         #endregion
     }
 }
