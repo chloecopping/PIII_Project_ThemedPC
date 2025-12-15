@@ -33,7 +33,19 @@
             {
                 _hp = value;
             }
-            #endregion
         }
+        public double PhyscialAttackStat
+        {
+            get
+            {
+                return _physcialAttackStat;
+            }
+            set
+            {
+                _physcialAttackStat = value;
+            }
+        }
+                        #endregion
+
     }
 }
