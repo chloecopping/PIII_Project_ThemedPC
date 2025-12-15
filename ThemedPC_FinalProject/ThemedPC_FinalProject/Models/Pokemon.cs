@@ -6,7 +6,7 @@
         private string _name;
         private double _hp;
         private double _physcialAttackStat;
-        private double _speciallAttackStat;
+        private double _specialAttackStat;
         private double _physcialDefenseStat;
         private double _specialDefenseStat;
         // Create Array of Attacks (class)
@@ -45,7 +45,18 @@
                 _physcialAttackStat = value;
             }
         }
-                        #endregion
+        public double SpecialAttackStat
+        {
+            get
+            {
+                return _specialAttackStat;
+            }
+            set
+            {
+                _specialAttackStat = value;
+            }
+        }
+        #endregion
 
     }
 }
