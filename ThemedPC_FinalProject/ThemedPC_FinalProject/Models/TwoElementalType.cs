@@ -31,6 +31,10 @@ namespace ThemedPC_FinalProject.Models
             }
             return REGULAR_ATTACK; //returns 1
         }
+        public override double TypeAdvantage(PokemonType attackType)
+        {
+            return base.TypeAdvantage(attackType) * AdvantageChart[(int)attackType, (int)Type];
+        }
         #endregion
     }
 }
