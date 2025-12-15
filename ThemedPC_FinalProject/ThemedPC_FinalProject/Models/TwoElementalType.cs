@@ -20,6 +20,17 @@ namespace ThemedPC_FinalProject.Models
                 return _Type;
             }
         }
+        public override double STAB(PokemonType attackType)
+        {
+            const double REGULAR_ATTACK = 1;
+            const double BONUS_ATTACK = 1.5;
+
+            if (attackType == this.Type || attackType == base.Type)
+            {
+                return BONUS_ATTACK; //returns 1.5
+            }
+            return REGULAR_ATTACK; //returns 1
+        }
         #endregion
     }
 }
