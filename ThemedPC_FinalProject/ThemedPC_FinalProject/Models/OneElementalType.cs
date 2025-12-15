@@ -77,6 +77,17 @@ namespace ThemedPC_FinalProject.Models
             }
             return REUGULAR_ATTACK;
         }
+        /// <summary>
+        /// Checks if the opposing Pokemon is weak against an attack
+        /// </summary>
+        /// <param name="attackType"></param>
+        /// <returns>double</returns>
+        public virtual double TypeAdvantage(PokemonType attackType)
+        {
+            return AdvantageChart[(int)attackType,(int)Type];
+            // Example if the attack if Fire and the opponent is Grass, it returns 2 for 2x damage
+        }
+
         #endregion
     }
 }
