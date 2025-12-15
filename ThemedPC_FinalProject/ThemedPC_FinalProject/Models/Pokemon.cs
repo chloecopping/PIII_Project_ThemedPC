@@ -56,6 +56,18 @@
                 _specialAttackStat = value;
             }
         }
+        public double PhyscialDefenseStat
+        {
+            get
+            {
+                return _physcialDefenseStat;
+            }
+            set
+            {
+                _physcialDefenseStat = value;
+            }
+
+        }
         #endregion
 
     }
