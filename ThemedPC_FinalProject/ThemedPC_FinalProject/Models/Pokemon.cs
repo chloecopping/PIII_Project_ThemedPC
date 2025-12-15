@@ -17,5 +17,18 @@ namespace ThemedPC_FinalProject.Models
         private string _specialDefenseStat;
         // Create Array of Attacks (class)
         #endregion
+        #region Properties & Methods
+        public string Name
+        { 
+            get 
+            { 
+                return _name; 
+            } 
+            set 
+            { 
+                _name = value; 
+            } 
+        }
+        #endregion
     }
 }
