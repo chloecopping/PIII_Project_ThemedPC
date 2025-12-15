@@ -13,7 +13,13 @@ namespace ThemedPC_FinalProject.Models
         private PokemonType _Type;
         #endregion
         #region Properties & Methods
-        public override PokemonType Type => base.Type;
+        public override PokemonType Type
+        {
+            get
+            {
+                return _Type;
+            }
+        }
         #endregion
     }
 }
