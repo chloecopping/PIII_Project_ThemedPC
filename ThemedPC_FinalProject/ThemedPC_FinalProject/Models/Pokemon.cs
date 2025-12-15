@@ -68,6 +68,17 @@
             }
 
         }
+        public double SpecialDefenseStat
+        {
+            get
+            {
+                return _specialDefenseStat;
+            }
+            set
+            {
+                _specialDefenseStat = value;
+            }
+        }
         #endregion
 
     }
