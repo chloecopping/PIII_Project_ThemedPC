@@ -33,6 +33,8 @@ namespace ThemedPC_FinalProject.Models
         private PokemonType _type;
         private static double[,] _advantageChart;
         private string _charData = "./AppData/AdvantageChart.csv";
+
+        private const int TYPE_COUNT = 18;
         #endregion
     }
 }
