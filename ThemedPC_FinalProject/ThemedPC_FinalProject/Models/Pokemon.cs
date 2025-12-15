@@ -79,6 +79,10 @@
                 _specialDefenseStat = value;
             }
         }
+        public void TakeDamage()
+        {
+            // Implement when Attack class is created
+        }
         #endregion
 
     }
