@@ -13,17 +13,19 @@
         <Grid.RowDefinitions>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
 
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Button Content="Add" Margin="150 150 0 20" Height="25" Width="40" Grid.Row="0" Grid.Column="0"/>
-        <Button Content="Load" Margin="150 0 0 0" Height="25" Width="40" Grid.Row="0"/>
+        <Button Content="Add" Margin="10 150 0 20" Height="25" Width="40" Grid.Row="0" Grid.Column="0"/>
+        <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0"/>
 
-        <Grid Grid.Column="1" Margin="150 0 0 0">
+        <Grid Grid.Column="1" Margin="100 0 0 0">
             <Grid.RowDefinitions>
                 <RowDefinition Height="auto"/>
                 <RowDefinition Height="auto"/>
@@ -37,6 +39,7 @@
                 <ColumnDefinition Width="auto"/>
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
+
 
             <Button Content="Pokemon" Height="90" Width="90" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Right"/>
             <Button Content="Pokemon" Height="90" Width="90" Grid.Column="1" Grid.Row="0"/>
@@ -60,5 +63,28 @@
             <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="3" Grid.Row="3"/>
 
         </Grid>
+
+        <ListBox Grid.Column="3" Width="200">
+
+            <ListBox.ContextMenu>
+                <ContextMenu>
+                    <MenuItem Header="Copy Pokemon"/>
+                </ContextMenu>
+            </ListBox.ContextMenu>
+            <DataTemplate>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Content="Name" Grid.Column="2"/>
+                    <Label Content="{Binding Attacks}" Grid.Column="4"/>
+                </Grid>
+            </DataTemplate>
+        </ListBox>
     </Grid>
 </Window>
