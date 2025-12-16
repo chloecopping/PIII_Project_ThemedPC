@@ -28,6 +28,9 @@
     <None Update="AppData\Pokemon.csv">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="MarkDown_Files\ProjectReport.md">
+      <Generator>MSBuild:Compile</Generator>
+    </None>
   </ItemGroup>
 
 </Project>
