@@ -13,6 +13,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
+using ThemedPC_FinalProject.Views;
 
 namespace ThemedPC_FinalProject
 {
@@ -26,5 +27,12 @@ namespace ThemedPC_FinalProject
             InitializeComponent();
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
+
+        private void btn_LoadClicked(object sender, RoutedEventArgs e)
+        {
+           Battle battleWindow = new Battle();
+           battleWindow.Show();
+
+        }
     }
 }

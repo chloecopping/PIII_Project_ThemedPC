@@ -23,7 +23,7 @@
         </Grid.ColumnDefinitions>
 
         <Button Content="Add" Margin="10 150 0 20" Height="25" Width="40" Grid.Row="0" Grid.Column="0"/>
-        <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0"/>
+        <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0" Click="btn_LoadClicked"/>
 
         <Grid Grid.Column="1" Margin="100 0 0 0">
             <Grid.RowDefinitions>
