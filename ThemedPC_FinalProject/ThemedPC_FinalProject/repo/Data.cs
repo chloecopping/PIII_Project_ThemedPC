@@ -13,6 +13,7 @@ namespace ThemedPC_FinalProject.repo
         private static string _pokemonFile = "./AppData/Pokemon.csv";
         public static List<Pokemon> SeedPokemon()
         {
+            List<Pokemon> everyPokemon = new List<Pokemon>();
             if (File.Exists(_pokemonFile))
             {
                 try
@@ -21,14 +22,15 @@ namespace ThemedPC_FinalProject.repo
 
                     foreach (string pokemon in allPokemon) 
                     {
-
+                        everyPokemon.Add(new Pokemon { CSVData = pokemon });
                     }
                 }
                 catch (Exception ex)
                 {
 
                 }
-            }    
+            } 
+            return everyPokemon;
         }
     }
 }

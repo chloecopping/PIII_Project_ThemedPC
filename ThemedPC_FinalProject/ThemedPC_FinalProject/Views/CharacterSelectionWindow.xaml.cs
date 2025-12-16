@@ -26,5 +26,15 @@ namespace ThemedPC_FinalProject
             InitializeComponent();
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
+
+        private void Btn_ClickSnorlax(object sender, RoutedEventArgs e)
+        {
+
+        }
+        private Pokemon GetPokemonObject()
+        {
+
+        }
+
     }
 }
