@@ -13,6 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using ThemedPC_FinalProject.Views;
 using ThemedPC_FinalProject.repo;
+using ThemedPC_FinalProject.Models;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -21,17 +22,20 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class Battle : Window
     {
-        public Battle()
+        public Battle(Pokemon p1, Pokemon p2)
         {
             InitializeComponent();
         }
 
-        private void GetData()
-        {
-            // TODO  IMPLEMENT SeedPokemon
-            // return string for image, but make 
-            // more methods to return attack damage and etc
-        }
+        //private void GetData()
+        //{
+        //    // TODO  IMPLEMENT SeedPokemon
+        //    // return string for image, but make 
+        //    // more methods to return attack damage and etc
+        //    List<Pokemon> pokemons = new List<Pokemon>();
+
+        //    pokemons = repo.Data.SeedPokemon();
+        //}
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
         {
