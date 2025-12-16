@@ -17,9 +17,9 @@ namespace ThemedPC_FinalProject.repo
             {
                 try
                 {
-                    string[] allpokemon = File.ReadAllLines(_pokemonFile);
+                    string[] allPokemon = File.ReadAllLines(_pokemonFile);
 
-                    foreach (string pokemon in allpokemon) 
+                    foreach (string pokemon in allPokemon) 
                     {
 
                     }

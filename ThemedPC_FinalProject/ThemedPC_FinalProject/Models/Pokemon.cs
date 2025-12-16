@@ -116,12 +116,12 @@
                 _description = value;
             }
         }
-        public double TakeDamage(Attack attack)
+        public double DealDamage(Attack attack)
         {
             if (attack.StatType == "SpecialAttack")
-                return SpecialDefenseStat - (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power);
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - SpecialDefenseStat;
             else
-                return PhysicalDefenseStat - (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power);
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - PhysicalDefenseStat;
         }
         public string CSVData
         {
@@ -153,7 +153,7 @@
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
-                    this.HP = double.Parse(pokemonInfo[HP]);
+                    this.HP = int.Parse(pokemonInfo[HP]);
                     PhysicalAttackStat = double.Parse(pokemonInfo[PATTACK]);
                     SpecialAttackStat = double.Parse(pokemonInfo[SATTACK]);
                     PhysicalDefenseStat = double.Parse(pokemonInfo[PDEFENSE]);
