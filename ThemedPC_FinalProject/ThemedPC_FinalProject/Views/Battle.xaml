@@ -39,16 +39,28 @@
 
 
 
-            <Grid Grid.Column="2" Grid.Row="1">
+            <ListBox Grid.Column="3" Height="150">
 
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="*"/>
-                </Grid.ColumnDefinitions>
+                <ListBox.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="Copy Pokemon"/>
+                    </ContextMenu>
+                </ListBox.ContextMenu>
+                <DataTemplate>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
 
-                
-            </Grid>
+                        <Label Content="Name" Grid.Column="2"/>
+                        <Label Content="{Binding Attacks}" Grid.Column="4"/>
+                    </Grid>
+                </DataTemplate>
+            </ListBox>
         </Grid>
     </Grid>
 </Window>
