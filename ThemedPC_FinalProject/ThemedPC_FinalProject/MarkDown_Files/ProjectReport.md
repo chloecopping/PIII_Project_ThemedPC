@@ -19,7 +19,28 @@ pokemon but you must remeber to save it.
 
 ### Development Approach
 
+1. The best way to understand a Pokemon battle simulator was to research how the games work and adjusting it to our level.
+
+2. Figuring out how a pokemon's attack would cause damage and how typing would influence the outcome
+
+3. Creating the Diagrams of what the basics of a pokemon would be
+
+4. Writing from the design and modyfing it if there were conflicts
+
+5. run after each major implementation
+
 ### OOP Design
+
+Pokemon Class:
+this is the main class used, it stores all the information of a pokemon
+It's used as the player and AI will simulate being these creatures and battling
+
+One/TwoElementalTypes plays the role as the class that determines what Element the pokemon has
+for example Pikachu is an electric type, it serves as the math to determine how powerful attacks are
+
+Attack stores the power and damage an attack can do based off its typing and the opponent
+
+Stats stores the players Wins/Losses
 
 ### Contributions 
 
