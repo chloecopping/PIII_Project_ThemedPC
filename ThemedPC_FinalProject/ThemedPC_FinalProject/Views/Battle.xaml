@@ -40,7 +40,7 @@
                 
                 <Button Content="Attack" Grid.Column="0" Height="40" Width="70"/>
                 <Button Content="Rest" Grid.Column="1" Height="40" Width="70"/>
-                <Button Content="Run" Grid.Column="2" Height="40" Width="70"/>
+                <Button Content="Run" Grid.Column="2" Height="40" Width="70" Click="btn_RunClicked"/>
 
                 <Image x:Name="GetImagePath"  Grid.Column="1" Grid.Row="1" Width="200" Height="110"/>
 

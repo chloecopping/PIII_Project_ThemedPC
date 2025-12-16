@@ -11,6 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using ThemedPC_FinalProject.Views
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -22,6 +23,12 @@ namespace ThemedPC_FinalProject.Views
         public Battle()
         {
             InitializeComponent();
+        }
+
+        private void btn_RunClicked(object sender, RoutedEventArgs e)
+        {
+            Winner winnerWindow = new Winner();
+            winnerWindow.Show();
         }
     }
 }
