@@ -29,6 +29,8 @@ namespace ThemedPC_FinalProject.Views
         private void GetData()
         {
             // TODO  IMPLEMENT SeedPokemon
+            // return string for image, but make 
+            // more methods to return attack damage and etc
         }
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
