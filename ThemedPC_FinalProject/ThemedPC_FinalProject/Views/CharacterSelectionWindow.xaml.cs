@@ -33,22 +33,22 @@ namespace ThemedPC_FinalProject
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
 
-        public Pokemon ComputerPlayer()
-        {
-            // williams random pokemon
-        }
+        //public Pokemon ComputerPlayer()
+        //{
+        //    // williams random pokemon
+        //}
         private void Btn_ClickSnorlax(object sender, RoutedEventArgs e)
         {
             const int Index = 0;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Btn_LoadClicked(object sender, RoutedEventArgs e)
-        {
-            Battle battleWindow = new Battle();
-            battleWindow.Show();
+        //private void Btn_LoadClicked(object sender, RoutedEventArgs e)
+        //{
+        //    Battle battleWindow = new Battle();
+        //    battleWindow.Show();
 
-        }
+        //}
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
