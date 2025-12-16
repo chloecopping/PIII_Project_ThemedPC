@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ThemedPC_FinalProject.Models
 {
-    internal class Attack
+    public class Attack
     {
         #region DataFields
         private string _name;

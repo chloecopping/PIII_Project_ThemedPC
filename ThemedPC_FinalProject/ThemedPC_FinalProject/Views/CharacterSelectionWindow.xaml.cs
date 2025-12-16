@@ -37,13 +37,20 @@ namespace ThemedPC_FinalProject
         {
             const int FIRST_POKEMON = 0;
             Pokemon player = _pokemon[FIRST_POKEMON];
+            Pokemon NPC = GetRandomPokemon();
+            Battle battleWindow = new Battle(player, NPC);
+            battleWindow.Show();
         }
 
         private void Btn_LoadClicked(object sender, RoutedEventArgs e)
         {
-            Battle battleWindow = new Battle();
-            battleWindow.Show();
 
+        }
+        private Pokemon GetRandomPokemon()
+        {
+            Random random = new Random();
+            Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count + 1)];
+            return NPC;
         }
     }
 }
