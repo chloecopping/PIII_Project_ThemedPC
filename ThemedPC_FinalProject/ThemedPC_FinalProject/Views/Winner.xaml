@@ -5,8 +5,8 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ThemedPC_FinalProject.Views"
         mc:Ignorable="d"
-        Title="Winner" Height="450" Width="800">
-    <Grid>
-        
-    </Grid>
+        Title="Winner" Height="450" Width="800" Background="#00B7C7">
+
+
+    <Button Content="Play Again"  Height="25" Width="65" Margin="700 400 0 0 "/>
 </Window>
