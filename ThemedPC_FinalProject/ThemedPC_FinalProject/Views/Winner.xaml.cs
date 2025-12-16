@@ -23,5 +23,11 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
         }
+
+        private void Btn_PlayAgainClicked(object sender, RoutedEventArgs e)
+        {
+            MainWindow mainWindow = new MainWindow();
+            mainWindow.Show();
+        }
     }
 }
