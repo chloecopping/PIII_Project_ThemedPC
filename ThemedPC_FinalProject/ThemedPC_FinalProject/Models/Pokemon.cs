@@ -119,9 +119,9 @@
         public double TakeDamage(Attack attack)
         {
             if (attack.StatType == "SpecialAttack")
-                return _pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power;
+                return SpecialDefenseStat - (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power);
             else
-
+                return PhysicalDefenseStat - (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power);
         }
         public string CSVData
         {
