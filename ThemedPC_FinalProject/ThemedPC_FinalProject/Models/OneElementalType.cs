@@ -107,10 +107,10 @@ namespace ThemedPC_FinalProject.Models
                 try
                 {
                     reader = new StreamReader(_charData);
-                    string page = reader.ReadToEnd();
-                    string[] advantages = page.Split(',');
                     for (int i = 0; i < AdvantageChart.GetLength(ROW); i++)
                     {
+                        string page = reader.ReadLine();
+                        string[] advantages = page.Split(',');
                         for (int j = 0; j < AdvantageChart.GetLength(COLUMN); j++)
                         {
                             AdvantageChart[i, j] = double.Parse(advantages[j]);
