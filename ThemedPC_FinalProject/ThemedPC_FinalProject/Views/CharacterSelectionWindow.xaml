@@ -14,32 +14,14 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
-        
-        <Button Content="Add" Margin="15" Height="25" Width="40" Grid.Row="0"/>
-        <Button Content="Load" Height="25" Width="40" Grid.Row="2"/>
-        
-        <Grid  Margin="10" x:Name="secondGrid">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="auto" MinHeight="2"/>
-            <RowDefinition Height="auto" MinHeight="0"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
-            <RowDefinition Height="38*"/>
-            <RowDefinition Height="71*"/>
-            <RowDefinition Height="231*"/>
-        </Grid.RowDefinitions>
 
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="auto"/>
-
         </Grid.ColumnDefinitions>
-        </Grid>
+
+        <Button Content="Add" Margin="20" Height="25" Width="40" Grid.Row="0"/>
+        <Button Content="Load" Height="25" Width="40" Grid.Row="1"/>
+
     </Grid>
 </Window>
