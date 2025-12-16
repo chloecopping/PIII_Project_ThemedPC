@@ -48,7 +48,17 @@ namespace ThemedPC_FinalProject.Models
                 _power = value;
             }
         }
-        
+        public string StatType
+        {
+            get
+            {
+                return _statType;
+            }
+            set
+            {
+                _statType = value;
+            }
+        }
         #endregion
     }
 }
