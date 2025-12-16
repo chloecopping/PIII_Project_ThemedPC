@@ -13,8 +13,7 @@ Member 2: Name: William Domingue-Fraser ID: 6286802
 ### Project Description
 
 The app is a pokemon battle simulator. You battle against
-a computer. Your pokemon and the computers are randomized during the 
-battle. It is possible to modify stats or information about a
+a computer. Its pokemon will be randomized but you can choose  yours. It is possible to modify stats or information about a
 pokemon but you must remeber to save it.
 
 ### Development Approach
