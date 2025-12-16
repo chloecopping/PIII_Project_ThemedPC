@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="Character Screen Window" Height="400" Width="800"
         WindowStartupLocation="CenterScreen"
-        SizeToContent="Height" >
+        SizeToContent="Height"  Background="#00B7C7">
     <Grid  Margin="10" x:Name="grdMainGrid">
 
         <Grid.RowDefinitions>
