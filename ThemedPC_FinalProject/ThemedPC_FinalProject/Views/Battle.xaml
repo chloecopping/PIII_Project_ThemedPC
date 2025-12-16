@@ -11,5 +11,18 @@
     <Grid>
 
         <TextBlock Text="VS" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="50" FontWeight="Black"/>
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+        </Grid>
+       
     </Grid>
 </Window>
