@@ -14,5 +14,18 @@ namespace ThemedPC_FinalProject.Models
         private double _power;
         private string _statType;
         #endregion
+        #region Properties & Methods
+        public string Name
+        {
+            get
+            {
+                return _name;
+            }
+            set
+            {
+                _name = value;
+            }
+        }
+        #endregion
     }
 }
