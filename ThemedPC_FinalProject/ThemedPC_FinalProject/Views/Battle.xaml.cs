@@ -26,9 +26,7 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
             NPCImage.DataContext = p2;
-            PlayerImage.DataContext = p1;
-            PlayerName.DataContext = p1;
-            HealthBar.DataContext = p1;
+            PlayerSection.DataContext = p1;
         }
 
         //private void GetData()

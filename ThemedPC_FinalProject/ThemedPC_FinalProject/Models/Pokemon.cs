@@ -167,6 +167,13 @@
                 }
             }
         }
+        public PokemonType PokemonType
+        {
+            get
+            {
+                return _pokemonType.Type;
+            }
+        }
         #endregion
 
     }
