@@ -23,7 +23,7 @@
         <Button Content="Add" Margin="100 150 0 20" Height="25" Width="40" Grid.Row="0" Grid.Column="0"/>
         <Button Content="Load" Margin="100 0 0 0" Height="25" Width="40" Grid.Row="1"/>
 
-        <Grid Grid.Row="2" Grid.Column="2" Margin="10">
+        <Grid Grid.Column="1" Margin="0">
             <Grid.RowDefinitions>
                 <RowDefinition Height="auto"/>
                 <RowDefinition Height="auto"/>
@@ -31,13 +31,34 @@
                 <RowDefinition Height="auto"/>
             </Grid.RowDefinitions>
 
-            <Grid.ColumnDefinitions>
+            <Grid.ColumnDefinitions x:Name="SecondGrid">
                 <ColumnDefinition Width="auto"/>
                 <ColumnDefinition Width="auto"/>
                 <ColumnDefinition Width="auto"/>
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
-            
+
+            <Button Content="Pokemon" Height="90" Width="90" Grid.Column="0" Grid.Row="0"/>
+            <Button Content="Pokemon" Height="90" Width="90" Grid.Column="1" Grid.Row="0"/>
+            <Button Content="Pokemon" Height="90" Width="90" Grid.Column="2" Grid.Row="0"/>
+            <Button Content="Pokemon" Height="90" Width="90" Grid.Column="3" Grid.Row="0"/>
+            <Button Content="Pokemon" Height="90" Width="90" Grid.Column="4" Grid.Row="0"/>
+
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="0" Grid.Row="1"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="1" Grid.Row="1"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="2" Grid.Row="1"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="3" Grid.Row="1"/>
+
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="0" Grid.Row="2"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="1" Grid.Row="2"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="2" Grid.Row="2"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="3" Grid.Row="2"/>
+
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="0" Grid.Row="3"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="1" Grid.Row="3"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="2" Grid.Row="3"/>
+            <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="3" Grid.Row="3"/>
+
         </Grid>
     </Grid>
 </Window>
