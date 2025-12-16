@@ -55,8 +55,10 @@
                     </ProgressBar>
                     <TextBlock Grid.Row="1"
                                Text="{Binding Name}"
-                               Background="Wheat"
-                               x:Name="PlayerName"/>
+                               x:Name="PlayerName"
+                               TextAlignment="Center"
+                              FontWeight="Bold"
+                               FontFamily="Dubai"/>
                 </Grid>
                 <Image x:Name="PlayerImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"
                        Source="{Binding ImageBack}"/>

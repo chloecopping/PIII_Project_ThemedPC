@@ -46,6 +46,7 @@ Stats stores the players Wins/Losses
 Chloe: Did all the UI elements and implementing buttons.
 
 William: Created all classes and helped implement some UI elements that needed more of a backend approach.
+Focused on the UI for Battle since it contains Majority of the logic
 
 Both: Feedback when asked.
 
