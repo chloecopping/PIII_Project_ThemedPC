@@ -6,8 +6,7 @@
         xmlns:local="clr-namespace:ThemedPC_FinalProject.Views"
         mc:Ignorable="d"
          Title="Battle" Height="400" Width="800"
-         WindowStartupLocation="CenterScreen"
-         SizeToContent="Height">
+         WindowStartupLocation="CenterScreen">
     <Grid>
 
         <TextBlock Text="VS" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="50" FontWeight="Black"/>
@@ -37,8 +36,17 @@
                     <RowDefinition Height="*"/>
                     <RowDefinition Height="*"/>
                 </Grid.RowDefinitions>
-                
 
+                <ProgressBar
+                    x:Name="HealthBar"
+                    Minimum="0"
+                    Maximum="100"
+                    Value="{Binding HP}"
+                    Height="15"
+                    Width="120"
+                    Foreground="Green"
+                    Background="Gray">
+                </ProgressBar>
                 <Image x:Name="PlayerImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"
                        Source="{Binding ImageBack}"/>
             </Grid>
