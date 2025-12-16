@@ -47,10 +47,13 @@ namespace ThemedPC_FinalProject
 
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private void Btn_Charmander(object sender, RoutedEventArgs e)
         {
             const int Index = 1;
             Pokemon player = _pokemon[Index];
+            Pokemon NPC = GetRandomPokemon();
+            Battle battleWindow = new Battle(player, NPC);
+            battleWindow.Show();
         }
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
