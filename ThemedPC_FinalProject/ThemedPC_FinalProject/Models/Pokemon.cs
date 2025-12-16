@@ -1,6 +1,6 @@
 ﻿namespace ThemedPC_FinalProject.Models
 {
-    internal class Pokemon
+    public class Pokemon
     {
         #region Data Fields & Constants
         private string _name;
