@@ -11,5 +11,9 @@
                 
             </Setter>
             </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="Purple"/>
+        </Style>
     </Application.Resources>
 </Application>
