@@ -20,8 +20,8 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Button Content="Add" Margin="20" Height="25" Width="40" Grid.Row="0"/>
-        <Button Content="Load" Height="25" Width="40" Grid.Row="1"/>
+        <Button Content="Add" Margin="100 150 0 20" Height="25" Width="40" Grid.Row="0" Grid.Column="0"/>
+        <Button Content="Load" Margin="100 0 0 0" Height="25" Width="40" Grid.Row="1"/>
 
     </Grid>
 </Window>
