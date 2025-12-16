@@ -73,8 +73,7 @@
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
 
-                            <Label Content="Name" Grid.Column="2"/>
-                            <Label Content="{Binding Attacks}" Grid.Column="4"/>
+                            <!--- TODO: Put labels for different attack names-->
                         </Grid>
                     </DataTemplate>
                 </ListBox>
