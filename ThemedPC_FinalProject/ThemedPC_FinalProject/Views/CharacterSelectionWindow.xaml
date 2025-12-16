@@ -42,7 +42,8 @@
 
 
             <Button Height="90" Width="90" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Right" Click="Btn_ClickSnorlax"
-                    x:Name="Snorlax">
+                    x:Name="Snorlax"
+                    x:Uid="0">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png"/>
             </Button>
             <Button Content="Pokemon" Height="90" Width="90" Grid.Column="1" Grid.Row="0"/>
