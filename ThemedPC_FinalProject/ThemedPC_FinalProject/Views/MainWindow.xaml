@@ -9,7 +9,7 @@
         WindowStartupLocation="CenterScreen"
         SizeToContent="Height" >
 
-    <StackPanel Background="#00B7C7">
+    <StackPanel>
         <Image Source="/Images/Logo.png" Height="150"/>
         <Image Source="/Images/StarterPokemon.png" Height="169"/>
         <Button Content="Play" Width="100" Height="40" Click="Btn_PlayClicked" />

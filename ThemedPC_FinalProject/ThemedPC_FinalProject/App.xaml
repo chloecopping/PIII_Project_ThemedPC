@@ -4,6 +4,12 @@
              xmlns:local="clr-namespace:ThemedPC_FinalProject"
              StartupUri="/Views/MainWindow.xaml">
     <Application.Resources>
-         
+
+        <!--- Code Found HERE: https://stackoverflow.com/questions/62700593/how-to-set-the-background-color-of-all-windows-in-xaml-c-->
+            <Style TargetType="Window">
+            <Setter Property="Background" Value="#00B7C7">    
+                
+            </Setter>
+            </Style>
     </Application.Resources>
 </Application>
