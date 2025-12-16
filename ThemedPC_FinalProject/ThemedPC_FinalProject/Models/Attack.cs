@@ -26,6 +26,17 @@ namespace ThemedPC_FinalProject.Models
                 _name = value;
             }
         }
+        public PokemonType Type
+        {
+            get
+            {
+                return _type;
+            }
+            set
+            {
+                _type = value;
+            }
+        }
         #endregion
     }
 }
