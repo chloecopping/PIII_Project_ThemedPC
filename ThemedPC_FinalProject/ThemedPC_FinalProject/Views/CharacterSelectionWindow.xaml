@@ -22,7 +22,7 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Button Content="Add" Margin="10 150 0 20" Height="25" Width="40" Grid.Row="0" Grid.Column="0"/>
+        <Button Content="Add" Margin="10,232,0,102" Height="25" Width="40" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_AddClicked"/>
         <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0" Click="Btn_LoadClicked"/>
 
         <Grid Grid.Column="1" Margin="100 0 0 0">
@@ -66,7 +66,7 @@
                         x:Uid="4" RenderTransformOrigin="2.122,1.534">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"/>
             </Button>
-             <Button Height="90" Width="90"  Grid.Column="1" Grid.Row="1" Click="Button_Click_4"
+            <Button Height="90" Width="90"  Grid.Column="1" Grid.Row="1" Click="Button_Click_4"
                         x:Name="Glaceon"
                         x:Uid="5" RenderTransformOrigin="2.122,1.534">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png"/>
