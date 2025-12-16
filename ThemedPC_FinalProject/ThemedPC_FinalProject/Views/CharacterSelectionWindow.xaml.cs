@@ -13,6 +13,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
+using ThemedPC_FinalProject.Views;
+using ThemedPC_FinalProject.repo;
 
 namespace ThemedPC_FinalProject
 {
@@ -32,6 +34,11 @@ namespace ThemedPC_FinalProject
            Battle battleWindow = new Battle();
            battleWindow.Show();
 
+        }
+        private void Btn_ClickSnorlax(object sender, RoutedEventArgs e)
+        {
+            const int FIRST_POKEMON = 0;
+            Pokemon player = _pokemon[FIRST_POKEMON];
         }
     }
 }
