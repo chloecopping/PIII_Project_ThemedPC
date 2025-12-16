@@ -86,3 +86,7 @@ Contact Professor to see if a term can be brought to attention.
 ```
 
 ### Appendix B: UML Class Diagram 
+
+![UML Class Diagram](./Designs/Themed.pdf)
+
+**TO FIX**
