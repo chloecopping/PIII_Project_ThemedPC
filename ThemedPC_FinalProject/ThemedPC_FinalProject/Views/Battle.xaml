@@ -7,7 +7,7 @@
         mc:Ignorable="d"
          Title="Battle" Height="400" Width="800"
          WindowStartupLocation="CenterScreen"
-         SizeToContent="Height"  Background="#00B7C7">
+         Background="#00B7C7">
     <Grid>
 
         <TextBlock Text="VS" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="50" FontWeight="Black"/>

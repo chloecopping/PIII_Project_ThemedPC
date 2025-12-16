@@ -139,7 +139,7 @@ namespace ThemedPC_FinalProject
         private Pokemon GetRandomPokemon()
         {
             Random random = new Random();
-            Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count + 1)];
+            Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count)];
             return NPC;
         }
     }
