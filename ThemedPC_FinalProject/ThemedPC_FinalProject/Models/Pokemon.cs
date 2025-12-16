@@ -165,18 +165,6 @@
             }
         }
         #endregion
-        #region Constructor
-        public Pokemon(TwoElementalType type, string name, double pAttack, double sAttack, double pDefense, double sDefense)
-        {
-            _pokemonType = type;
-            Name = name;
-            PhysicalAttackStat = pAttack;
-            SpecialAttackStat = sAttack;
-            PhysicalDefenseStat = pDefense;
-            SpecialDefenseStat = sDefense;
-
-        }
-        #endregion
 
     }
 }

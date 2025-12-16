@@ -14,5 +14,51 @@ namespace ThemedPC_FinalProject.Models
         private double _power;
         private string _statType;
         #endregion
+        #region Properties & Methods
+        public string Name
+        {
+            get
+            {
+                return _name;
+            }
+            set
+            {
+                _name = value;
+            }
+        }
+        public PokemonType Type
+        {
+            get
+            {
+                return _type;
+            }
+            set
+            {
+                _type = value;
+            }
+        }
+        public double Power
+        {
+            get
+            {
+                return _power;
+            }
+            set
+            {
+                _power = value;
+            }
+        }
+        public string StatType
+        {
+            get
+            {
+                return _statType;
+            }
+            set
+            {
+                _statType = value;
+            }
+        }
+        #endregion
     }
 }

@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,6 +12,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using ThemedPC_FinalProject.Models;
 
 namespace ThemedPC_FinalProject
 {
@@ -23,5 +25,6 @@ namespace ThemedPC_FinalProject
         {
             InitializeComponent();
         }
+        private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
     }
 }
