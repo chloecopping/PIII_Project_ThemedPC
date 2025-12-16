@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using ThemedPC_FinalProject.Views;
+using ThemedPC_FinalProject.repo;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -23,6 +24,11 @@ namespace ThemedPC_FinalProject.Views
         public Battle()
         {
             InitializeComponent();
+        }
+
+        private void GetData()
+        {
+            // TODO  IMPLEMENT SeedPokemon
         }
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
