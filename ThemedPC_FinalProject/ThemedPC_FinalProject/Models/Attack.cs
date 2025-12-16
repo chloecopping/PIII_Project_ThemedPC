@@ -37,6 +37,18 @@ namespace ThemedPC_FinalProject.Models
                 _type = value;
             }
         }
+        public double Power
+        {
+            get
+            {
+                return _power;
+            }
+            set
+            {
+                _power = value;
+            }
+        }
+        
         #endregion
     }
 }
