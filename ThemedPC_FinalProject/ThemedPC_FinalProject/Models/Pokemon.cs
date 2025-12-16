@@ -4,7 +4,7 @@
     {
         #region Data Fields & Constants
         private string _name;
-        private double _hp;
+        private int _hp;
         private double _physicalAttackStat;
         private double _specialAttackStat;
         private double _physicalDefenseStat;
@@ -27,7 +27,7 @@
                 _name = value;
             }
         }
-        public double HP
+        public int HP
         {
             get
             {
@@ -116,9 +116,12 @@
                 _description = value;
             }
         }
-        public void TakeDamage()
+        public double DealDamage(Attack attack)
         {
-            // Implement when Attack class is created
+            if (attack.StatType == "SpecialAttack")
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - SpecialDefenseStat;
+            else
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - PhysicalDefenseStat;
         }
         public string CSVData
         {
@@ -150,7 +153,7 @@
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
-                    this.HP = double.Parse(pokemonInfo[HP]);
+                    this.HP = int.Parse(pokemonInfo[HP]);
                     PhysicalAttackStat = double.Parse(pokemonInfo[PATTACK]);
                     SpecialAttackStat = double.Parse(pokemonInfo[SATTACK]);
                     PhysicalDefenseStat = double.Parse(pokemonInfo[PDEFENSE]);
