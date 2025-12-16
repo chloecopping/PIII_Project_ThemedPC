@@ -29,16 +29,17 @@ namespace ThemedPC_FinalProject
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
 
-        private void Btn_LoadClicked(object sender, RoutedEventArgs e)
-        {
-           Battle battleWindow = new Battle();
-           battleWindow.Show();
-
-        }
         private void Btn_ClickSnorlax(object sender, RoutedEventArgs e)
         {
             const int FIRST_POKEMON = 0;
             Pokemon player = _pokemon[FIRST_POKEMON];
+        }
+
+        private void Btn_LoadClicked(object sender, RoutedEventArgs e)
+        {
+            Battle battleWindow = new Battle();
+            battleWindow.Show();
+
         }
     }
 }
