@@ -26,6 +26,10 @@ namespace ThemedPC_FinalProject
         public CharacterSelectionWindow()
         {
             InitializeComponent();
+            foreach (Pokemon pokemon in Data.SeedPokemon())
+            {
+                _pokemon.Add(pokemon);
+            }
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
 
