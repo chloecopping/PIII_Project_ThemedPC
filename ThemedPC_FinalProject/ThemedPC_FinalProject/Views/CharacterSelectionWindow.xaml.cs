@@ -45,7 +45,7 @@ namespace ThemedPC_FinalProject
         private void Btn_LoadClicked(object sender, RoutedEventArgs e)
         {
 
-        //}
+        }
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {

@@ -25,6 +25,8 @@ namespace ThemedPC_FinalProject.Views
         public Battle(Pokemon p1, Pokemon p2)
         {
             InitializeComponent();
+            NPCImage.DataContext = p2;
+            PlayerImage.DataContext = p1;
         }
 
         //private void GetData()
@@ -43,9 +45,5 @@ namespace ThemedPC_FinalProject.Views
             winnerWindow.Show();
         }
 
-        private void ListBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
-        {
-
-        }
     }
 }

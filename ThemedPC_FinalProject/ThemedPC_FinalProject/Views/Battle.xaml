@@ -39,7 +39,8 @@
                 </Grid.RowDefinitions>
                 
 
-                <Image x:Name="PlayerImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"/>
+                <Image x:Name="PlayerImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"
+                       Source="{Binding ImageBack}"/>
             </Grid>
 
 
@@ -67,7 +68,8 @@
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
 
-                <Image x:Name="NPCImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"/>
+                <Image x:Name="NPCImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"
+                       Source="{Binding ImageFront}"/>
 
             </Grid>
         </Grid>
