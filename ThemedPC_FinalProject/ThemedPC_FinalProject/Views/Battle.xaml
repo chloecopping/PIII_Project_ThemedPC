@@ -23,7 +23,7 @@
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
-            <Grid Grid.Row="1" Grid.Column="0">
+            <Grid Grid.Row="1" Grid.Column="0" x:Name="PlayerSection">
 
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*"/>
@@ -62,6 +62,12 @@
                 </Grid>
                 <Image x:Name="PlayerImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"
                        Source="{Binding ImageBack}"/>
+                <TextBlock Grid.Column="1"
+                           Text="{Binding PokemonType}"
+                           Height="20"
+                           Width="50"
+                           TextAlignment="Center"
+                           Background="Gray"/>
             </Grid>
 
 
