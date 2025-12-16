@@ -42,5 +42,10 @@ namespace ThemedPC_FinalProject.Views
             Winner winnerWindow = new Winner();
             winnerWindow.Show();
         }
+
+        private void ListBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+
+        }
     }
 }
