@@ -48,12 +48,16 @@ namespace ThemedPC_FinalProject.Views
         private void Btn_Attack(object sender, RoutedEventArgs e)
         {
             AttackButton.Visibility = Visibility.Collapsed;
+            RestButton.Visibility = Visibility.Collapsed;
+            RunButton.Visibility = Visibility.Collapsed;
             Return.Visibility = Visibility.Visible;
         }
 
         private void Btn_ReturnClick(object sender, RoutedEventArgs e)
         {
             AttackButton.Visibility = Visibility.Visible;
+            RestButton.Visibility = Visibility.Visible;
+            RunButton.Visibility = Visibility.Visible;
             Return.Visibility = Visibility.Collapsed;
         }
     }
