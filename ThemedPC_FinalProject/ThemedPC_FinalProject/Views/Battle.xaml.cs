@@ -45,5 +45,16 @@ namespace ThemedPC_FinalProject.Views
             winnerWindow.Show();
         }
 
+        private void Btn_Attack(object sender, RoutedEventArgs e)
+        {
+            AttackButton.Visibility = Visibility.Collapsed;
+            Return.Visibility = Visibility.Visible;
+        }
+
+        private void Btn_ReturnClick(object sender, RoutedEventArgs e)
+        {
+            AttackButton.Visibility = Visibility.Visible;
+            Return.Visibility = Visibility.Collapsed;
+        }
     }
 }
