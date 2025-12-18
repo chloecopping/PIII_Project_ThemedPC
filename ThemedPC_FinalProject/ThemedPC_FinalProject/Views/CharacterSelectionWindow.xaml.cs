@@ -56,10 +56,13 @@ namespace ThemedPC_FinalProject
             battleWindow.Show();
         }
 
-        private void Button_Click_1(object sender, RoutedEventArgs e)
+        private void Btn_Bulbasaur(object sender, RoutedEventArgs e)
         {
-            const int Index = 2;
+            const int Index = 3;
             Pokemon player = _pokemon[Index];
+            Pokemon NPC = GetRandomPokemon();
+            Battle battleWindow = new Battle(player, NPC);
+            battleWindow.Show();
         }
 
         private void Button_Click_2(object sender, RoutedEventArgs e)
