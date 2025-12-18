@@ -8,5 +8,7 @@
         Title="Winner" Height="450" Width="800" Background="#00B7C7" SizeToContent="Height">
 
 
-    <Button Content="Play Again"  Height="25" Width="65" Margin="700 400 0 0 " Click="Btn_PlayAgainClicked"/>
+    <Button Height="25" Width="65" Margin="700 400 0 0 " Click="Btn_PlayAgainClicked">
+        <Image Source="/Images/PlayAgainBtn.png"/>
+        </Button>
 </Window>
