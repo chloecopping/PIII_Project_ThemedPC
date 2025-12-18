@@ -5,6 +5,7 @@
         #region Data Fields & Constants
         private string _name;
         private int _hp;
+        private int _maxHP;
         private double _physicalAttackStat;
         private double _specialAttackStat;
         private double _physicalDefenseStat;
@@ -116,6 +117,17 @@
                 _description = value;
             }
         }
+        public int MAXHP
+        {
+            get
+            {
+                return _maxHP;
+            }
+            set
+            {
+                _maxHP = value;
+            }
+        }
         public double DealDamage(Attack attack)
         {
             if (attack.StatType == "SpecialAttack")
@@ -154,6 +166,7 @@
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
                     this.HP = int.Parse(pokemonInfo[HP]);
+                    MAXHP = int.Parse(pokemonInfo[HP]);
                     PhysicalAttackStat = double.Parse(pokemonInfo[PATTACK]);
                     SpecialAttackStat = double.Parse(pokemonInfo[SATTACK]);
                     PhysicalDefenseStat = double.Parse(pokemonInfo[PDEFENSE]);
