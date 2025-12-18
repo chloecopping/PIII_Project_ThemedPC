@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <None Remove="Images\FightBtn.png" />
+    <None Remove="Images\Grass.png" />
     <None Remove="Images\HoldName2.png" />
     <None Remove="Images\Logo.png" />
     <None Remove="Images\RestBtn.png" />
@@ -24,6 +25,7 @@
     <Resource Include="Images\FightBtn.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Images\Grass.png" />
     <Resource Include="Images\HoldName2.png" />
     <Resource Include="Images\Logo.png" />
     <Resource Include="Images\RestBtn.png">

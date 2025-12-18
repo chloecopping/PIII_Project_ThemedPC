@@ -13,7 +13,8 @@ namespace ThemedPC_FinalProject.Models
         private PokemonType _Type;
         #endregion
         #region Properties & Methods
-        public override PokemonType Type
+        public override PokemonType PrimaryType { get => base.PrimaryType; set => base.PrimaryType = value; }
+        public PokemonType SecondaryType
         {
             get
             {
@@ -29,7 +30,7 @@ namespace ThemedPC_FinalProject.Models
             const double REGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == this.Type || attackType == base.Type)
+            if (attackType == SecondaryType || attackType == base.PrimaryType)
             {
                 return BONUS_ATTACK; //returns 1.5
             }
@@ -37,13 +38,13 @@ namespace ThemedPC_FinalProject.Models
         }
         public override double TypeAdvantage(PokemonType attackType)
         {
-            return base.TypeAdvantage(attackType) * AdvantageChart[(int)attackType, (int)Type];
+            return base.TypeAdvantage(attackType) * AdvantageChart[(int)attackType, (int)PrimaryType];
         }
         #endregion
         #region Constructor
         public TwoElementalType(PokemonType primaryType, PokemonType secondaryType) : base(primaryType)
         {
-            Type = secondaryType;
+            SecondaryType = secondaryType;
         }
         #endregion
     }
