@@ -37,7 +37,14 @@
                     <RowDefinition Height="*"/>
                     <RowDefinition Height="*"/>
                 </Grid.RowDefinitions>
-
+                <Image 
+                   Source="/Images/Grass.png"
+                   Grid.Row="2"
+                   Grid.Column="1"
+                   Width="200"
+                   Height="50"
+                   Grid.ColumnSpan="2"
+                   />
                 <Image Source="/Images/HoldName2.png" 
                        Height="100" 
                        Width="300"
@@ -152,6 +159,15 @@
                     <RowDefinition Height="*"/>
                     <RowDefinition Height="*"/>
                 </Grid.RowDefinitions>
+
+                <Image 
+                    Source="/Images/Grass.png"
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    Width="200"
+                    Height="50"
+                    Grid.ColumnSpan="2"
+                    />
                 <Image Source="/Images/ReverseHoldName2.png" 
                        Height="100" 
                        Width="300"
@@ -188,6 +204,7 @@
                        Grid.Row="1"
                        Width="200" 
                        Height="110"
+                       Margin="0,10,10,0"
                        Source="{Binding ImageFront}"/>
 
             </Grid>
