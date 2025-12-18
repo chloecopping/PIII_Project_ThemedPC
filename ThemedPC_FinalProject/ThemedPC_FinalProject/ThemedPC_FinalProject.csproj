@@ -10,9 +10,11 @@
 
   <ItemGroup>
     <None Remove="Images\FightBtn.png" />
+    <None Remove="Images\HoldName2.png" />
     <None Remove="Images\Logo.png" />
     <None Remove="Images\RestBtn.png" />
     <None Remove="Images\ReturnBtn.png" />
+    <None Remove="Images\ReverseHoldName2.png" />
     <None Remove="Images\RunBtn.png" />
     <None Remove="Images\StarterPokemon.png" />
     <None Remove="Images\ThemedPC_PokemonProject.drawio.png" />
@@ -22,11 +24,13 @@
     <Resource Include="Images\FightBtn.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Images\HoldName2.png" />
     <Resource Include="Images\Logo.png" />
     <Resource Include="Images\RestBtn.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Images\ReturnBtn.png" />
+    <Resource Include="Images\ReverseHoldName2.png" />
     <Resource Include="Images\RunBtn.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>

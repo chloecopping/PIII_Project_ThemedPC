@@ -37,37 +37,53 @@
                     <RowDefinition Height="*"/>
                     <RowDefinition Height="*"/>
                 </Grid.RowDefinitions>
-                <Grid Grid.Row="0" Grid.Column="0">
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="*"/>
-                        <RowDefinition Height="*"/>
-                    </Grid.RowDefinitions>
+
+                <Image Source="/Images/HoldName2.png" 
+                       Height="100" 
+                       Width="300"
+                       Grid.ColumnSpan="3"
+                       Grid.Column="0"
+                       Margin="0,0,70,0"/>
+              
                     <ProgressBar
-                     Grid.Row="0"
-                    x:Name="HealthBar"
-                    Minimum="0"
-                    Maximum="100"
-                    Value="{Binding HP}"
-                    Height="15"
-                    Width="120"
-                    Foreground="Green"
-                    Background="Gray">
+                        Grid.Row="0"
+                        Grid.Column="1"
+                        Margin="0,20,0,0"
+                        x:Name="HealthBar"
+                        Minimum="0"
+                        Maximum="100"
+                        Value="{Binding HP}"
+                        Height="10"
+                        Width="120"
+                        Foreground="Green"
+                        Background="Gray">
                     </ProgressBar>
-                    <TextBlock Grid.Row="1"
-                               Text="{Binding Name}"
-                               x:Name="PlayerName"
-                               TextAlignment="Center"
-                              FontWeight="Bold"
-                               FontFamily="Dubai"/>
-                </Grid>
-                <Image x:Name="PlayerImage"  Grid.RowSpan="3" Grid.ColumnSpan="3" Width="200" Height="110"
+                <TextBlock 
+                    Grid.Row="0"
+                    Text="{Binding Name}"
+                    x:Name="PlayerName"
+                    TextAlignment="Center"
+                    FontWeight="Bold"
+                    FontFamily="Dubai"
+                    Height="20"
+                    Width="75"
+                    Margin="50,20,0,0"/>
+                <Image x:Name="PlayerImage"  
+                       Grid.RowSpan="2" 
+                       Grid.ColumnSpan="2" 
+                       Width="200" 
+                       Height="110"
+                       Grid.Column="1"
+                       Grid.Row="1"
                        Source="{Binding ImageBack}"/>
-                <TextBlock Grid.Column="1"
+                <TextBlock Grid.Column="0"
+                           Grid.Row="1"
                            Text="{Binding PokemonType}"
                            Height="20"
-                           Width="50"
+                           Width="75"
                            TextAlignment="Center"
-                           Background="Gray"/>
+                           Background="Transparent"
+                           Margin="50,20,0,0"/>
             </Grid>
 
 
