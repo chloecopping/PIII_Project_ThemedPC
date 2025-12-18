@@ -9,6 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Images\AddPokeBtn.png" />
     <None Remove="Images\FightBtn.png" />
     <None Remove="Images\Grass.png" />
     <None Remove="Images\HoldName2.png" />
@@ -22,6 +23,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Images\AddPokeBtn.png" />
     <Resource Include="Images\FightBtn.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>

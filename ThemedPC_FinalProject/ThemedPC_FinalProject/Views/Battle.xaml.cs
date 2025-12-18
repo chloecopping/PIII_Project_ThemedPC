@@ -25,7 +25,7 @@ namespace ThemedPC_FinalProject.Views
         public Battle(Pokemon p1, Pokemon p2)
         {
             InitializeComponent();
-            NPCSelection.DataContext = p2;
+            NPCSection.DataContext = p2;
             PlayerSection.DataContext = p1;
         }
 
