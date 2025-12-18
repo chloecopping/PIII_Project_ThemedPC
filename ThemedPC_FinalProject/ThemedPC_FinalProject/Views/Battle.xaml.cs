@@ -43,6 +43,7 @@ namespace ThemedPC_FinalProject.Views
         {
             Winner winnerWindow = new Winner();
             winnerWindow.Show();
+            this.Close();
         }
 
         private void Btn_Attack(object sender, RoutedEventArgs e)
