@@ -11,6 +11,7 @@
         private double _physicalDefenseStat;
         private double _specialDefenseStat;
         private OneElementalType _pokemonType;
+        private TwoElementalType _pokemonType2;
         private string _imageFront;
         private string _imageBack;
         private string _description;
@@ -117,7 +118,7 @@
                 _description = value;
             }
         }
-        public int MAXHP
+        public int MaxHP
         {
             get
             {
@@ -137,9 +138,9 @@
         }
         public string CSVData
         {
-            get 
+            get
             {
-                return $"{Name}, {HP}, {ImageFront}"; 
+                return $"{Name}, {HP}, {ImageFront}";
             }
             set
             {
@@ -161,12 +162,12 @@
                         PokemonType secondaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
                         secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
-                        _pokemonType = new TwoElementalType(primaryType, secondaryType);
+                        _pokemonType2 = new TwoElementalType(primaryType, secondaryType);
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
                     this.HP = int.Parse(pokemonInfo[HP]);
-                    MAXHP = int.Parse(pokemonInfo[HP]);
+                    MaxHP = int.Parse(pokemonInfo[HP]);
                     PhysicalAttackStat = double.Parse(pokemonInfo[PATTACK]);
                     SpecialAttackStat = double.Parse(pokemonInfo[SATTACK]);
                     PhysicalDefenseStat = double.Parse(pokemonInfo[PDEFENSE]);
@@ -180,11 +181,24 @@
                 }
             }
         }
-        public PokemonType PokemonType
+        public PokemonType PrimaryType
         {
             get
             {
-                return _pokemonType.PrimaryType;
+                if (_pokemonType is not null)
+                    return _pokemonType.PrimaryType;
+                else
+                    return _pokemonType2.PrimaryType;
+            }
+        }
+        public PokemonType SecondaryType
+        {
+            get
+            {
+                if (_pokemonType2 is not null)
+                    return _pokemonType2.SecondaryType;
+                else
+                    return PokemonType.None;
             }
         }
         #endregion

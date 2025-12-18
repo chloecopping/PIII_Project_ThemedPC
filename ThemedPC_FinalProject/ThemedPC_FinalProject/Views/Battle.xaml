@@ -58,7 +58,7 @@
                         Margin="0,20,0,0"
                         x:Name="HealthBar"
                         Minimum="0"
-                        Maximum="{Binding MAXHP}"
+                        Maximum="{Binding MaxHP}"
                         Value="{Binding HP}"
                         Height="10"
                         Width="120"
@@ -85,12 +85,20 @@
                        Source="{Binding ImageBack}"/>
                 <TextBlock Grid.Column="0"
                            Grid.Row="1"
-                           Text="{Binding PokemonType}"
+                           Text="{Binding PrimaryType}"
                            Height="20"
                            Width="75"
                            TextAlignment="Center"
                            Background="Transparent"
                            Margin="50,20,0,0"/>
+                <TextBlock Grid.Column="0"
+                           Grid.Row="1"
+                           Text="{Binding SecondaryType}"
+                           Height="20"
+                           Width="75"
+                           TextAlignment="Center"
+                           Background="Transparent"
+                           Margin="50,60,0,0"/>
             </Grid>
 
 

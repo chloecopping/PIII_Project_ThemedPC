@@ -26,7 +26,8 @@ namespace ThemedPC_FinalProject.Models
         Dragon,
         Dark,
         Steel,
-        Fairy
+        Fairy,
+        None
     }
     internal class OneElementalType
     {
