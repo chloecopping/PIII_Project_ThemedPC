@@ -14,6 +14,7 @@
     <None Remove="Images\Grass.png" />
     <None Remove="Images\HoldName2.png" />
     <None Remove="Images\Logo.png" />
+    <None Remove="Images\PlayAgainBtn.png" />
     <None Remove="Images\RestBtn.png" />
     <None Remove="Images\ReturnBtn.png" />
     <None Remove="Images\ReverseHoldName2.png" />
@@ -31,6 +32,7 @@
     <Resource Include="Images\Grass.png" />
     <Resource Include="Images\HoldName2.png" />
     <Resource Include="Images\Logo.png" />
+    <Resource Include="Images\PlayAgainBtn.png" />
     <Resource Include="Images\RestBtn.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
