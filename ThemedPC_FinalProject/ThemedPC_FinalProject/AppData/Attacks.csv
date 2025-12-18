@@ -1,1 +1,49 @@
-﻿
+﻿Tackle,Normal,40,PhysicalAttack
+Quick Attack,Normal,40,PhysicalAttack
+Hyper Beam,Normal,150,SpecialAttack
+Bite,Dark,60,PhysicalAttack
+Crunch,Dark,80,PhysicalAttack
+Flamethrower,Fire,90,SpecialAttack
+Fire Blast,Fire,110,SpecialAttack
+Fire Punch,Fire,75,PhysicalAttack
+Ember,Fire,40,SpecialAttack
+Water Gun,Water,40,SpecialAttack
+Surf,Water,90,SpecialAttack
+Hydro Pump,Water,110,SpecialAttack
+Aqua Tail,Water,90,PhysicalAttack
+Thunder Shock,Electric,40,SpecialAttack
+Thunderbolt,Electric,90,SpecialAttack
+Thunder,Electric,110,SpecialAttack
+Thunder Punch,Electric,75,PhysicalAttack
+Vine Whip,Grass,45,PhysicalAttack
+Razor Leaf,Grass,55,PhysicalAttack
+Leaf Blade,Grass,90,PhysicalAttack
+Solar Beam,Grass,120,SpecialAttack
+Ice Beam,Ice,90,SpecialAttack
+Blizzard,Ice,110,SpecialAttack
+Ice Punch,Ice,75,PhysicalAttack
+Psychic,Psychic,90,SpecialAttack
+Psybeam,Psychic,65,SpecialAttack
+Zen Headbutt,Psychic,80,PhysicalAttack
+Shadow Ball,Ghost,80,SpecialAttack
+Shadow Claw,Ghost,70,PhysicalAttack
+Lick,Ghost,30,PhysicalAttack
+Dragon Claw,Dragon,80,PhysicalAttack
+Dragon Breath,Dragon,60,SpecialAttack
+Draco Meteor,Dragon,130,SpecialAttack
+Rock Slide,Rock,75,PhysicalAttack
+Stone Edge,Rock,100,PhysicalAttack
+Earthquake,Ground,100,PhysicalAttack
+Dig,Ground,80,PhysicalAttack
+Air Slash,Flying,75,SpecialAttack
+Aerial Ace,Flying,60,PhysicalAttack
+Close Combat,Fighting,120,PhysicalAttack
+Karate Chop,Fighting,50,PhysicalAttack
+Sludge Bomb,Poison,90,SpecialAttack
+Poison Jab,Poison,80,PhysicalAttack
+Iron Head,Steel,80,PhysicalAttack
+Flash Cannon,Steel,80,SpecialAttack
+Fairy Wind,Fairy,40,SpecialAttack
+Play Rough,Fairy,90,PhysicalAttack
+Bug Buzz,Bug,90,SpecialAttack
+X-Scissor,Bug,80,PhysicalAttack
