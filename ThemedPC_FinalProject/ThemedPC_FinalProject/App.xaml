@@ -10,5 +10,9 @@
             <Setter Property="Background" Value="#00B7C7">    
             </Setter>
             </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="Orange"/>
+        </Style>
     </Application.Resources>
 </Application>
