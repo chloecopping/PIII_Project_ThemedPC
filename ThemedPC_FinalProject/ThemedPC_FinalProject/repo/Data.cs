@@ -8,9 +8,10 @@ using ThemedPC_FinalProject.Models;
 
 namespace ThemedPC_FinalProject.repo
 {
-    internal class Data
+    internal static class Data
     {
         private static string _pokemonFile = "./AppData/Pokemon.csv";
+        private static string _attackFile = "./AppData/Attacks.csv";
         public static List<Pokemon> SeedPokemon()
         {
             List<Pokemon> everyPokemon = new List<Pokemon>();
@@ -31,6 +32,27 @@ namespace ThemedPC_FinalProject.repo
                 }
             } 
             return everyPokemon;
+        }
+        public static List<Attack> SeedAttacks()
+        {
+            List<Attack> attacksList = new List<Attack>();
+            if (File.Exists(_attackFile))
+            {
+                try
+                {
+                    string[] attacks = File.ReadAllLines(_attackFile);
+
+                    foreach (string attack in attacks)
+                    {
+                        attacksList.Add(new Attack { CSVData = attack });
+                    }
+                }
+                catch (Exception ex)
+                {
+                    throw new Exception($"Error: {ex.Message}");
+                }
+            }
+            return attacksList;
         }
     }
 }

@@ -60,6 +60,28 @@ namespace ThemedPC_FinalProject.Models
                 _statType = value;
             }
         }
+        public string CSVData
+        {
+            set
+            {
+
+                try
+                {
+                    string[] attackInfo = value.Split(",");
+                    const int NAME = 0, TYPE = 1, POWER = 2, STATTYPE = 3;
+
+                    Name = attackInfo[NAME];
+                    Type = (PokemonType)Enum.Parse(typeof(PokemonType), attackInfo[TYPE]);
+                    Power = double.Parse(attackInfo[POWER]);
+                    StatType = attackInfo[STATTYPE];
+
+                }
+                catch (Exception e)
+                {
+                    throw new ArgumentException($"CSV Attacks Data is invalid\n{e.Message}");
+                }
+            }
+        }
         #endregion
     }
 }

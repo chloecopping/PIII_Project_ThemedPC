@@ -177,7 +177,7 @@
                 }
                 catch (Exception e)
                 {
-                    throw new ArgumentException($"CSV Visitor Data is invalid\n{e.Message}");
+                    throw new ArgumentException($"CSV Pokemon Data is invalid\n{e.Message}");
                 }
             }
         }
