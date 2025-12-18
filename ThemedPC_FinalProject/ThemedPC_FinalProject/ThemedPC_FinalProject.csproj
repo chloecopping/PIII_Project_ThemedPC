@@ -19,7 +19,7 @@
     <None Remove="Images\ReverseHoldName2.png" />
     <None Remove="Images\RunBtn.png" />
     <None Remove="Images\StarterPokemon.png" />
-    <None Remove="Images\StartGameBtn.png" />
+    <None Remove="Images\StartGame.png" />
     <None Remove="Images\ThemedPC_PokemonProject.drawio.png" />
   </ItemGroup>
 
@@ -40,7 +40,7 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Images\StarterPokemon.png" />
-    <Resource Include="Images\StartGameBtn.png" />
+    <Resource Include="Images\StartGame.png" />
     <Resource Include="Images\ThemedPC_PokemonProject.drawio.png" />
   </ItemGroup>
 
