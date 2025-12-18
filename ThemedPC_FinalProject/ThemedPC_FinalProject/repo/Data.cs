@@ -27,7 +27,7 @@ namespace ThemedPC_FinalProject.repo
                 }
                 catch (Exception ex)
                 {
-
+                    throw new Exception($"Error: {ex.Message}");
                 }
             } 
             return everyPokemon;

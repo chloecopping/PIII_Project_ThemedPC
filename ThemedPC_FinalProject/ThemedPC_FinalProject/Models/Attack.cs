@@ -13,7 +13,7 @@ namespace ThemedPC_FinalProject.Models
         private PokemonType _type = PokemonType.Normal;
         private double _power;
         private string _statType;
-        //private static List<>
+        private static List<Attack> _allAttacks;
         #endregion
         #region Properties & Methods
         public string Name
