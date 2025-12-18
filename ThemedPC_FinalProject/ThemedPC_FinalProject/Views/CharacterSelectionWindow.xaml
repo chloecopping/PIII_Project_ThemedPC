@@ -22,8 +22,9 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Button Margin="10,232,0,102" Height="25" Width="40" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_AddClicked">
-            <Image Source="/Images/AddPokeBtn.png" Height="15"/>
+        <Button Margin="10,232,0,102" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_AddClicked"
+                Background="#00B7C7" BorderBrush="Transparent">
+            <Image Source="/Images/AddPokeBtn.png" Width="53" Height="28"/>
         </Button>
         
         <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0" Click="Btn_LoadClicked"/>
