@@ -41,7 +41,7 @@ namespace ThemedPC_FinalProject.Models
         /// <summary>
         /// Property for a Pokemon's Elemental Type
         /// </summary>
-        public virtual PokemonType Type
+        public virtual PokemonType PrimaryType
         {
             get 
             {
@@ -76,7 +76,7 @@ namespace ThemedPC_FinalProject.Models
             const double REUGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == this.Type)
+            if (attackType == this.PrimaryType)
             {
                 return BONUS_ATTACK;
             }
@@ -89,7 +89,7 @@ namespace ThemedPC_FinalProject.Models
         /// <returns>double</returns>
         public virtual double TypeAdvantage(PokemonType attackType)
         {
-            return AdvantageChart[(int)attackType,(int)Type];
+            return AdvantageChart[(int)attackType,(int)PrimaryType];
             // Example if the attack if Fire and the opponent is Grass, it returns 2 for 2x damage
         }
         /// <summary>
@@ -127,7 +127,7 @@ namespace ThemedPC_FinalProject.Models
         #region Constructor
         public OneElementalType(PokemonType type)
         {
-            Type = type;
+            PrimaryType = type;
             AdvantageChart = new double[TYPE_COUNT, TYPE_COUNT];
             PopulateAdvantageArray();
         }

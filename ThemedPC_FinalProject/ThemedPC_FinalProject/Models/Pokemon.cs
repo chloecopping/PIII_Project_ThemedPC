@@ -184,7 +184,7 @@
         {
             get
             {
-                return _pokemonType.Type;
+                return _pokemonType.PrimaryType;
             }
         }
         #endregion
