@@ -58,5 +58,10 @@ namespace ThemedPC_FinalProject.Views
                 MessageBox.Show("Error saving data");
             }
         }
+
+        private void Btn_CreateClicked(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }
