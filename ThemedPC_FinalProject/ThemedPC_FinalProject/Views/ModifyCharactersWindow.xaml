@@ -119,36 +119,38 @@
 
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
             <ListBox Margin="0 -116 0 0">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Label Content="Name:" FontWeight="Bold"/>
+                        <Label Content="{Binding Name}" Grid.Column="1"/>
 
-                <Label Content="Name:" FontWeight="Bold"/>
-                <Label Content="{Binding Name}" Grid.Column="1"/>
+                        <Label Content="Primary Type:" FontWeight="Bold"/>
+                        <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
 
-                <Label Content="Primary Type:" FontWeight="Bold"/>
-                <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
+                        <Label Content="Secondary Type:" FontWeight="Bold"/>
+                        <Label Content="{Binding SecondaryType}" Grid.Column="1"/>
 
-                <Label Content="Secondary Type:" FontWeight="Bold"/>
-                <Label Content="{Binding SecondaryType}" Grid.Column="1"/>
+                        <Label Content="Front Image Url:" FontWeight="Bold"/>
+                        <Label Content="{Binding FrontUrl}" Grid.Column="1"/>
 
-                <Label Content="Front Image Url:" FontWeight="Bold"/>
-                <Label Content="{Binding FrontUrl}" Grid.Column="1"/>
+                        <Label Content="Back Image Url:"  FontWeight="Bold"/>
+                        <Label Content="{Binding BackUrl}" Grid.Column="1"/>
 
-                <Label Content="Back Image Url:"  FontWeight="Bold"/>
-                <Label Content="{Binding BackUrl}" Grid.Column="1"/>
+                        <Label Content="Description:" FontWeight="Bold"/>
+                        <Label Content="{Binding Description}" Grid.Column="1"/>
 
-                <Label Content="Description:" FontWeight="Bold"/>
-                <Label Content="{Binding Description}" Grid.Column="1"/>
+                        <Label Content="Stats:" FontWeight="Bold"/>
 
-                <Label Content="Stats:" FontWeight="Bold"/>
+                        <Label Content="HP:" FontWeight="Bold"/>
+                        <Label Content="{Binding HP}" Grid.Column="1"/>
 
-                <Label Content="HP:" FontWeight="Bold"/>
-                <Label Content="{Binding HP}" Grid.Column="1"/>
+                        <Label Content="Physical Attack:" FontWeight="Bold"/>
+                        <Label Content="{Binding PhysicalAttack}" Grid.Column="1"/>
 
-                <Label Content="Physical Attack:" FontWeight="Bold"/>
-                <Label Content="{Binding PhysicalAttack}" Grid.Column="1"/>
-
-                <Label Content="Special Attack:" FontWeight="Bold"/>
-                <Label Content="{Binding SpecialAttack}" Grid.Column="1"/>
-
+                        <Label Content="Special Attack:" FontWeight="Bold"/>
+                        <Label Content="{Binding SpecialAttack}" Grid.Column="1"/>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
             </ListBox>
         </Grid>
     </Grid>
