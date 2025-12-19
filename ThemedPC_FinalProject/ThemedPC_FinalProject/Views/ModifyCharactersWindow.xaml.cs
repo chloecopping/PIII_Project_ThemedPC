@@ -1,5 +1,6 @@
 ﻿using Microsoft.Win32;
 using System.Collections.ObjectModel;
+using System.Text;
 using System.Windows;
 using ThemedPC_FinalProject.Models;
 
@@ -44,7 +45,9 @@ namespace ThemedPC_FinalProject.Views
         {
             try
             {
+                StringBuilder allPoke = new StringBuilder();
 
+                for
             }
             catch (Exception) 
             {
