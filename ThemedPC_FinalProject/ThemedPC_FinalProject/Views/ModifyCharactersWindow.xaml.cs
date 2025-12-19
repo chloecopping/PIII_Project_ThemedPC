@@ -21,7 +21,7 @@ namespace ThemedPC_FinalProject.Views
         }
 
         private string _locationToSave;
-        private string _saveCount;
+        private int _saveCount;
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
         {
             if (string.IsNullOrEmpty(_locationToSave))
