@@ -24,9 +24,9 @@
 
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="auto"/>
-            <ColumnDefinition Width="100"/>
-            <ColumnDefinition Width="400"/>
+            <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
@@ -117,9 +117,11 @@
             <Button Content="Delete" Width="100" Grid.Column="1"/>
         </Grid>
 
-        <ListBox Grid.Row="1" Grid.Column="3">
-            
-        </ListBox>
+        <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
+            <ListBox Margin="0 -116 0 0">
+                
+            </ListBox>
+        </Grid>
     </Grid>
 </Window>
 
