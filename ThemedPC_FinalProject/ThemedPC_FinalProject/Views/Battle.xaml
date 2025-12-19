@@ -95,9 +95,10 @@
                     Background="Transparent"
                     Margin="50,20,0,0"/>
                 <TextBlock 
+                    x:Name="SecondaryType"
                     Grid.Column="0"
                     Grid.Row="1"
-                    Text="{Binding SecondaryType}"
+                    Text=""
                     Height="20"
                     Width="75"
                     Grid.RowSpan="2"

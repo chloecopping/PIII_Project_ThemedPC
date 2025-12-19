@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace ThemedPC_FinalProject.Models
 {
-    internal class TwoElementalType : OneElementalType
+    public class TwoElementalType : OneElementalType
     {
         #region Data Fields & Constants
         private PokemonType _Type;
@@ -25,12 +25,12 @@ namespace ThemedPC_FinalProject.Models
                 _Type = value;
             }
         }
-        public override double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
+        public override double STAB(PokemonType attackType, PokemonType primarytype)
         {
             const double REGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == primarytype || attackType == secondaryType)
+            if (attackType == primarytype)
             {
                 return BONUS_ATTACK; //returns 1.5
             }

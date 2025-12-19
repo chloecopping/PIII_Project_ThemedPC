@@ -29,7 +29,7 @@ namespace ThemedPC_FinalProject.Models
         Fairy,
         None
     }
-    internal class OneElementalType
+    public class OneElementalType
     {
         #region Data Fields & Constants
         private PokemonType _type;
@@ -72,7 +72,7 @@ namespace ThemedPC_FinalProject.Models
         /// </summary>
         /// <param name="attackType"></param>
         /// <returns>double</returns>
-        public virtual double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
+        public virtual double STAB(PokemonType attackType, PokemonType primarytype)
         {
             const double REUGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;

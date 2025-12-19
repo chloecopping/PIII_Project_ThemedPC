@@ -1,6 +1,4 @@
-﻿using System.Diagnostics.CodeAnalysis;
-
-namespace ThemedPC_FinalProject.Models
+﻿namespace ThemedPC_FinalProject.Models
 {
     public class Pokemon
     {
@@ -13,7 +11,7 @@ namespace ThemedPC_FinalProject.Models
         private double _physicalDefenseStat;
         private double _specialDefenseStat;
         private OneElementalType _pokemonType;
-        private TwoElementalType _pokemonType2;
+        private PokemonType _secondaryType;
         private string _imageFront;
         private string _imageBack;
         private string _description;
@@ -156,14 +154,15 @@ namespace ThemedPC_FinalProject.Models
                         PokemonType primaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
                         _pokemonType = new OneElementalType(primaryType);
+                        _secondaryType = PokemonType.None;
                     }
                     else
                     {
                         PokemonType primaryType = new PokemonType();
                         PokemonType secondaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
-                        secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
-                        _pokemonType2 = new TwoElementalType(primaryType, secondaryType);
+                        _secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
+                        _pokemonType = new TwoElementalType(primaryType, _secondaryType);
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
@@ -186,20 +185,16 @@ namespace ThemedPC_FinalProject.Models
         {
             get
             {
-                if (_pokemonType is not null)
-                    return _pokemonType.PrimaryType;
-                else
-                    return _pokemonType2.PrimaryType;
+                return _pokemonType.PrimaryType;
             }
         }
         public PokemonType SecondaryType
         {
             get
             {
-                if (_pokemonType2 is not null)
-                    return _pokemonType2.SecondaryType;
-                else
-                    return PokemonType.None;
+                if (_secondaryType is not PokemonType.None)
+                    return _secondaryType;
+                return PokemonType.None;
             }
         }
         public Attack[] MoveSet
