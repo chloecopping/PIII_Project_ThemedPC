@@ -29,7 +29,7 @@
         <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 10"/>
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="1" Grid.Column="1" x:Name="PrimaryType">
+        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="PrimaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -50,8 +50,8 @@
             <ComboBoxItem>Fairy</ComboBoxItem>
         </ComboBox>
 
-        <Label Content="Secondary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="2" Grid.Column="2" x:Name="SecondaryType">
+        <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
+        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="SecondaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
