@@ -26,7 +26,8 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 50"/>
+        <Label Content="Name:" Margin="0 100 0 0" Grid.Row="0" Grid.Column="0"/>
+        <TextBox x:Name="txtPName"  Grid.Row="0" Grid.Column="1" Width="100" Margin="0 100 0 50" />
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
         <ComboBox Grid.Row="1" Grid.Column="1" Width="100" Margin="0 0 0 50" x:Name="PrimaryType">
@@ -74,8 +75,12 @@
             <ComboBoxItem>None</ComboBoxItem>
         </ComboBox>
 
-        <Label Content="Image Url:" Grid.Row="3" Grid.Column="0" Margin="0 0 0 50"/>
+        <Label Content="Image Url:" Grid.Row="3" Grid.Column="0"/>
+        <TextBox x:Name="txtImgUrl"  Grid.Row="3" Grid.Column="1" Width="100" Margin="0 0 0 50" />
 
-        <Label Content="Description:" Grid.Row="4" Grid.Column="0"  Margin="0 0 0 50"/>
+
+         <Label Content="Description:" Grid.Row="4" Grid.Column="0"/>
+        <TextBox x:Name="txtDescription"  Grid.Row="4" Grid.Column="1" Width="100" Margin="0 0 0 50" />
+
     </Grid>
 </Window>
