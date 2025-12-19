@@ -1,17 +1,6 @@
 ﻿using Microsoft.Win32;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.Collections.ObjectModel;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
 
 namespace ThemedPC_FinalProject.Views
@@ -21,9 +10,12 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharactersWindow : Window
     {
+        private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Visitor>();
+
         public ModifyCharactersWindow()
         {
             InitializeComponent();
+            lbPokemon.ItemsSource = _pokemon;
         }
 
         private string _locationToSave;
@@ -35,13 +27,13 @@ namespace ThemedPC_FinalProject.Views
                 SaveFileDialog saveFileDialog = new SaveFileDialog();
                 saveFileDialog.Filter = "CSV File | *.csv";
 
-                if(saveFileDialog.ShowDialog() == true)
+                if (saveFileDialog.ShowDialog() == true)
                 {
                     _locationToSave = saveFileDialog.FileName;
                 }
             }
 
-            if(!string.IsNullOrEmpty(_locationToSave))
+            if (!string.IsNullOrEmpty(_locationToSave))
             {
                 WritePokeToFile();
                 _saveCount = _pokemon.Count;
