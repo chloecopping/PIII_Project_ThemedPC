@@ -19,6 +19,7 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
         
 
@@ -103,7 +104,12 @@
 
 
         <Label Content="Special Attack:" Grid.Row="9" Grid.Column="0"/>
-        <TextBox x:Name="txtSpecial"  Grid.Row="9" Grid.Column="1" Width="100" />
+        <TextBox x:Name="txtSpecial"  Grid.Row="9" Grid.Column="1" Width="100"/>
+
+
+        <Grid Grid.Row="10">
+            
+        </Grid>
 
     </Grid>
 </Window>
