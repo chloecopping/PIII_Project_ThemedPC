@@ -16,9 +16,15 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
 
+
         <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
@@ -26,11 +32,11 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Label Content="Name:" Margin="0 100 0 0" Grid.Row="0" Grid.Column="0"/>
-        <TextBox x:Name="txtPName"  Grid.Row="0" Grid.Column="1" Width="100" Margin="0 100 0 50" />
+        <Label Content="Name:" Grid.Row="0" Grid.Column="0"/>
+        <TextBox x:Name="txtPName"  Grid.Row="0" Grid.Column="1" Width="100" />
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" Margin="0 0 0 50" x:Name="PrimaryType">
+        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="PrimaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -52,7 +58,7 @@
         </ComboBox>
 
         <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
-        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" Margin="0 0 0 50" x:Name="SecondaryType">
+        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="SecondaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -75,12 +81,79 @@
             <ComboBoxItem>None</ComboBoxItem>
         </ComboBox>
 
-        <Label Content="Image Url:" Grid.Row="3" Grid.Column="0"/>
-        <TextBox x:Name="txtImgUrl"  Grid.Row="3" Grid.Column="1" Width="100" Margin="0 0 0 50" />
+        <Label Content="Front Image Url:" Grid.Row="3" Grid.Column="0"/>
+        <TextBox x:Name="txtFrontImgUrl"  Grid.Row="3" Grid.Column="1" Width="100"/>
+
+        <Label Content="Back Image Url:" Grid.Row="4" Grid.Column="0"/>
+        <TextBox x:Name="txtBackImgUrl"  Grid.Row="4" Grid.Column="1" Width="100" />
 
 
-         <Label Content="Description:" Grid.Row="4" Grid.Column="0"/>
-        <TextBox x:Name="txtDescription"  Grid.Row="4" Grid.Column="1" Width="100" Margin="0 0 0 50" />
+        <Label Content="Description:" Grid.Row="5" Grid.Column="0"/>
+        <TextBox x:Name="txtDescription"  Grid.Row="5" Grid.Column="1" Width="100" />
 
+        <Label Content="Stats:" Grid.Row="6" Margin="0 100 0 0"/>
+
+
+        <Label Content="HP:" Grid.Row="7" Grid.Column="0"/>
+        <TextBox x:Name="txtHP"  Grid.Row="7" Grid.Column="1" Width="100" />
+
+
+        <Label Content="Physical Attack:" Grid.Row="8" Grid.Column="0"/>
+        <TextBox x:Name="txtPhys"  Grid.Row="8" Grid.Column="1" Width="100" />
+
+
+        <Label Content="Special Attack:" Grid.Row="9" Grid.Column="0"/>
+        <TextBox x:Name="txtSpecial"  Grid.Row="9" Grid.Column="1" Width="100"/>
+
+
+        <Grid Grid.Row="9" Grid.Column="2" Margin="20 0 0 0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="auto"/>
+                <ColumnDefinition Width="auto"/>
+                <ColumnDefinition Width="auto"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Content="Save" Width="100" Grid.Column="0" Margin="200 0 20 0"/>
+            <Button Content="Delete" Width="100" Grid.Column="1"/>
+        </Grid>
+
+        <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
+            <ListBox Margin="0 -116 0 0">
+
+                <Label Content="Name:" FontWeight="Bold"/>
+                <Label Content="{Binding Name}" Grid.Column="1"/>
+
+                <Label Content="Primary Type:" FontWeight="Bold"/>
+                <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
+
+                <Label Content="Secondary Type:" FontWeight="Bold"/>
+                <Label Content="{Binding SecondaryType}" Grid.Column="1"/>
+
+                <Label Content="Front Image Url:" FontWeight="Bold"/>
+                <Label Content="{Binding FrontUrl}" Grid.Column="1"/>
+
+                <Label Content="Back Image Url:"  FontWeight="Bold"/>
+                <Label Content="{Binding BackUrl}" Grid.Column="1"/>
+
+                <Label Content="Description:" FontWeight="Bold"/>
+                <Label Content="{Binding Description}" Grid.Column="1"/>
+
+                <Label Content="Stats:" FontWeight="Bold"/>
+
+                <Label Content="HP:" FontWeight="Bold"/>
+                <Label Content="{Binding HP}" Grid.Column="1"/>
+
+                <Label Content="Physical Attack:" FontWeight="Bold"/>
+                <Label Content="{Binding PhysicalAttack}" Grid.Column="1"/>
+
+                <Label Content="Special Attack:" FontWeight="Bold"/>
+                <Label Content="{Binding SpecialAttack}" Grid.Column="1"/>
+
+            </ListBox>
+        </Grid>
     </Grid>
 </Window>
+
+    
+    
+    

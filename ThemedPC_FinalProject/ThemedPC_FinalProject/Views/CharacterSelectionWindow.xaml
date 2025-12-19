@@ -62,22 +62,22 @@
             </Button>
             <Button Height="90" Width="90" Grid.Column="3" Grid.Row="0" Click="Btn_ClickPokemon3"
                             x:Name="Bulbasaur"
-                            x:Uid="3" RenderTransformOrigin="2.122,1.534">
+                            x:Uid="3">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"/>
             </Button>
             <Button Height="90" Width="90"  Grid.Column="0" Grid.Row="1" Click="Btn_ClickPokemon5" 
                         x:Name="Pikachu"
-                        x:Uid="4" RenderTransformOrigin="2.122,1.534">
+                        x:Uid="4">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"/>
             </Button>
             <Button Height="90" Width="90"  Grid.Column="1" Grid.Row="1" Click="Btn_ClickPokemon6"
                         x:Name="Glaceon"
-                        x:Uid="5" RenderTransformOrigin="2.122,1.534">
+                        x:Uid="5">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png"/>
             </Button>
             <Button Height="90" Width="90"  Grid.Column="2" Grid.Row="1" Click="Btn_ClickPokemon7"
                        x:Name="Machop"
-                       x:Uid="6" RenderTransformOrigin="2.122,1.534">
+                       x:Uid="6">
                 <Image Source="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png"/>
             </Button>
             <Button Content="Pokemon" Height="90" Width="90"  Grid.Column="3" Grid.Row="1" Click="Btn_ClickPokemon8"/>
