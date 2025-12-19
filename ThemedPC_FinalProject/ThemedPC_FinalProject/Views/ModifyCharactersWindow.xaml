@@ -21,6 +21,7 @@
             <ColumnDefinition Width="auto"/>
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
-        
+
+        <Label Content="Name" Grid.Row="2" Grid.Column="0"/>
     </Grid>
 </Window>
