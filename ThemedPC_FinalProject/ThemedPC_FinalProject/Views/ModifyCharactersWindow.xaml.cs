@@ -3,6 +3,7 @@ using System.Collections.ObjectModel;
 using System.Text;
 using System.Windows;
 using ThemedPC_FinalProject.Models;
+using System.IO;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -47,7 +48,10 @@ namespace ThemedPC_FinalProject.Views
             {
                 StringBuilder allPoke = new StringBuilder();
 
-                for
+                foreach (Pokemon pokemon in _pokemon)
+                    allPoke.Append(pokemon.CSVData);
+
+                File.WriteAllText(_locationToSave, allPoke.ToString());
             }
             catch (Exception) 
             {
