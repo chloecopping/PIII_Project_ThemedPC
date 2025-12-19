@@ -14,6 +14,7 @@ using System.Windows.Shapes;
 using ThemedPC_FinalProject.Views;
 using ThemedPC_FinalProject.repo;
 using ThemedPC_FinalProject.Models;
+using System.Security.Cryptography.Pkcs;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -22,11 +23,15 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class Battle : Window
     {
+        private Pokemon player = null;
+        private Pokemon npc = null;
         public Battle(Pokemon p1, Pokemon p2)
         {
             InitializeComponent();
             NPCSection.DataContext = p2;
             PlayerSection.DataContext = p1;
+            player = p1;
+            npc = p2;
         }
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
@@ -34,7 +39,6 @@ namespace ThemedPC_FinalProject.Views
             Winner winnerWindow = new Winner();
             winnerWindow.Show();
             this.Close();
-            
         }
 
         private void Btn_FightClicked(object sender, RoutedEventArgs e)
@@ -59,6 +63,26 @@ namespace ThemedPC_FinalProject.Views
             Attack2.Visibility = Visibility.Collapsed;
             Attack3.Visibility = Visibility.Collapsed;
             Attack4.Visibility = Visibility.Collapsed;
+        }
+
+        private void Attack1_Click(object sender, RoutedEventArgs e)
+        {
+            const int ATTACK1 = 0;
+        }
+
+        private void Attack2_Click(object sender, RoutedEventArgs e)
+        {
+            const int ATTACK2 = 1;
+        }
+
+        private void Attack3_Click(object sender, RoutedEventArgs e)
+        {
+            const int ATTACK3 = 2;
+        }
+
+        private void Attack4_Click(object sender, RoutedEventArgs e)
+        {
+            const int ATTACK3 = 2;
         }
     }
 }

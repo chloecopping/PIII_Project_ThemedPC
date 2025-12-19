@@ -138,7 +138,6 @@ namespace ThemedPC_FinalProject
             Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count)];
             return NPC;
         }
-
         private void Btn_AddClicked(object sender, RoutedEventArgs e)
         {
             ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow();

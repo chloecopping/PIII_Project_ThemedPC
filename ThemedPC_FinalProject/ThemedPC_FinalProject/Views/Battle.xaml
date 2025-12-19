@@ -131,7 +131,8 @@
                     Visibility="Collapsed"
                     BorderThickness="0"
                     Margin="0,0,40,20"
-                    x:Name="Attack1">
+                    x:Name="Attack1"
+                    Click="Attack1_Click">
                     <Image Source="/Images/Pick_A_Move.png"/>
                 </Button>
                 <Button
@@ -144,7 +145,7 @@
                     BorderThickness="0"
                     Margin="40,0,0,20"
                     Grid.RowSpan="2"
-                    
+                    Click="Attack2_Click"
                     x:Name="Attack2">
                     <Image Source="/Images/Pick_A_Move.png"/>
                 </Button>
@@ -158,6 +159,7 @@
                     Visibility="Collapsed"
                     BorderThickness="0"
                     Margin="40,0,0,0"
+                    Click="Attack3_Click"
                     x:Name="Attack3">
                     <Image Source="/Images/Pick_A_Move.png"/>
                 </Button>
@@ -170,6 +172,7 @@
                     Visibility="Collapsed"
                     BorderThickness="0"
                     Margin="0,0,40,0"
+                    Click="Attack4_Click"
                     x:Name="Attack4">
                     <Image Source="/Images/Pick_A_Move.png"/>
                 </Button>

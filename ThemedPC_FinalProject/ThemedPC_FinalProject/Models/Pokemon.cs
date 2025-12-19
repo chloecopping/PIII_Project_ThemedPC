@@ -15,7 +15,9 @@
         private string _imageFront;
         private string _imageBack;
         private string _description;
-        // Create Array of Attacks (class)
+        private Attack[] _moveset = new Attack[MAX_ATTACKS];
+
+        const int MAX_ATTACKS = 4;
         #endregion
         #region Properties & Methods
         public string Name
