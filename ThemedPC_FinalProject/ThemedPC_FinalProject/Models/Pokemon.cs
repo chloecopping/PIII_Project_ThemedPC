@@ -134,9 +134,9 @@
         public double DealDamage(Attack attack)
         {
             if (attack.StatType == "SpecialAttack")
-                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power);
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + SpecialAttackStat) / 2);
             else
-                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - PhysicalDefenseStat;
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + PhysicalAttackStat) / 2);
         }
         public string CSVData
         {
