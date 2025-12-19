@@ -12,6 +12,8 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
 
         <Grid.ColumnDefinitions>
@@ -22,6 +24,13 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Label Content="Name" Grid.Row="2" Grid.Column="0"/>
+        <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 10"/>
+
+        <Label Content="Type 1:" Grid.Row="1" Grid.Column="0"/>
+        <Label Content="Type 2 Input None if no 2nd type):" Grid.Row="2" Grid.Column="0" Margin="0 0 0 10"/>
+
+        <Label Content="Image Url:" Grid.Row="3" Grid.Column="0" Margin="0 0 0 10"/>
+
+        <Label Content="Description:" Grid.Row="4" Grid.Column="0"  Margin="0 0 0 10"/>
     </Grid>
 </Window>
