@@ -29,16 +29,6 @@ namespace ThemedPC_FinalProject.Views
             PlayerSection.DataContext = p1;
         }
 
-        //private void GetData()
-        //{
-        //    // TODO  IMPLEMENT SeedPokemon
-        //    // return string for image, but make 
-        //    // more methods to return attack damage and etc
-        //    List<Pokemon> pokemons = new List<Pokemon>();
-
-        //    pokemons = repo.Data.SeedPokemon();
-        //}
-
         private void btn_RunClicked(object sender, RoutedEventArgs e)
         {
             Winner winnerWindow = new Winner();
@@ -52,6 +42,10 @@ namespace ThemedPC_FinalProject.Views
             RestButton.Visibility = Visibility.Collapsed;
             RunButton.Visibility = Visibility.Collapsed;
             Return.Visibility = Visibility.Visible;
+            Attack1.Visibility = Visibility.Visible;
+            Attack2.Visibility = Visibility.Visible;
+            Attack3.Visibility = Visibility.Visible;
+            Attack4.Visibility = Visibility.Visible;
         }
 
         private void Btn_ReturnClick(object sender, RoutedEventArgs e)
@@ -60,6 +54,10 @@ namespace ThemedPC_FinalProject.Views
             RestButton.Visibility = Visibility.Visible;
             RunButton.Visibility = Visibility.Visible;
             Return.Visibility = Visibility.Collapsed;
+            Attack1.Visibility = Visibility.Collapsed;
+            Attack2.Visibility = Visibility.Collapsed;
+            Attack3.Visibility = Visibility.Collapsed;
+            Attack4.Visibility = Visibility.Collapsed;
         }
     }
 }
