@@ -113,9 +113,9 @@
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Save" Width="100" Grid.Column="0" Margin="200 0 20 0" Height="26" Click="Btn_SaveClicked"/>
-            <Button Content="Delete" Width="100" Grid.Column="1"/>
-            <Button Content="Create" Width="100" Grid.Column="2" Margin="20 0 0 0" Height="26" Click="Btn_CreateClicked"/>
+            <Button Content="Save" Width="100" Grid.Column="0" Margin="200,0,20,0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
+            <Button Content="Clear All" Width="100" Grid.Column="1"/>
+            <Button Content="Create" Width="100" Grid.Column="2" Margin="20,0,0,0" Height="26" Click="Btn_CreateClicked" VerticalAlignment="Top"/>
         </Grid>
 
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
@@ -134,7 +134,7 @@
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
                             </Grid.ColumnDefinitions>
-                            
+
                             <Label Content="Name:" FontWeight="Bold"/>
                             <Label Content="{Binding Name}" Grid.Column="0"/>
 
