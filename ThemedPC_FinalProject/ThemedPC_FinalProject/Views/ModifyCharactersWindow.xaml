@@ -8,33 +8,6 @@
         Title="ModifyCharactersWindow" Height="450" Width="800"  Background="#00B7C7">
     <Grid>
 
-        <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="*"/>
-            <ColumnDefinition Width="*"/>
-            <ColumnDefinition Width="*"/>
-        </Grid.ColumnDefinitions>
-
-        <ListBox Grid.Column="3">
-
-            <ListBox.ContextMenu>
-                <ContextMenu>
-                    <MenuItem Header="Copy Pokemon"/>
-                </ContextMenu>
-            </ListBox.ContextMenu>
-            <DataTemplate>
-                <Grid>
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="*"/>
-                    </Grid.ColumnDefinitions>
-
-                    <Label Content="Name" Grid.Column="2"/>
-                    <Label Content="{Binding Attacks}" Grid.Column="4"/>
-                </Grid>
-            </DataTemplate>
-        </ListBox>
+        
     </Grid>
 </Window>
