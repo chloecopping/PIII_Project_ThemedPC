@@ -134,7 +134,7 @@
         public double DealDamage(Attack attack)
         {
             if (attack.StatType == "SpecialAttack")
-                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - SpecialDefenseStat;
+                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power);
             else
                 return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * attack.Power) - PhysicalDefenseStat;
         }
@@ -201,6 +201,17 @@
                     return _pokemonType2.SecondaryType;
                 else
                     return PokemonType.None;
+            }
+        }
+        public Attack[] MoveSet
+        {
+            get
+            {
+                return _moveset;
+            }
+            set
+            {
+                _moveset = value;
             }
         }
         #endregion

@@ -28,10 +28,10 @@ namespace ThemedPC_FinalProject.Views
         public Battle(Pokemon p1, Pokemon p2)
         {
             InitializeComponent();
-            NPCSection.DataContext = p2;
-            PlayerSection.DataContext = p1;
             player = p1;
             npc = p2;
+            NPCSection.DataContext = npc;
+            PlayerSection.DataContext = player;
         }
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
@@ -64,10 +64,15 @@ namespace ThemedPC_FinalProject.Views
             Attack3.Visibility = Visibility.Collapsed;
             Attack4.Visibility = Visibility.Collapsed;
         }
-
+        private int AdjustAttack(Pokemon defender, Pokemon offender, int attack)
+        {
+            defender.HP -= (int)offender.DealDamage(player.MoveSet[attack]);
+            return defender.HP;
+        }
         private void Attack1_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK1 = 0;
+            NPCHealthBar.DataContext = AdjustAttack(npc,player,ATTACK1);
         }
 
         private void Attack2_Click(object sender, RoutedEventArgs e)
