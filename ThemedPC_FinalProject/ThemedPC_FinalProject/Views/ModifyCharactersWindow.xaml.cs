@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.Win32;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -24,11 +25,20 @@ namespace ThemedPC_FinalProject.Views
             InitializeComponent();
         }
 
-        private string _saveLocation;
+        private string _locationToSave;
         private string _saveCount;
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
         {
-            if (string.IsNullOrEmpty())
+            if (string.IsNullOrEmpty(_locationToSave))
+            {
+                SaveFileDialog saveFileDialog = new SaveFileDialog();
+                saveFileDialog.Filter = "CSV File | *.csv";
+
+                if(saveFileDialog.ShowDialog() == true)
+                {
+                    _locationToSave = saveFileDialog.FileName;
+                }
+            }
         }
     }
 }
