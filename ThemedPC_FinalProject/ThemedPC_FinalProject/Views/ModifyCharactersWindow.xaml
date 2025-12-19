@@ -113,7 +113,7 @@
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Save" Width="100" Grid.Column="0" Margin="200 0 20 0"/>
+            <Button Content="Save" Width="100" Grid.Column="0" Margin="200,0,20,0" Height="26" VerticalAlignment="Top" Click="Btn_SaveClicked"/>
             <Button Content="Delete" Width="100" Grid.Column="1"/>
         </Grid>
 

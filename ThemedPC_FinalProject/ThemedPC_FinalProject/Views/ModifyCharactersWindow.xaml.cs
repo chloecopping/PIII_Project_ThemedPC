@@ -23,5 +23,12 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
         }
+
+        private string _saveLocation;
+        private string _saveCount;
+        private void Btn_SaveClicked(object sender, RoutedEventArgs e)
+        {
+            if (string.IsNullOrEmpty())
+        }
     }
 }
