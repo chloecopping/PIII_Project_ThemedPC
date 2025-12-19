@@ -10,7 +10,7 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharactersWindow : Window
     {
-        private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Visitor>();
+        private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
 
         public ModifyCharactersWindow()
         {
@@ -36,8 +36,13 @@ namespace ThemedPC_FinalProject.Views
             if (!string.IsNullOrEmpty(_locationToSave))
             {
                 WritePokeToFile();
-                _saveCount = _pokemon.Count;
+                _saveCount = _pokemon.Count();
             }
+        }
+
+        private void WritePokeToFile()
+        {
+
         }
     }
 }
