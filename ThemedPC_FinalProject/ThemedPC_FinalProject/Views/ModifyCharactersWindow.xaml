@@ -26,10 +26,10 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 10"/>
+        <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 50"/>
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="PrimaryType">
+        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" Margin="0 0 0 50" x:Name="PrimaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -51,7 +51,7 @@
         </ComboBox>
 
         <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
-        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="SecondaryType">
+        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" Margin="0 0 0 50" x:Name="SecondaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -74,8 +74,8 @@
             <ComboBoxItem>None</ComboBoxItem>
         </ComboBox>
 
-        <Label Content="Image Url:" Grid.Row="3" Grid.Column="0" Margin="0 0 0 10"/>
+        <Label Content="Image Url:" Grid.Row="3" Grid.Column="0" Margin="0 0 0 50"/>
 
-        <Label Content="Description:" Grid.Row="4" Grid.Column="0"  Margin="0 0 0 10"/>
+        <Label Content="Description:" Grid.Row="4" Grid.Column="0"  Margin="0 0 0 50"/>
     </Grid>
 </Window>
