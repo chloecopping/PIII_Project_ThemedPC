@@ -26,21 +26,18 @@ namespace ThemedPC_FinalProject
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
         private ObservableCollection<Attack> _attack = new ObservableCollection<Attack>();
 
-        private void Btn_ClickSnorlax(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon1(object sender, RoutedEventArgs e)
         {
             const int FIRST_POKEMON = 0;
             Pokemon player = _pokemon[FIRST_POKEMON];
             Pokemon NPC = GetRandomPokemon();
             Battle battleWindow = new Battle(player, NPC);
             battleWindow.Show();
+            player = null;
+            NPC = null;
         }
 
-        private void Btn_LoadClicked(object sender, RoutedEventArgs e)
-        {
-
-        }
-
-        private void Btn_Charmander(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon2(object sender, RoutedEventArgs e)
         {
             const int Index = 1;
             Pokemon player = _pokemon[Index];
@@ -49,7 +46,7 @@ namespace ThemedPC_FinalProject
             battleWindow.Show();
         }
 
-        private void Btn_Bulbasaur(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon3(object sender, RoutedEventArgs e)
         {
             const int Index = 3;
             Pokemon player = _pokemon[Index];
@@ -58,79 +55,79 @@ namespace ThemedPC_FinalProject
             battleWindow.Show();
         }
 
-        private void Button_Click_2(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon4(object sender, RoutedEventArgs e)
         {
             const int Index = 3;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_3(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon5(object sender, RoutedEventArgs e)
         {
             const int Index = 4;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_4(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon6(object sender, RoutedEventArgs e)
         {
             const int Index = 5;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_5(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon7(object sender, RoutedEventArgs e)
         {
             const int Index = 6;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_6(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon8(object sender, RoutedEventArgs e)
         {
             const int Index = 7;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_7(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon9(object sender, RoutedEventArgs e)
         {
             const int Index = 8;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_8(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon10(object sender, RoutedEventArgs e)
         {
             const int Index = 9;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_9(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon11(object sender, RoutedEventArgs e)
         {
             const int Index = 10;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_10(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon12(object sender, RoutedEventArgs e)
         {
             const int Index = 11;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_11(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon13(object sender, RoutedEventArgs e)
         {
             const int Index = 12;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_12(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon14(object sender, RoutedEventArgs e)
         {
             const int Index = 13;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_13(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon15(object sender, RoutedEventArgs e)
         {
             const int Index = 14;
             Pokemon player = _pokemon[Index];
         }
 
-        private void Button_Click_14(object sender, RoutedEventArgs e)
+        private void Btn_ClickPokemon16(object sender, RoutedEventArgs e)
         {
             const int Index = 15;
             Pokemon player = _pokemon[Index];
@@ -146,6 +143,10 @@ namespace ThemedPC_FinalProject
         {
             ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow();
             modifyCharactersWindow.Show();
+        }
+        private void Btn_LoadClicked(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }
