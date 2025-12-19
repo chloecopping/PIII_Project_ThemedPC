@@ -71,5 +71,10 @@ namespace ThemedPC_FinalProject.Views
                 BtnClear_Clicked(sender, e);
             }
         }
+
+        private bool ValidateInput()
+        {
+
+        }
     }
 }
