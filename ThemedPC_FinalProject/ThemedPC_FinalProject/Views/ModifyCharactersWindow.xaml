@@ -14,6 +14,8 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
 
         <Grid.ColumnDefinitions>
@@ -26,8 +28,10 @@
 
         <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 10"/>
 
-        <Label Content="Type 1:" Grid.Row="1" Grid.Column="0"/>
-        <Label Content="Type 2 Input None if no 2nd type):" Grid.Row="2" Grid.Column="0" Margin="0 0 0 10"/>
+        <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
+        <ComboBox Grid.Row="1" Grid.Column="1" x:Name="Type1">
+            <ComboBoxItem></ComboBoxItem>
+        </ComboBox>
 
         <Label Content="Image Url:" Grid.Row="3" Grid.Column="0" Margin="0 0 0 10"/>
 
