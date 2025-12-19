@@ -29,7 +29,7 @@
         <Label Content="Name:" Grid.Row="0" Grid.Column="0" Margin="0 100 0 10"/>
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="1" Grid.Column="1" x:Name="Type1">
+        <ComboBox Grid.Row="1" Grid.Column="1" x:Name="PrimaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -48,6 +48,30 @@
             <ComboBoxItem>Dark</ComboBoxItem>
             <ComboBoxItem>Steel</ComboBoxItem>
             <ComboBoxItem>Fairy</ComboBoxItem>
+        </ComboBox>
+
+        <Label Content="Secondary Type:" Grid.Row="1" Grid.Column="0"/>
+        <ComboBox Grid.Row="2" Grid.Column="2" x:Name="SecondaryType">
+            <ComboBoxItem>Normal</ComboBoxItem>
+            <ComboBoxItem>Fire</ComboBoxItem>
+            <ComboBoxItem>Water</ComboBoxItem>
+            <ComboBoxItem>Electric</ComboBoxItem>
+            <ComboBoxItem>Grass</ComboBoxItem>
+            <ComboBoxItem>Ice</ComboBoxItem>
+            <ComboBoxItem>Fighting</ComboBoxItem>
+            <ComboBoxItem>Poison</ComboBoxItem>
+            <ComboBoxItem>Ground</ComboBoxItem>
+            <ComboBoxItem>Flying</ComboBoxItem>
+            <ComboBoxItem>Psychic</ComboBoxItem>
+            <ComboBoxItem>Bug</ComboBoxItem>
+            <ComboBoxItem>Rock</ComboBoxItem>
+            <ComboBoxItem>Ghost</ComboBoxItem>
+            <ComboBoxItem>Dragon</ComboBoxItem>
+            <ComboBoxItem>Dark</ComboBoxItem>
+            <ComboBoxItem>Steel</ComboBoxItem>
+            <ComboBoxItem>Fairy</ComboBoxItem>
+            <ComboBoxItem>Fairy</ComboBoxItem>
+            <ComboBoxItem>None</ComboBoxItem>
         </ComboBox>
 
         <Label Content="Image Url:" Grid.Row="3" Grid.Column="0" Margin="0 0 0 10"/>
