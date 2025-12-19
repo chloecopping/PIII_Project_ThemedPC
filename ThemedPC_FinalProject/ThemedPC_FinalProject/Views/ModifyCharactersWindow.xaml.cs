@@ -42,7 +42,14 @@ namespace ThemedPC_FinalProject.Views
 
         private void WritePokeToFile()
         {
+            try
+            {
 
+            }
+            catch (Exception) 
+            {
+                MessageBox.Show("Error saving data");
+            }
         }
     }
 }
