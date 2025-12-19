@@ -8,6 +8,13 @@
         Title="ModifyCharactersWindow" Height="450" Width="800"  Background="#00B7C7">
     <Grid>
 
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
         
     </Grid>
 </Window>
