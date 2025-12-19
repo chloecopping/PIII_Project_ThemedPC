@@ -1,4 +1,6 @@
-﻿namespace ThemedPC_FinalProject.Models
+﻿using System.Diagnostics.CodeAnalysis;
+
+namespace ThemedPC_FinalProject.Models
 {
     public class Pokemon
     {
@@ -131,12 +133,9 @@
                 _maxHP = value;
             }
         }
-        public double DealDamage(Attack attack)
+        public double DealDamage()
         {
-            if (attack.StatType == "SpecialAttack")
-                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + SpecialAttackStat) / 2);
-            else
-                return (_pokemonType.STAB(attack.Type) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + PhysicalAttackStat) / 2);
+            return 0;
         }
         public string CSVData
         {

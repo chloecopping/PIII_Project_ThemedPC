@@ -25,12 +25,12 @@ namespace ThemedPC_FinalProject.Models
                 _Type = value;
             }
         }
-        public override double STAB(PokemonType attackType)
+        public override double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
         {
             const double REGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == SecondaryType || attackType == base.PrimaryType)
+            if (attackType == primarytype || attackType == secondaryType)
             {
                 return BONUS_ATTACK; //returns 1.5
             }
@@ -38,7 +38,7 @@ namespace ThemedPC_FinalProject.Models
         }
         public override double TypeAdvantage(PokemonType attackType)
         {
-            return base.TypeAdvantage(attackType) * AdvantageChart[(int)attackType, (int)PrimaryType];
+            return base.TypeAdvantage(attackType) * AdvantageChart[(int)attackType, (int)SecondaryType];
         }
         #endregion
         #region Constructor

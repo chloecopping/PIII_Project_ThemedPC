@@ -72,12 +72,12 @@ namespace ThemedPC_FinalProject.Models
         /// </summary>
         /// <param name="attackType"></param>
         /// <returns>double</returns>
-        public virtual double STAB(PokemonType attackType)
+        public virtual double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
         {
             const double REUGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == this.PrimaryType)
+            if (attackType == primarytype)
             {
                 return BONUS_ATTACK;
             }
@@ -91,7 +91,7 @@ namespace ThemedPC_FinalProject.Models
         public virtual double TypeAdvantage(PokemonType attackType)
         {
             return AdvantageChart[(int)attackType,(int)PrimaryType];
-            // Example if the attack if Fire and the opponent is Grass, it returns 2 for 2x damage
+            // Example if the attack if Fire and the player is Grass, it returns 2 for 2x damage
         }
         /// <summary>
         /// Populates the AdvantageChart Array

@@ -66,7 +66,7 @@ namespace ThemedPC_FinalProject.Views
         }
         private int AdjustAttack(Pokemon defender, Pokemon offender, int attack)
         {
-            defender.HP -= (int)offender.DealDamage(player.MoveSet[attack]);
+            defender.HP -= (int)offender.DealDamage();
             return defender.HP;
         }
         private void Attack1_Click(object sender, RoutedEventArgs e)
