@@ -19,7 +19,6 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
-            <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
         
 
@@ -92,15 +91,19 @@
         <Label Content="Description:" Grid.Row="5" Grid.Column="0"/>
         <TextBox x:Name="txtDescription"  Grid.Row="5" Grid.Column="1" Width="100" />
 
-        <Label Content="Stats:" Grid.Row="6"/>
+        <Label Content="Stats:" Grid.Row="6" Margin="0 20 0 0"/>
+
 
         <Label Content="HP:" Grid.Row="7" Grid.Column="0"/>
+        <TextBox x:Name="txtHP"  Grid.Row="7" Grid.Column="1" Width="100" />
+
 
         <Label Content="Physical Attack:" Grid.Row="8" Grid.Column="0"/>
+        <TextBox x:Name="txtPhys"  Grid.Row="8" Grid.Column="1" Width="100" />
+
 
         <Label Content="Special Attack:" Grid.Row="9" Grid.Column="0"/>
-
-        <Label Content="Description:" Grid.Row="10" Grid.Column="0"/>
+        <TextBox x:Name="txtSpecial"  Grid.Row="9" Grid.Column="1" Width="100" />
 
     </Grid>
 </Window>
