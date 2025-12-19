@@ -14,13 +14,13 @@ namespace ThemedPC_FinalProject
         public CharacterSelectionWindow()
         {
             InitializeComponent();
-            foreach (Pokemon pokemon in Data.SeedPokemon())
-            {
-                _pokemon.Add(pokemon);
-            }
             foreach (Attack attack in Data.SeedAttacks())
             {
                 _attack.Add(attack);
+            }
+            foreach (Pokemon pokemon in Data.SeedPokemon())
+            {
+                _pokemon.Add(pokemon);
             }
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();

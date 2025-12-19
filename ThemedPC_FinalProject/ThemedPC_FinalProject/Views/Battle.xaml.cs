@@ -36,7 +36,7 @@ namespace ThemedPC_FinalProject.Views
             this.Close();
         }
 
-        private void Btn_Attack(object sender, RoutedEventArgs e)
+        private void Btn_FightClicked(object sender, RoutedEventArgs e)
         {
             AttackButton.Visibility = Visibility.Collapsed;
             RestButton.Visibility = Visibility.Collapsed;
