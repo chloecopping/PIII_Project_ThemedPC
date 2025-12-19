@@ -1,16 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
+﻿using Microsoft.Win32;
+using System.Collections.ObjectModel;
 using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
+using ThemedPC_FinalProject.Models;
+using System.IO;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -19,9 +12,56 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharactersWindow : Window
     {
+        private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
+
         public ModifyCharactersWindow()
         {
             InitializeComponent();
+            lbPokemon.ItemsSource = _pokemon;
+        }
+
+        private string _locationToSave;
+        private int _saveCount;
+        private void Btn_SaveClicked(object sender, RoutedEventArgs e)
+        {
+            if (string.IsNullOrEmpty(_locationToSave))
+            {
+                SaveFileDialog saveFileDialog = new SaveFileDialog();
+                saveFileDialog.Filter = "CSV File | *.csv";
+
+                if (saveFileDialog.ShowDialog() == true)
+                {
+                    _locationToSave = saveFileDialog.FileName;
+                }
+            }
+
+            if (!string.IsNullOrEmpty(_locationToSave))
+            {
+                WritePokeToFile();
+                _saveCount = _pokemon.Count();
+            }
+        }
+
+        private void WritePokeToFile()
+        {
+            try
+            {
+                StringBuilder allPoke = new StringBuilder();
+
+                foreach (Pokemon pokemon in _pokemon)
+                    allPoke.Append(pokemon.CSVData);
+
+                File.WriteAllText(_locationToSave, allPoke.ToString());
+            }
+            catch (Exception) 
+            {
+                MessageBox.Show("Error saving data");
+            }
+        }
+
+        private void Btn_CreateClicked(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }

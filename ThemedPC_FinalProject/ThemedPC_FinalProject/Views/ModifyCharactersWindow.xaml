@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ThemedPC_FinalProject.Views"
         mc:Ignorable="d"
-        Title="ModifyCharactersWindow" Height="450" Width="800"  Background="#00B7C7">
+        Title="ModifyCharactersWindow" SizeToContent="WidthAndHeight" Background="#00B7C7">
     <Grid>
 
         <Grid.RowDefinitions>
@@ -113,42 +113,59 @@
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Save" Width="100" Grid.Column="0" Margin="200 0 20 0"/>
+            <Button Content="Save" Width="100" Grid.Column="0" Margin="200 0 20 0" Height="26" Click="Btn_SaveClicked"/>
             <Button Content="Delete" Width="100" Grid.Column="1"/>
+            <Button Content="Create" Width="100" Grid.Column="2" Margin="20 0 0 0" Height="26" Click="Btn_CreateClicked"/>
         </Grid>
 
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
-            <ListBox Margin="0 -116 0 0">
+            <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                            </Grid.ColumnDefinitions>
+                            
+                            <Label Content="Name:" FontWeight="Bold"/>
+                            <Label Content="{Binding Name}" Grid.Column="0"/>
 
-                <Label Content="Name:" FontWeight="Bold"/>
-                <Label Content="{Binding Name}" Grid.Column="1"/>
+                            <Label Content="Primary Type:" FontWeight="Bold"/>
+                            <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
 
-                <Label Content="Primary Type:" FontWeight="Bold"/>
-                <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
+                            <Label Content="Secondary Type:" FontWeight="Bold"/>
+                            <Label Content="{Binding SecondaryType}" Grid.Column="2"/>
 
-                <Label Content="Secondary Type:" FontWeight="Bold"/>
-                <Label Content="{Binding SecondaryType}" Grid.Column="1"/>
+                            <Label Content="Front Image Url:" FontWeight="Bold"/>
+                            <Label Content="{Binding FrontUrl}" Grid.Column="3"/>
 
-                <Label Content="Front Image Url:" FontWeight="Bold"/>
-                <Label Content="{Binding FrontUrl}" Grid.Column="1"/>
+                            <Label Content="Back Image Url:"  FontWeight="Bold"/>
+                            <Label Content="{Binding BackUrl}" Grid.Column="4"/>
 
-                <Label Content="Back Image Url:"  FontWeight="Bold"/>
-                <Label Content="{Binding BackUrl}" Grid.Column="1"/>
+                            <Label Content="Description:" FontWeight="Bold"/>
+                            <Label Content="{Binding Description}" Grid.Column="5"/>
 
-                <Label Content="Description:" FontWeight="Bold"/>
-                <Label Content="{Binding Description}" Grid.Column="1"/>
+                            <Label Content="Stats:" FontWeight="Bold"/>
 
-                <Label Content="Stats:" FontWeight="Bold"/>
+                            <Label Content="HP:" FontWeight="Bold"/>
+                            <Label Content="{Binding HP}" Grid.Column="6"/>
 
-                <Label Content="HP:" FontWeight="Bold"/>
-                <Label Content="{Binding HP}" Grid.Column="1"/>
+                            <Label Content="Physical Attack:" FontWeight="Bold"/>
+                            <Label Content="{Binding PhysicalAttack}" Grid.Column="7"/>
 
-                <Label Content="Physical Attack:" FontWeight="Bold"/>
-                <Label Content="{Binding PhysicalAttack}" Grid.Column="1"/>
-
-                <Label Content="Special Attack:" FontWeight="Bold"/>
-                <Label Content="{Binding SpecialAttack}" Grid.Column="1"/>
-
+                            <Label Content="Special Attack:" FontWeight="Bold"/>
+                            <Label Content="{Binding SpecialAttack}" Grid.Column="8"/>
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
             </ListBox>
         </Grid>
     </Grid>
