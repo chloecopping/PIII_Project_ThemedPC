@@ -12,6 +12,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using ThemedPC_FinalProject.Models;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -38,6 +39,12 @@ namespace ThemedPC_FinalProject.Views
                 {
                     _locationToSave = saveFileDialog.FileName;
                 }
+            }
+
+            if(!string.IsNullOrEmpty(_locationToSave))
+            {
+                WritePokeToFile();
+                _saveCount = _pokemon.Count;
             }
         }
     }
