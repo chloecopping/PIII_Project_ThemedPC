@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ThemedPC_FinalProject.Views"
         mc:Ignorable="d"
-        Title="ModifyCharactersWindow" Height="450" Width="800"  Background="#00B7C7">
+        Title="ModifyCharactersWindow" SizeToContent="WidthAndHeight" Background="#00B7C7">
     <Grid>
 
         <Grid.RowDefinitions>
