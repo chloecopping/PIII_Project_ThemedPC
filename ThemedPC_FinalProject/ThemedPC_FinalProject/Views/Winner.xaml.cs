@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
+using System.IO;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -20,15 +21,31 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class Winner : Window
     {
+        private string _saveLocation = "./AppData/Stats.csv";
         public Winner(Pokemon winningPokemon)
         {
             InitializeComponent();
+            txtWins.Text = $"Wins: {Stats.Wins}";
+            txtLosses.Text = $"Losses: {Stats.Losses}";
+            WinningPokemon.DataContext = winningPokemon;
+            WriteToStatFile();
         }
 
         private void Btn_PlayAgainClicked(object sender, RoutedEventArgs e)
         {
             MainWindow mainWindow = new MainWindow();
             mainWindow.Show();
+        }
+        private void WriteToStatFile()
+        {
+            try
+            {
+                    File.WriteAllText(_saveLocation, Stats.CSVData);
+            }
+            catch (Exception)
+            {
+                MessageBox.Show("error saving the data");
+            }
         }
     }
 }

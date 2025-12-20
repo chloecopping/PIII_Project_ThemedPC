@@ -58,6 +58,9 @@
     <None Update="AppData\Pokemon.csv">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <None Update="AppData\Stats.csv">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Update="MarkDown_Files\ProjectReport.md">
       <Generator>MSBuild:Compile</Generator>
     </None>

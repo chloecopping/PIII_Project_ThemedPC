@@ -5,10 +5,39 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ThemedPC_FinalProject.Views"
         mc:Ignorable="d"
-        Title="Winner" Height="450" Width="800" Background="#00B7C7" SizeToContent="Height">
+        Title="Winner" Height="450" Width="800" Background="#00B7C7">
 
-
-    <Button Height="25" Width="65" Margin="700 400 0 0 " Click="Btn_PlayAgainClicked">
-        <Image Source="/Images/PlayAgainBtn.png"/>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Button Grid.Column="1" 
+                Grid.Row="2" 
+                Height="75" 
+                Width="180" 
+                Click="Btn_PlayAgainClicked" Background="Transparent"
+                BorderThickness="0">
+            <Image Source="/Images/PlayAgainBtn.png"/>
         </Button>
+        <Image x:Name="WinningPokemon" Source="{Binding ImageFront}" Height="200" Grid.RowSpan="3"/>
+        <TextBlock
+            x:Name="txtWins"
+            Text="Wins: " 
+            Height="20" 
+            Grid.Column="1"
+            FontFamily="Broadway"/>
+        <TextBlock 
+            x:Name="txtLosses"
+            Text="Losses:" 
+            Height="20" 
+            Margin="0,100,0,0" 
+            Grid.Column="1" 
+            FontFamily="Broadway"/>
+    </Grid>
 </Window>
