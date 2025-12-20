@@ -25,7 +25,7 @@ namespace ThemedPC_FinalProject.Views
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
         {
-            Winner winnerWindow = new Winner();
+            Winner winnerWindow = new Winner(npc);
             winnerWindow.Show();
             this.Close();
         }
@@ -68,6 +68,18 @@ namespace ThemedPC_FinalProject.Views
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
+            if (player.HP <= 0)
+            {
+                Winner winnerWindow = new Winner(npc);
+                winnerWindow.Show();
+                this.Close();
+            }
+            else if (npc.HP <= 0)
+            {
+                Winner winnerWindow = new Winner(player);
+                winnerWindow.Show();
+                this.Close();
+            }
         }
 
         private void Attack2_Click(object sender, RoutedEventArgs e)
@@ -88,6 +100,32 @@ namespace ThemedPC_FinalProject.Views
         {
             Random random = new Random();
             player.HP -= AdjustAttack(player, npc, random.Next(0,npc.MoveSet.Length));
+            HealthBar.Value = player.HP;
+        }
+
+        private void RestButton_Click(object sender, RoutedEventArgs e)
+        {
+            const int MINHEALEDHP = 75;
+            const int MIDHEALEDHP = 50;
+            const int MAXHEALEDHP = 25;
+            const int TEN_PERCENT = 10;
+            const int THIRTY_PERCENT = 30;
+            const int FIFTY_PERCENT = 50;
+            if (player.HP >= MINHEALEDHP)
+            {
+                Random random = new Random();
+                player.HP += random.Next(0, TEN_PERCENT);
+            }
+            else if (player.HP < MINHEALEDHP && player.HP >= MIDHEALEDHP)
+            {
+                Random random = new Random();
+                player.HP += random.Next(TEN_PERCENT, THIRTY_PERCENT);
+            }
+            else if (player.HP <= MAXHEALEDHP)
+            {
+                Random random = new Random();
+                player.HP += random.Next(THIRTY_PERCENT, FIFTY_PERCENT);
+            }
             HealthBar.Value = player.HP;
         }
     }

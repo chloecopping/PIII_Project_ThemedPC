@@ -216,6 +216,10 @@
                 _moveset = value;
             }
         }
+        public Pokemon Clone()
+        {
+            return (Pokemon)this.MemberwiseClone();
+        }
         #endregion
 
     }

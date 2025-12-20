@@ -147,7 +147,7 @@ namespace ThemedPC_FinalProject
         private Pokemon GetRandomPokemon()
         {
             Random random = new Random();
-            Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count)];
+            Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count)].Clone();
             return NPC;
         }
         private void Btn_AddClicked(object sender, RoutedEventArgs e)
