@@ -36,7 +36,28 @@ namespace ThemedPC_FinalProject.Models
                 _losses = value;
             }
         }
-        #endregion
+        public static string CSVData
+        {
+            get
+            {
+                return $"{Wins},{Losses}";
+            }
+            set
+            {
+                try
+                {
+                    string[] statsInfo = value.Split(",");
+                    const int WIN = 0, LOSS = 1;
+                    Wins = int.Parse(statsInfo[WIN]);
+                    Losses = int.Parse(statsInfo[LOSS]);
+                }
+                catch (Exception e)
+                {
+                    throw new Exception($"Error: {e.Message}");
+                }
+            }
+            #endregion
 
+        }
     }
 }
