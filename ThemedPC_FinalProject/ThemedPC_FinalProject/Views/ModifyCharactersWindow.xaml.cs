@@ -86,6 +86,13 @@ namespace ThemedPC_FinalProject.Views
                 error.AppendLine("A pokemon needs a type 😁");
             }
 
+            if (string.IsNullOrEmpty(secondaryType.Text))
+            {
+                error.AppendLine("A pokemon needs a type 😁");
+            }
+
+
+
             return false;
             
         }
