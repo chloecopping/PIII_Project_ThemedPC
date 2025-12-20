@@ -74,7 +74,7 @@ namespace ThemedPC_FinalProject.Views
 
         private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
         {
-            File.Delete(FilePath, )
+            File.WriteAllText(FilePath, string.Empty);
         }
 
         //private void WritePokeToFile()

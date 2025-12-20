@@ -122,10 +122,15 @@
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Save" Width="100" Grid.Column="0" Margin="200,0,20,0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
-            <Button Content="Clear All" Width="100" Grid.Column="1" Click="Btn_DeleteClicked"/>
-        </Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
 
+            <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
+            <Button Content="Clear All" Width="100" Grid.Column="1" Grid.Row="0" Click="Btn_DeleteClicked"/>
+            <Button Content="Create Pokemon" Width="100" Grid.Column="2" Grid.Row="0" Click="Btn_DeleteClicked"/>
+        </Grid>
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
             <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200" MaxWidth="400">
                 <ListBox.ItemTemplate>
@@ -179,7 +184,7 @@
 
                             <Label Content="Special Defense:" FontWeight="Bold"/>
                             <Label Content="{Binding SpecialDefenseStat}" Grid.Column="10"/>
-                            
+
                         </Grid>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
