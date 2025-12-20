@@ -143,9 +143,9 @@
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
-                                <ColumnDefinition Width="auto"/>
-                                <ColumnDefinition Width="auto"/>
                             </Grid.ColumnDefinitions>
+                             
+                            
 
                             <Label Content="Name:" FontWeight="Bold"/>
                             <Label Content="{Binding Name}" Grid.Column="0"/>
@@ -157,10 +157,10 @@
                             <Label Content="{Binding SecondaryType}" Grid.Column="2"/>
 
                             <Label Content="Front Image Url:" FontWeight="Bold"/>
-                            <Label Content="{Binding FrontUrl}" Grid.Column="3"/>
+                            <Label Content="{Binding ImageFront}" Grid.Column="3"/>
 
                             <Label Content="Back Image Url:"  FontWeight="Bold"/>
-                            <Label Content="{Binding BackUrl}" Grid.Column="4"/>
+                            <Label Content="{Binding ImageBack}" Grid.Column="4"/>
 
                             <Label Content="Description:" FontWeight="Bold"/>
                             <Label Content="{Binding Description}" Grid.Column="5"/>
@@ -171,16 +171,17 @@
                             <Label Content="{Binding HP}" Grid.Column="6"/>
 
                             <Label Content="Physical Attack:" FontWeight="Bold"/>
-                            <Label Content="{Binding PhysicalAttack}" Grid.Column="7"/>
+                            <Label Content="{Binding PhysicalAttackStat}" Grid.Column="7"/>
 
                             <Label Content="Special Attack:" FontWeight="Bold"/>
-                            <Label Content="{Binding SpecialAttack}" Grid.Column="8"/>
+                            <Label Content="{Binding SpecialAttackStat}" Grid.Column="8"/>
 
                             <Label Content="Physical Defens:" FontWeight="Bold"/>
-                            <Label Content="{Binding PhysicalDefense}" Grid.Column="9"/>
+                            <Label Content="{Binding PhysicalDefenseStat}" Grid.Column="9"/>
 
                             <Label Content="Special Defense:" FontWeight="Bold"/>
-                            <Label Content="{Binding SpecialDefense}" Grid.Column="10"/>
+                            <Label Content="{Binding SpecialDefenseStat}" Grid.Column="10"/>
+                            
                         </Grid>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
