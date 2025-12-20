@@ -3,6 +3,7 @@ using System.Collections.ObjectModel;
 using System.Text;
 using System.Windows;
 using ThemedPC_FinalProject.Models;
+using ThemedPC_FinalProject.repo;
 using System.IO;
 
 namespace ThemedPC_FinalProject.Views
@@ -40,6 +41,16 @@ namespace ThemedPC_FinalProject.Views
             //    WritePokeToFile();
             //    _saveCount = _pokemon.Count();
             ////}
+        }
+
+        private string lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            StringBuilder info = new StringBuilder();
+
+            for (int index = 0; index < _pokemon.Count; index++)
+            {
+                Pokemon player = _pokemon[index];
+            }
         }
 
         //private void WritePokeToFile()
@@ -126,7 +137,7 @@ namespace ThemedPC_FinalProject.Views
 
         //    MessageBox.Show(error.ToString(), "Missing Elements !", MessageBoxButton.OK, MessageBoxImage.Error);
         //    return false;
-            
+
         //}
     }
 }

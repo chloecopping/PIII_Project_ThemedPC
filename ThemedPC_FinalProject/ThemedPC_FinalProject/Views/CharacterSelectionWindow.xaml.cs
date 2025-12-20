@@ -155,10 +155,7 @@ namespace ThemedPC_FinalProject
             ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow();
             modifyCharactersWindow.Show();
         }
-        private void Btn_LoadClicked(object sender, RoutedEventArgs e)
-        {
 
-        }
         public Attack GetRandomAttack()
         {
             Random random = new Random();
