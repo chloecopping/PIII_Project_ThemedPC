@@ -106,6 +106,7 @@ namespace ThemedPC_FinalProject.Views
                     SpecialDefenseStat = double.Parse(txtSpecialDef.Text),
 
                 };
+
             }
             else
             {
@@ -195,6 +196,14 @@ namespace ThemedPC_FinalProject.Views
             {
                 error.AppendLine("Give the pokemon a default Physical Defense");
             }
+            else if (!int.TryParse(txtHP.Text, out int hp))
+            {
+                error.AppendLine("HP is in wrong format.");
+            }
+            else if (!int.TryParse(txtPhysAttack.Text, out int pa))
+            {
+                error.AppendLine("Physical Attack is in wrong format.");
+            }
             else if (!int.TryParse(txtSpecialAttack.Text, out int sa))
             {
                 error.AppendLine("Special Attack is in wrong format.");
@@ -206,14 +215,6 @@ namespace ThemedPC_FinalProject.Views
             else if (!int.TryParse(txtSpecialDef.Text, out int sd))
             {
                 error.AppendLine("Special Defense is in wrong format.");
-            }
-            else if (!int.TryParse(txtPhysAttack.Text, out int pa))
-            {
-                error.AppendLine("Physical Attack is in wrong format.");
-            }
-            else if (!int.TryParse(txtHP.Text, out int hp))
-            {
-                error.AppendLine("HP is in wrong format.");
             }
             else if (string.IsNullOrEmpty(error.ToString()))
             {
