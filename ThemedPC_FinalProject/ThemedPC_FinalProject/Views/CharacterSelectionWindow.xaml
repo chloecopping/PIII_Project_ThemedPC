@@ -27,7 +27,7 @@
             <Image Source="/Images/AddPokeBtn.png" Width="150"/>
         </Button>
         
-        <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0" Click="Btn_LoadClicked"/>
+        <Button Content="Load" Margin="10 0 0 0" Height="25" Width="40" Grid.Row="0"/>
 
         <Grid Grid.Column="1" Margin="100 0 0 0">
             <Grid.RowDefinitions>

@@ -29,7 +29,6 @@ namespace ThemedPC_FinalProject.Views
             winnerWindow.Show();
             this.Close();
         }
-
         private void Btn_FightClicked(object sender, RoutedEventArgs e)
         {
             AttackButton.Visibility = Visibility.Collapsed;

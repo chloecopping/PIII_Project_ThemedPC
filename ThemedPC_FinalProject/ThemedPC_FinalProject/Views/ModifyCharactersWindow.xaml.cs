@@ -42,7 +42,7 @@ namespace ThemedPC_FinalProject.Views
             ////}
         }
 
-        private string lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+       /* private string lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             StringBuilder info = new StringBuilder();
 
@@ -50,7 +50,7 @@ namespace ThemedPC_FinalProject.Views
             {
                 Pokemon player = _pokemon[index];
             }
-        }
+        }*/
 
         //private void WritePokeToFile()
         //{
