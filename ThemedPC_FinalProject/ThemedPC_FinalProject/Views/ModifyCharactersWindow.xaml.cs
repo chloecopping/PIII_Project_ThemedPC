@@ -16,7 +16,10 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            //lbPokemon.ItemsSource = "../AppData/Pokemon.csv";
+            foreach (Pokemon pokemon in _pokemon)
+            {
+                lbPokemon.Items.Add(pokemon);
+            }
         }
 
         private string FilePath = "../AppData/Pokemon.csv";
