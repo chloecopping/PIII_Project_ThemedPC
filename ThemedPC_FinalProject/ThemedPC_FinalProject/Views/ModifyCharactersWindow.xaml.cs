@@ -94,7 +94,13 @@ namespace ThemedPC_FinalProject.Views
                     Name = txtName.Name,
                     ElementalType = new OneElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.SelectedValue.ToString())),
                     SecondaryType = PokemonType.None,
-
+                    ImageFront = txtBackImgUrl.Text,
+                    ImageBack = txtBackImgUrl.Text,
+                    HP = int.Parse(txtHP.Text),
+                    PhysicalAttackStat = Double.Parse(txtPhysAttack.Text),
+                    SpecialAttackStat = Double.Parse(txtSpecialAttack.Text),
+                    PhysicalDefenseStat = Double.Parse(txtPhysDef.Text),
+                    SpecialDefenseStat = Double.Parse(txtSpecialDef.Text),
 
                 };
             }
@@ -102,8 +108,16 @@ namespace ThemedPC_FinalProject.Views
             {
                 return new Pokemon
                 {
-
-
+                    Name = txtName.Name,
+                    ElementalType = new TwoElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.SelectedValue.ToString()), (PokemonType)Enum.Parse(typeof(PokemonType), cmbSecondaryType.SelectedValue.ToString())),
+                    SecondaryType = PokemonType.None,
+                    ImageFront = txtBackImgUrl.Text,
+                    ImageBack = txtBackImgUrl.Text,
+                    HP = int.Parse(txtHP.Text),
+                    PhysicalAttackStat = Double.Parse(txtPhysAttack.Text),
+                    SpecialAttackStat = Double.Parse(txtSpecialAttack.Text),
+                    PhysicalDefenseStat = Double.Parse(txtPhysDef.Text),
+                    SpecialDefenseStat = Double.Parse(txtSpecialDef.Text),
                 };
             }
 
