@@ -72,6 +72,11 @@ namespace ThemedPC_FinalProject.Views
 
         }
 
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
         //private void WritePokeToFile()
         //{
         //    try
