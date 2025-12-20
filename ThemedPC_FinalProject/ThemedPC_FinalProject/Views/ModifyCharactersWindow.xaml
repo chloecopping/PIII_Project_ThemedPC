@@ -144,11 +144,9 @@
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
                             </Grid.ColumnDefinitions>
-                             
-                            
 
                             <Label Content="Name:" FontWeight="Bold"/>
-                            <Label Content="{Binding Name}" Grid.Column="0"/>
+                            <Label Content="{Binding Name}" Grid.Column="1"/>
 
                             <Label Content="Primary Type:" FontWeight="Bold"/>
                             <Label Content="{Binding PrimaryType}" Grid.Column="1"/>

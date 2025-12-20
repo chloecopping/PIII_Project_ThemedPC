@@ -17,7 +17,6 @@ namespace ThemedPC_FinalProject.Views
         public ModifyCharactersWindow(ObservableCollection<Pokemon> _pokemon)
         {
             InitializeComponent();
-            lbPokemon.ItemsSource = _pokemon;
         }
 
         private string _locationToSave = "../AppData/Pokemon.csv";
@@ -54,11 +53,6 @@ namespace ThemedPC_FinalProject.Views
             //}
 
             //return string.Empty;
-
-        }
-
-        private void lbPokemon_Scroll(object sender, System.Windows.Controls.Primitives.ScrollEventArgs e)
-        {
 
         }
 
