@@ -91,8 +91,15 @@ namespace ThemedPC_FinalProject.Views
                 error.AppendLine("A pokemon needs a type 😁");
             }
 
+            if (string.IsNullOrEmpty(txtFrontImgUrl.Text))
+            {
+                error.AppendLine("Please give the pokemon a body 🤣");
+            }
 
-
+            if (string.IsNullOrEmpty(txtBackImgUrl.Text))
+            {
+                error.AppendLine("Please give the pokemon a body 🤣");
+            }
             return false;
             
         }
