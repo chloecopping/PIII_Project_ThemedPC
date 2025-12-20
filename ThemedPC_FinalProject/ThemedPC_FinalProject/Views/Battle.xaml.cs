@@ -70,7 +70,7 @@ namespace ThemedPC_FinalProject.Views
         }
         private int AdjustAttack(Pokemon defender, Pokemon offender, int attack)
         {
-            defender.HP -= (int)offender.DealDamage();
+            defender.HP -= (int)offender.TakeDamage();
             return defender.HP;
         }
         private void Attack1_Click(object sender, RoutedEventArgs e)

@@ -25,12 +25,12 @@ namespace ThemedPC_FinalProject.Models
                 _Type = value;
             }
         }
-        public override double STAB(PokemonType attackType, PokemonType primarytype)
+        public override double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
         {
             const double REGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == primarytype)
+            if (attackType == primarytype || attackType == secondaryType)
             {
                 return BONUS_ATTACK; //returns 1.5
             }

@@ -72,7 +72,7 @@ namespace ThemedPC_FinalProject.Models
         /// </summary>
         /// <param name="attackType"></param>
         /// <returns>double</returns>
-        public virtual double STAB(PokemonType attackType, PokemonType primarytype)
+        public virtual double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
         {
             const double REUGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;

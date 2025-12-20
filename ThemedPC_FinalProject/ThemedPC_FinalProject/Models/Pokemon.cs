@@ -131,9 +131,12 @@
                 _maxHP = value;
             }
         }
-        public double DealDamage()
+        public double TakeDamage(Attack attack, Pokemon opponent)
         {
-            return 0;
+            if (attack.StatType == "PhysicalAttack")
+                return _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat);
+            else
+                return _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat);
         }
         public string CSVData
         {
