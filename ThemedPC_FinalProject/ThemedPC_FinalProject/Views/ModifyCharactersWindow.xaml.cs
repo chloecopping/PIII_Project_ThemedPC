@@ -90,7 +90,10 @@ namespace ThemedPC_FinalProject.Views
 
         public string MakePoke()
         {
-            return $"Name: {Name} Primary Type: {primaryType} Secondary Type: {secondaryType} Front Image: {txtFrontImgUrl} Back Image: {txtBackImgUrl} HP: {txtHP} Physical Attack: {txtPhysAttack} Special Attack: {txtSpecialAttack} Physical Defense: {txtPhysDef} Special Defense: {txtSpecialDef} Description: {txtDescription}";
+
+            //return $"Name: {txtPName} Primary Type: {primaryType} Secondary Type: {secondaryType} Front Image: {txtFrontImgUrl} Back Image: {txtBackImgUrl} HP: {txtHP} Physical Attack: {txtPhysAttack} Special Attack: {txtSpecialAttack} Physical Defense: {txtPhysDef} Special Defense: {txtSpecialDef} Description: {txtDescription}";
+            Name = txtPName.Text;
+            primaryType = t
 
         }
 
