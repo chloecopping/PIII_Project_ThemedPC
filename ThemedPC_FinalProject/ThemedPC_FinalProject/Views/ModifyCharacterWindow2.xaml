@@ -38,7 +38,7 @@
         <TextBox x:Name="txtName"  Grid.Row="0" Grid.Column="1" Width="100" />
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="cmbPrimaryType">
+        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="cmbPrimaryType>
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>

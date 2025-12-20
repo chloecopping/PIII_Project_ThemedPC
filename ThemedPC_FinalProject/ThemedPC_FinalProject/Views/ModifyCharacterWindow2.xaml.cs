@@ -24,6 +24,8 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
+            cmbPrimaryType.Items.Clear();
+            cmbSecondaryType.Items.Clear();
             cmbPrimaryType.ItemsSource = Enum.GetValues(typeof(PokemonType));
             cmbSecondaryType.ItemsSource = Enum.GetValues(typeof(PokemonType));
 
@@ -33,7 +35,6 @@ namespace ThemedPC_FinalProject.Views
         private void Btn_CloseClicked(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("Changes have been saved");
-            this.Close();
         }
     }
 }
