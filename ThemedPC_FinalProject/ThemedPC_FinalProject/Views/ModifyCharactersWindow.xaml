@@ -128,8 +128,8 @@
             </Grid.RowDefinitions>
 
             <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
-            <Button Content="Clear All" Width="100" Grid.Column="1" Grid.Row="0" Click="Btn_DeleteClicked"/>
-            <Button Content="Create Pokemon" Width="100" Grid.Column="2" Grid.Row="0" Click="Btn_DeleteClicked"/>
+            <Button Content="Clear All" Width="100" Grid.Column="1" Grid.Row="0" Click="Btn_DeleteClicked" Height="26" VerticalAlignment="Top"/>
+            <Button Content="Create Pokemon" Width="100" Grid.Column="2" Grid.Row="0" Click="Btn_CreateClicked"/>
         </Grid>
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
             <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200" MaxWidth="400">
