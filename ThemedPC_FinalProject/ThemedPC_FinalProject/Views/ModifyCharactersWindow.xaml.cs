@@ -58,20 +58,6 @@ namespace ThemedPC_FinalProject.Views
             }
         }
 
-        private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
-        {
-            //string info = string.Empty;
-
-            //for (int index = 0; index < _pokemon.Count; index++)
-            //{
-            //    Pokemon player = _pokemon[index];
-
-            //    return player.ToString();
-            //}
-
-            //return string.Empty;
-
-        }
 
         //private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
         //{
@@ -224,6 +210,17 @@ namespace ThemedPC_FinalProject.Views
             MessageBox.Show(error.ToString(), "Missing Elements !", MessageBoxButton.OK, MessageBoxImage.Error);
             return false;
 
+        }
+
+        private void lbPokemon_DoubleClick(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;
+
+            if(modifyCharacter != null)
+            {
+                ModifyCharactersWindow modifyWindow = new ModifyCharactersWindow(modifyCharacter);
+                modifyCharacter.Show();
+            }
         }
     }
 }

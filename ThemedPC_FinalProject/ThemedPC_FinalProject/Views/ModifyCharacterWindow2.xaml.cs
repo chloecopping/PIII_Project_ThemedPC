@@ -29,5 +29,11 @@ namespace ThemedPC_FinalProject.Views
 
             this.DataContext = pokemon;
         }
+
+        private void Btn_CloseClicked(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show("Changes have been saved");
+            this.Close();
+        }
     }
 }
