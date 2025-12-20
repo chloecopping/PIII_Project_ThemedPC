@@ -25,9 +25,13 @@ namespace ThemedPC_FinalProject.Views
 
         private void btn_RunClicked(object sender, RoutedEventArgs e)
         {
-            Winner winnerWindow = new Winner(npc);
-            winnerWindow.Show();
-            this.Close();
+            MessageBoxResult result = MessageBox.Show("If you run this will count as a lost.\nAre you sure you want to give up?", "Give Up", MessageBoxButton.YesNo);
+            if (result == MessageBoxResult.Yes)
+            {
+                Winner winnerWindow = new Winner(npc);
+                winnerWindow.Show();
+                this.Close();
+            }
         }
         private void Btn_FightClicked(object sender, RoutedEventArgs e)
         {
@@ -137,10 +141,6 @@ namespace ThemedPC_FinalProject.Views
             }
             NPCHealthBar.Value = npc.HP;
             HealthBar.Value = player.HP;
-        }
-        private void Heal()
-        {
-
         }
         private void RestButton_Click(object sender, RoutedEventArgs e)
         {
