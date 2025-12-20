@@ -1,10 +1,8 @@
-﻿using Microsoft.Win32;
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
+using System.IO;
 using System.Text;
 using System.Windows;
 using ThemedPC_FinalProject.Models;
-using ThemedPC_FinalProject.repo;
-using System.IO;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -18,7 +16,7 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            //lbPokemon.ItemsSource = "../AppData/Pokemon";
+            lbPokemon.ItemsSource = "../AppData/Pokemon.csv";
         }
 
         private string FilePath = "../AppData/Pokemon.csv";
@@ -82,18 +80,34 @@ namespace ThemedPC_FinalProject.Views
             if (ValidateInput())
             {
 
-                lbPokemon.Items.Add(MakePoke());
-                lbPokemon.Items.Refresh();
+                MakePoke();
 
             }
         }
 
-        public string MakePoke()
+        public Pokemon MakePoke()
         {
+            if (cmbSecondaryType.SelectedValue is "None")
+            {
+                return new Pokemon
+                {
+                    Name = txtName.Name,
+                    ElementalType = new OneElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.SelectedValue.ToString())),
+                    SecondaryType = PokemonType.None,
 
-            //return $"Name: {txtPName} Primary Type: {primaryType} Secondary Type: {secondaryType} Front Image: {txtFrontImgUrl} Back Image: {txtBackImgUrl} HP: {txtHP} Physical Attack: {txtPhysAttack} Special Attack: {txtSpecialAttack} Physical Defense: {txtPhysDef} Special Defense: {txtSpecialDef} Description: {txtDescription}";
-            Name = txtPName.Text;
-            primaryType = t
+
+                };
+            }
+            else
+            {
+                return new Pokemon
+                {
+
+
+                };
+            }
+
+//            pokemon.CSVData =  $"{txtName.Text.ToString()},{cmbPrimaryType.SelectedValue.ToString()},{cmbPrimaryType.SelectedValue.ToString()},{txtFrontImgUrl.Text},{txtBackImgUrl.Text},{txtHP.Text},{txtPhysAttack.Text},{txtSpecialAttack.Text},{txtPhysDef.Text},{txtSpecialDef.Text},{txtDescription.Text}";
 
         }
 
@@ -121,17 +135,17 @@ namespace ThemedPC_FinalProject.Views
         {
             StringBuilder error = new StringBuilder();
 
-            if (string.IsNullOrEmpty(txtPName.Text))
+            if (string.IsNullOrEmpty(txtName.Text))
             {
                 error.AppendLine("A pokemon needs a name 😡");
             }
 
-            if (string.IsNullOrEmpty(primaryType.Text))
+            if (string.IsNullOrEmpty(cmbPrimaryType.Text))
             {
                 error.AppendLine("A pokemon needs a type 😁");
             }
 
-            if (string.IsNullOrEmpty(secondaryType.Text))
+            if (string.IsNullOrEmpty(cmbSecondaryType.Text))
             {
                 error.AppendLine("A pokemon needs a type 😁");
             }

@@ -35,7 +35,7 @@
         </Grid.ColumnDefinitions>
 
         <Label Content="Name:" Grid.Row="0" Grid.Column="0"/>
-        <TextBox x:Name="txtPName"  Grid.Row="0" Grid.Column="1" Width="100" />
+        <TextBox x:Name="txtName"  Grid.Row="0" Grid.Column="1" Width="100" />
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
         <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="cmbPrimaryType">
@@ -59,6 +59,7 @@
             <ComboBoxItem>Fairy</ComboBoxItem>
         </ComboBox>
 
+        
         <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
         <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="cmbSecondaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
