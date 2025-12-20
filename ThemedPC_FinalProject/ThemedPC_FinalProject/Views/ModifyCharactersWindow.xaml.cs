@@ -107,7 +107,27 @@ namespace ThemedPC_FinalProject.Views
             }
 
             if (string.IsNullOrEmpty(txtHP.Text))){
+                error.AppendLine("Give the pokemon a default HP");
+            }
 
+            if (string.IsNullOrEmpty(txtPhysAttack.Text)){
+                error.AppendLine("Give the pokemon a default Physical Attack");
+            }
+
+
+            if (string.IsNullOrEmpty(txtSpecialAttack.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Attack");
+            }
+
+            if (string.IsNullOrEmpty(txtPhysDef.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Defense");
+            }
+
+            if (string.IsNullOrEmpty(txtPhysDef.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Defense");
             }
             return false;
             

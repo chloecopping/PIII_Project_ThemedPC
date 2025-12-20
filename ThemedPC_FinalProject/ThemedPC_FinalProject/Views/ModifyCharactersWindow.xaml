@@ -99,15 +99,15 @@
 
 
         <Label Content="Physical Attack:" Grid.Row="8" Grid.Column="0"/>
-        <TextBox x:Name="txtPhys"  Grid.Row="8" Grid.Column="1" Width="100" />
+        <TextBox x:Name="txtPhysAttack"  Grid.Row="8" Grid.Column="1" Width="100" />
 
 
         <Label Content="Special Attack:" Grid.Row="9" Grid.Column="0"/>
-        <TextBox x:Name="txtSpecial"  Grid.Row="9" Grid.Column="1" Width="100"/>
+        <TextBox x:Name="txtSpecialAttack"  Grid.Row="9" Grid.Column="1" Width="100"/>
 
 
         <Label Content="Physical Defense:" Grid.Row="10" Grid.Column="0"/>
-        <TextBox x:Name="txtPhysDed"  Grid.Row="8" Grid.Column="1" Width="100" />
+        <TextBox x:Name="txtPhysDef"  Grid.Row="8" Grid.Column="1" Width="100" />
 
         <Label Content="Special Defense:" Grid.Row="11" Grid.Column="0"/>
         <TextBox x:Name="txtSpecialDef"  Grid.Row="9" Grid.Column="1" Width="100"/>
