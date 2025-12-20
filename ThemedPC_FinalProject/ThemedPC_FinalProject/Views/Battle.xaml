@@ -143,6 +143,12 @@
                            x:Name="txtAttackName1"
                             VerticalAlignment="Center"
                             FontWeight="Bold"/>
+                        <TextBlock 
+                            Text="{Binding MoveSet[0].Type}"
+                            VerticalAlignment="Center"
+                            Margin="100,0,0,0"
+                            x:Name="txtAttackType1"
+                            FontWeight="Bold"/>
                     </Grid>
                 </Button>
                 <Button
@@ -164,6 +170,12 @@
                            x:Name="txtAttackName2"
                            FontWeight="Bold"
                            VerticalAlignment="Center"/>
+                        <TextBlock 
+                            Text="{Binding MoveSet[1].Type}"
+                            VerticalAlignment="Center"
+                            Margin="100,0,0,0"
+                            x:Name="txtAttackType2"
+                            FontWeight="Bold"/>
                     </Grid>
                 </Button>
                 <Button
@@ -185,6 +197,12 @@
                            x:Name="txtAttackName3"
                            FontWeight="Bold"
                            VerticalAlignment="Center"/>
+                        <TextBlock 
+                            Text="{Binding MoveSet[2].Type}"
+                            VerticalAlignment="Center"
+                            Margin="100,0,0,0"
+                            x:Name="txtAttackType3"
+                            FontWeight="Bold"/>
                     </Grid>
                 </Button>
                 <Button
@@ -205,6 +223,12 @@
                             VerticalAlignment="Center"
                             Margin="20,0,0,0"
                             x:Name="txtAttackName4"
+                            FontWeight="Bold"/>
+                        <TextBlock 
+                            Text="{Binding MoveSet[3].Type}"
+                            VerticalAlignment="Center"
+                            Margin="100,0,0,0"
+                            x:Name="txtAttackType4"
                             FontWeight="Bold"/>
                     </Grid>
                 </Button>

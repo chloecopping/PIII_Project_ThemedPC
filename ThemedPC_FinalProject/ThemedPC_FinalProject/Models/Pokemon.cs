@@ -20,6 +20,9 @@
         const int MAX_ATTACKS = 4;
         #endregion
         #region Properties & Methods
+        /// <summary>
+        /// Propert for a Name of a Pokemon
+        /// </summary>
         public string Name
         {
             get
@@ -31,6 +34,9 @@
                 _name = value;
             }
         }
+        /// <summary>
+        /// Property for HP of a pokemon
+        /// </summary>
         public int HP
         {
             get
@@ -39,9 +45,13 @@
             }
             set
             {
-                _hp = value;
+                if (value >= 0)
+                    _hp = value;
             }
         }
+        /// <summary>
+        /// Physical Attack Stat of a pokemon
+        /// </summary>
         public double PhysicalAttackStat
         {
             get
@@ -50,9 +60,13 @@
             }
             set
             {
-                _physicalAttackStat = value;
+                if (value >= 0)
+                    _physicalAttackStat = value;
             }
         }
+        /// <summary>
+        /// Special Attack Stat of a pokemon
+        /// </summary>
         public double SpecialAttackStat
         {
             get
@@ -61,9 +75,13 @@
             }
             set
             {
+                if (value >= 0)
                 _specialAttackStat = value;
             }
         }
+        /// <summary>
+        /// Physical Defense Stat of a pokemon
+        /// </summary>
         public double PhysicalDefenseStat
         {
             get
@@ -72,10 +90,14 @@
             }
             set
             {
-                _physicalDefenseStat = value;
+                if (value >= 0)
+                    _physicalDefenseStat = value;
             }
 
         }
+        /// <summary>
+        /// Special Defense Stat of a pokemon
+        /// </summary>
         public double SpecialDefenseStat
         {
             get
@@ -84,9 +106,13 @@
             }
             set
             {
-                _specialDefenseStat = value;
+                if (value >= 0)
+                    _specialDefenseStat = value;
             }
         }
+        /// <summary>
+        /// Front of an Image for a pokemon
+        /// </summary>
         public string ImageFront
         {
             get
@@ -98,6 +124,9 @@
                 _imageFront = value;
             }
         }
+        /// <summary>
+        /// back of an image for a pokemon
+        /// </summary>
         public string ImageBack
         {
             get
@@ -109,6 +138,9 @@
                 _imageBack = value;
             }
         }
+        /// <summary>
+        /// Pokedex Description of an image
+        /// </summary>
         public string Description
         {
             get
@@ -128,16 +160,29 @@
             }
             set
             {
-                _maxHP = value;
+                if (value >= 0)
+                    _maxHP = value;
             }
         }
         public double TakeDamage(Attack attack, Pokemon opponent)
         {
+            const int ADJUST_ATTACK = 10;
+            double attackTotal;
             if (attack.StatType == "PhysicalAttack")
-                return _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / 10;
+                attackTotal = _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / ADJUST_ATTACK;
             else
-                return _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / 10;
+                attackTotal = _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.SpecialAttackStat) / ADJUST_ATTACK;
+
+            if (attackTotal < 0)
+                attackTotal = 0;
+            return attackTotal;
+
+            // returns the total damage done to a pokemon using its STAB, advantage, the attack's power and the pokemon's attack Stat
+            // if an attack results in an negative
         }
+        /// <summary>
+        /// Gets or sets the Pokémon data as a comma-separated values (CSV) string.
+        /// </summary>
         public string CSVData
         {
             get
