@@ -173,15 +173,21 @@ namespace ThemedPC_FinalProject.Views
         {
             if (player.HP <= 0)
             {
+                Stats.Losses++;
                 Winner winnerWindow = new Winner(npc);
                 winnerWindow.Show();
                 this.Close();
+                npc = null;
+                player = null;
             }
             else if (npc.HP <= 0)
             {
+                Stats.Wins++;
                 Winner winnerWindow = new Winner(player);
                 winnerWindow.Show();
                 this.Close();
+                npc = null;
+                player = null;
             }
         }
     }

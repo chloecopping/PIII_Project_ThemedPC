@@ -45,8 +45,6 @@ namespace ThemedPC_FinalProject
             NPC.MoveSet[ATTACK_FOUR] = GetRandomAttack();
             Battle battleWindow = new Battle(player, NPC);
             battleWindow.Show();
-            player = null;
-            NPC = null;
         }
 
         private void Btn_ClickPokemon2(object sender, RoutedEventArgs e)

@@ -26,7 +26,18 @@
             <Image Source="/Images/PlayAgainBtn.png"/>
         </Button>
         <Image x:Name="WinningPokemon" Source="{Binding ImageFront}" Height="200" Grid.RowSpan="3"/>
-        <TextBlock Text="Wins:" Height="20" Grid.Column="1"/>
-        <TextBlock Text="Losses:" Height="20" Margin="0,100,0,0" Grid.Column="1"/>
+        <TextBlock
+            x:Name="txtWins"
+            Text="Wins: " 
+            Height="20" 
+            Grid.Column="1"
+            FontFamily="Broadway"/>
+        <TextBlock 
+            x:Name="txtLosses"
+            Text="Losses:" 
+            Height="20" 
+            Margin="0,100,0,0" 
+            Grid.Column="1" 
+            FontFamily="Broadway"/>
     </Grid>
 </Window>

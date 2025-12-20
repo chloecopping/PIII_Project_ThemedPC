@@ -23,6 +23,8 @@ namespace ThemedPC_FinalProject.Views
         public Winner(Pokemon winningPokemon)
         {
             InitializeComponent();
+            txtWins.Text = $"Wins: {Stats.Wins}";
+            txtLosses.Text = $"Losses: {Stats.Losses}";
             WinningPokemon.DataContext = winningPokemon;
         }
 
