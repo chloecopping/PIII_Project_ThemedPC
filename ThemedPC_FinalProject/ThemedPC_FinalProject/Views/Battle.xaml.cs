@@ -55,16 +55,20 @@ namespace ThemedPC_FinalProject.Views
         }
         private int AdjustAttack(Pokemon defender, Pokemon offender, int attack)
         {
+            int totalAttackDamage;
             if (offender.MoveSet[attack].StatType == "PhysicalAttack")
-                defender.HP = defender.HP - (int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.PhysicalDefenseStat / 20));
+                totalAttackDamage = ((int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.PhysicalDefenseStat / 20)));
             else
-                defender.HP = defender.HP - (int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.SpecialDefenseStat / 20));
-            return defender.HP;
+                totalAttackDamage = ((int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.SpecialDefenseStat / 20)));
+            return totalAttackDamage;
         }
         private void Attack1_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK1 = 0;
-            NPCHealthBar.DataContext = AdjustAttack(npc, player, ATTACK1);
+            npc.HP -= AdjustAttack(npc, player, ATTACK1);
+            NPCHealthBar.Value = npc.HP;
+            Btn_ReturnClick(sender, e);
+            NPCTurn();
         }
 
         private void Attack2_Click(object sender, RoutedEventArgs e)
@@ -80,6 +84,12 @@ namespace ThemedPC_FinalProject.Views
         private void Attack4_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK3 = 2;
+        }
+        private void NPCTurn()
+        {
+            Random random = new Random();
+            player.HP -= AdjustAttack(player, npc, random.Next(0,npc.MoveSet.Length));
+            HealthBar.Value = player.HP;
         }
     }
 }

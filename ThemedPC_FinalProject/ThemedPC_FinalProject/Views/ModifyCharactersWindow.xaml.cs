@@ -13,9 +13,8 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharactersWindow : Window
     {
-        private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
 
-        public ModifyCharactersWindow()
+        public ModifyCharactersWindow(ObservableCollection<Pokemon> _pokemon)
         {
             InitializeComponent();
             lbPokemon.ItemsSource = _pokemon;

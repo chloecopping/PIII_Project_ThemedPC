@@ -152,7 +152,7 @@ namespace ThemedPC_FinalProject
         }
         private void Btn_AddClicked(object sender, RoutedEventArgs e)
         {
-            ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow();
+            ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow(_pokemon);
             modifyCharactersWindow.Show();
         }
 
