@@ -29,8 +29,20 @@ namespace ThemedPC_FinalProject
         private void Btn_ClickPokemon1(object sender, RoutedEventArgs e)
         {
             const int FIRST_POKEMON = 0;
+            const int ATTACK_ONE = 0;
+            const int ATTACK_TWO = 1;
+            const int ATTACK_THREE = 2;
+            const int ATTACK_FOUR = 3;
             Pokemon player = _pokemon[FIRST_POKEMON];
             Pokemon NPC = GetRandomPokemon();
+            player.MoveSet[ATTACK_ONE] = GetRandomAttack();
+            player.MoveSet[ATTACK_TWO] = GetRandomAttack();
+            player.MoveSet[ATTACK_THREE] = GetRandomAttack();
+            player.MoveSet[ATTACK_FOUR] = GetRandomAttack();
+            NPC.MoveSet[ATTACK_ONE] = GetRandomAttack();
+            NPC.MoveSet[ATTACK_TWO] = GetRandomAttack();
+            NPC.MoveSet[ATTACK_THREE] = GetRandomAttack();
+            NPC.MoveSet[ATTACK_FOUR] = GetRandomAttack();
             Battle battleWindow = new Battle(player, NPC);
             battleWindow.Show();
             player = null;
@@ -138,7 +150,6 @@ namespace ThemedPC_FinalProject
             Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count)];
             return NPC;
         }
-
         private void Btn_AddClicked(object sender, RoutedEventArgs e)
         {
             ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow();
@@ -146,6 +157,13 @@ namespace ThemedPC_FinalProject
         }
         private void Btn_LoadClicked(object sender, RoutedEventArgs e)
         {
+
+        }
+        public Attack GetRandomAttack()
+        {
+            Random random = new Random();
+            Attack attack = _attack[random.Next(0, _attack.Count)];
+            return attack;
 
         }
     }
