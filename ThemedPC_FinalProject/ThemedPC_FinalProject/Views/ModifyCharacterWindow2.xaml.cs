@@ -11,6 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
+using ThemedPC_FinalProject.Models;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -19,9 +20,14 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharacterWindow2 : Window
     {
-        public ModifyCharacterWindow2()
+        public ModifyCharacterWindow2(Pokemon pokemon)
         {
             InitializeComponent();
+
+            cmbPrimaryType.ItemsSource = Enum.GetValues(typeof(PokemonType));
+            cmbSecondaryType.ItemsSource = Enum.GetValues(typeof(PokemonType));
+
+            this.DataContext = pokemon;
         }
     }
 }

@@ -115,6 +115,6 @@
         <Label Content="Special Defense:" Grid.Row="11" Grid.Column="0"/>
         <TextBox x:Name="txtSpecialDef"  Grid.Row="11" Grid.Column="1" Width="100"/>
 
-        <Button Content="Close" Grid.Row="12" Grid.Column="2"/>
+        <Button Content="Close" Grid.Row="11" Grid.Column="2" Height="26" VerticalAlignment="Top" Click="Btn_CloseClicked"/>
     </Grid>
 </Window>
