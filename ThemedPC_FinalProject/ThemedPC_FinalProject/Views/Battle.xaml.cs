@@ -17,6 +17,7 @@ namespace ThemedPC_FinalProject.Views
             npc = p2;
             NPCSection.DataContext = npc;
             PlayerSection.DataContext = player;
+            AttackSection.DataContext = player;
             if (player.SecondaryType is not PokemonType.None)
             {
                 SecondaryType.Text = player.SecondaryType.ToString();

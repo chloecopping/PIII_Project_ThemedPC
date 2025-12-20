@@ -109,7 +109,7 @@
 
 
             <!---Button Section-->
-            <Grid Grid.Column="1" Grid.Row="1">
+            <Grid Grid.Column="1" Grid.Row="1" x:Name="AttackSection">
 
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*"/>
@@ -134,7 +134,16 @@
                     Margin="0,0,40,20"
                     x:Name="Attack1"
                     Click="Attack1_Click">
-                    <Image Source="/Images/Pick_A_Move.png"/>
+                    <Grid>
+                        <Image Source="/Images/Pick_A_Move.png"/>
+                        <TextBlock 
+                            Text="{Binding MoveSet[0].Name}" 
+                            Grid.RowSpan="2"
+                           Margin="20,0,0,0"
+                           x:Name="txtAttackName1"
+                            VerticalAlignment="Center"
+                            FontWeight="Bold"/>
+                    </Grid>
                 </Button>
                 <Button
                     Background="Transparent"
@@ -148,7 +157,14 @@
                     Grid.RowSpan="2"
                     Click="Attack2_Click"
                     x:Name="Attack2">
-                    <Image Source="/Images/Pick_A_Move.png"/>
+                    <Grid>
+                        <Image Source="/Images/Pick_A_Move.png"/>
+                        <TextBlock Text="{Binding MoveSet[1].Name}" Grid.RowSpan="2" Grid.Column="1" Grid.ColumnSpan="2"
+                           Margin="20,0,0,0"
+                           x:Name="txtAttackName2"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center"/>
+                    </Grid>
                 </Button>
                 <Button
                     Background="Transparent"
@@ -162,7 +178,14 @@
                     Margin="40,0,0,0"
                     Click="Attack3_Click"
                     x:Name="Attack3">
-                    <Image Source="/Images/Pick_A_Move.png"/>
+                    <Grid>
+                        <Image Source="/Images/Pick_A_Move.png"/>
+                        <TextBlock Text="{Binding MoveSet[2].Name}" Grid.RowSpan="2" Grid.Column="1" Grid.Row="1" Grid.ColumnSpan="2"
+                           Margin="20,0,0,0"
+                           x:Name="txtAttackName3"
+                           FontWeight="Bold"
+                           VerticalAlignment="Center"/>
+                    </Grid>
                 </Button>
                 <Button
                     Background="Transparent"
@@ -175,7 +198,15 @@
                     Margin="0,0,40,0"
                     Click="Attack4_Click"
                     x:Name="Attack4">
-                    <Image Source="/Images/Pick_A_Move.png"/>
+                    <Grid>
+                        <Image Source="/Images/Pick_A_Move.png"/>
+                        <TextBlock 
+                            Text="{Binding MoveSet[3].Name}"
+                            VerticalAlignment="Center"
+                            Margin="20,0,0,0"
+                            x:Name="txtAttackName4"
+                            FontWeight="Bold"/>
+                    </Grid>
                 </Button>
 
                 <Button Grid.Column="0" Grid.Row="1" Width="140" 
