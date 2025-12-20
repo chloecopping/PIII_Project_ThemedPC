@@ -72,9 +72,9 @@ namespace ThemedPC_FinalProject.Views
 
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
         {
-
+            File.Delete(FilePath, )
         }
 
         //private void WritePokeToFile()
