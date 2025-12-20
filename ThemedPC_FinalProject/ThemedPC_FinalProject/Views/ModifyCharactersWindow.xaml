@@ -106,6 +106,13 @@
         <TextBox x:Name="txtSpecial"  Grid.Row="9" Grid.Column="1" Width="100"/>
 
 
+        <Label Content="Physical Defense:" Grid.Row="10" Grid.Column="0"/>
+        <TextBox x:Name="txtPhysDed"  Grid.Row="8" Grid.Column="1" Width="100" />
+
+        <Label Content="Special Defense:" Grid.Row="11" Grid.Column="0"/>
+        <TextBox x:Name="txtSpecialDef"  Grid.Row="9" Grid.Column="1" Width="100"/>
+
+
         <Grid Grid.Row="9" Grid.Column="2" Margin="20 0 0 0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="auto"/>
@@ -124,6 +131,8 @@
                     <DataTemplate>
                         <Grid>
                             <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
@@ -163,6 +172,12 @@
 
                             <Label Content="Special Attack:" FontWeight="Bold"/>
                             <Label Content="{Binding SpecialAttack}" Grid.Column="8"/>
+
+                            <Label Content="Physical Defens:" FontWeight="Bold"/>
+                            <Label Content="{Binding PhysicalDefense}" Grid.Column="7"/>
+
+                            <Label Content="Special Defense:" FontWeight="Bold"/>
+                            <Label Content="{Binding SpecialDefense}" Grid.Column="8"/>
                         </Grid>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
