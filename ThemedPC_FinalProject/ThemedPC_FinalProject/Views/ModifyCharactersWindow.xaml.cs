@@ -74,7 +74,14 @@ namespace ThemedPC_FinalProject.Views
 
         private bool ValidateInput()
         {
+            StringBuilder error = new StringBuilder();
 
+            if (string.IsNullOrEmpty(txtPName.Text))
+            {
+                error.AppendLine("A pokemon needs a name 😡");
+            }
+
+            
         }
     }
 }
