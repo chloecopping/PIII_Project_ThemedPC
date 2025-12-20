@@ -23,6 +23,7 @@ namespace ThemedPC_FinalProject.Views
         public Winner(Pokemon winningPokemon)
         {
             InitializeComponent();
+            WinningPokemon.DataContext = winningPokemon;
         }
 
         private void Btn_PlayAgainClicked(object sender, RoutedEventArgs e)
