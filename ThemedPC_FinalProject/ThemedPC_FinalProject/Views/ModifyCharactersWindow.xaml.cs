@@ -138,5 +138,10 @@ namespace ThemedPC_FinalProject.Views
             return false;
             
         }
+
+        private Pokemon GetPokemon()
+        {
+
+        }
     }
 }
