@@ -47,6 +47,7 @@ namespace ThemedPC_FinalProject
             battleWindow.Show();
             player = null;
             NPC = null;
+            this.Close();
         }
 
         private void Btn_ClickPokemon2(object sender, RoutedEventArgs e)
@@ -56,6 +57,7 @@ namespace ThemedPC_FinalProject
             Pokemon NPC = GetRandomPokemon();
             Battle battleWindow = new Battle(player, NPC);
             battleWindow.Show();
+            this.Close();
         }
 
         private void Btn_ClickPokemon3(object sender, RoutedEventArgs e)
@@ -65,6 +67,7 @@ namespace ThemedPC_FinalProject
             Pokemon NPC = GetRandomPokemon();
             Battle battleWindow = new Battle(player, NPC);
             battleWindow.Show();
+            this.Close();
         }
 
         private void Btn_ClickPokemon4(object sender, RoutedEventArgs e)

@@ -218,8 +218,8 @@ namespace ThemedPC_FinalProject.Views
 
             if(modifyCharacter != null)
             {
-                ModifyCharactersWindow modifyWindow = new ModifyCharactersWindow(modifyCharacter);
-                modifyCharacter.Show();
+                //ModifyCharactersWindow modifyWindow = new ModifyCharactersWindow(modifyCharacter);
+                //modifyCharacter.Show();
             }
         }
     }

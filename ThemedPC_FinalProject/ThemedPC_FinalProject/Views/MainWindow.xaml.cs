@@ -26,7 +26,7 @@ namespace ThemedPC_FinalProject
         {
             CharacterSelectionWindow characterSelectionWindow = new CharacterSelectionWindow();
             characterSelectionWindow.Show();
-            //characterSelectionWindow.Close();
+            this.Close();
         }
     }
 }
