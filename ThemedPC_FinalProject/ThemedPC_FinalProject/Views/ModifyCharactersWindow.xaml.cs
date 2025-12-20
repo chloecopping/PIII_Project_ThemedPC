@@ -100,6 +100,15 @@ namespace ThemedPC_FinalProject.Views
             {
                 error.AppendLine("Please give the pokemon a body 🤣");
             }
+
+            if (string.IsNullOrEmpty(txtDescription.Text))
+            {
+                error.AppendLine("Please explain the pokemon");
+            }
+
+            if (string.IsNullOrEmpty(txtHP.Text))){
+
+            }
             return false;
             
         }
