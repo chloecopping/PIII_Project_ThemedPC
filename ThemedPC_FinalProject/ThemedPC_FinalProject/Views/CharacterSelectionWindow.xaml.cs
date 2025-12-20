@@ -33,7 +33,7 @@ namespace ThemedPC_FinalProject
             const int ATTACK_TWO = 1;
             const int ATTACK_THREE = 2;
             const int ATTACK_FOUR = 3;
-            Pokemon player = _pokemon[FIRST_POKEMON];
+            Pokemon player = _pokemon[FIRST_POKEMON].Clone();
             Pokemon NPC = GetRandomPokemon();
             player.MoveSet[ATTACK_ONE] = GetRandomAttack();
             player.MoveSet[ATTACK_TWO] = GetRandomAttack();

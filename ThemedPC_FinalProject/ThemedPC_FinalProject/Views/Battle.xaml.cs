@@ -54,11 +54,12 @@ namespace ThemedPC_FinalProject.Views
         }
         private int AdjustAttack(Pokemon defender, Pokemon offender, int attack)
         {
+            const int ADJUSTDEFENSE = 20;
             int totalAttackDamage;
             if (offender.MoveSet[attack].StatType == "PhysicalAttack")
-                totalAttackDamage = ((int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.PhysicalDefenseStat / 20)));
+                totalAttackDamage = (int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.PhysicalDefenseStat / ADJUSTDEFENSE));
             else
-                totalAttackDamage = ((int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.SpecialDefenseStat / 20)));
+                totalAttackDamage = (int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.SpecialDefenseStat / ADJUSTDEFENSE));
             return totalAttackDamage;
         }
         private void Attack1_Click(object sender, RoutedEventArgs e)
@@ -68,41 +69,75 @@ namespace ThemedPC_FinalProject.Views
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
-            if (player.HP <= 0)
-            {
-                Winner winnerWindow = new Winner(npc);
-                winnerWindow.Show();
-                this.Close();
-            }
-            else if (npc.HP <= 0)
-            {
-                Winner winnerWindow = new Winner(player);
-                winnerWindow.Show();
-                this.Close();
-            }
+            CheckWin();
         }
 
         private void Attack2_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK2 = 1;
+            NPCHealthBar.Value = npc.HP;
+            Btn_ReturnClick(sender, e);
+            NPCTurn();
+            CheckWin();
+
         }
 
         private void Attack3_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK3 = 2;
+            NPCHealthBar.Value = npc.HP;
+            Btn_ReturnClick(sender, e);
+            NPCTurn();
+            CheckWin();
         }
 
         private void Attack4_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK3 = 2;
+            NPCHealthBar.Value = npc.HP;
+            Btn_ReturnClick(sender, e);
+            NPCTurn();
+            CheckWin();
         }
         private void NPCTurn()
         {
-            Random random = new Random();
-            player.HP -= AdjustAttack(player, npc, random.Next(0,npc.MoveSet.Length));
-            HealthBar.Value = player.HP;
+            Random randomAction = new Random();
+            int action = randomAction.Next(0, 1);
+            Random randomAttack = new Random();
+            const int MINHEALEDHP = 75;
+            const int MIDHEALEDHP = 50;
+            const int MAXHEALEDHP = 25;
+            const int TEN_PERCENT = 10;
+            const int THIRTY_PERCENT = 30;
+            const int FIFTY_PERCENT = 50;
+            if (action == 0)
+            {
+                player.HP -= AdjustAttack(player, npc, randomAttack.Next(0, npc.MoveSet.Length));
+            }
+            else
+            {
+                if (npc.HP >= MINHEALEDHP)
+                {
+                    Random random = new Random();
+                    npc.HP += random.Next(0, TEN_PERCENT);
+                }
+                else if (npc.HP < MINHEALEDHP && player.HP >= MIDHEALEDHP)
+                {
+                    Random random = new Random();
+                    npc.HP += random.Next(TEN_PERCENT, THIRTY_PERCENT);
+                }
+                else if (npc.HP <= MAXHEALEDHP)
+                {
+                    Random random = new Random();
+                    npc.HP += random.Next(THIRTY_PERCENT, FIFTY_PERCENT);
+                }
+            }
+                NPCHealthBar.Value = npc.HP;
         }
+        private void Heal()
+        {
 
+        }
         private void RestButton_Click(object sender, RoutedEventArgs e)
         {
             const int MINHEALEDHP = 75;
@@ -127,6 +162,23 @@ namespace ThemedPC_FinalProject.Views
                 player.HP += random.Next(THIRTY_PERCENT, FIFTY_PERCENT);
             }
             HealthBar.Value = player.HP;
+            NPCTurn();
+            CheckWin();
+        }
+        private void CheckWin()
+        {
+            if (player.HP <= 0)
+            {
+                Winner winnerWindow = new Winner(npc);
+                winnerWindow.Show();
+                this.Close();
+            }
+            else if (npc.HP <= 0)
+            {
+                Winner winnerWindow = new Winner(player);
+                winnerWindow.Show();
+                this.Close();
+            }
         }
     }
 }
