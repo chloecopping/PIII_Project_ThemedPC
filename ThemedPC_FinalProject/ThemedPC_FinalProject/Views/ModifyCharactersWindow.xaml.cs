@@ -114,7 +114,6 @@ namespace ThemedPC_FinalProject.Views
                 error.AppendLine("Give the pokemon a default Physical Attack");
             }
 
-
             if (string.IsNullOrEmpty(txtSpecialAttack.Text))
             {
                 error.AppendLine("Give the pokemon a default Physical Attack");
@@ -129,6 +128,13 @@ namespace ThemedPC_FinalProject.Views
             {
                 error.AppendLine("Give the pokemon a default Physical Defense");
             }
+
+            if (string.IsNullOrEmpty(error.ToString()))
+            {
+                return true;
+            }
+
+            MessageBox.Show(error.ToString(), "Missing Elements !", MessageBoxButton.OK, MessageBoxImage.Error)
             return false;
             
         }
