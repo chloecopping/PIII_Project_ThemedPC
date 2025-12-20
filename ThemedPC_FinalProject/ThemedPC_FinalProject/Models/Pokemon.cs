@@ -184,6 +184,11 @@
                 }
             }
         }
+
+        public override string ToString()
+        {
+            return $"Name: {Name} Primary Type: {PrimaryType} Secondary Type: {SecondaryType} Front Image: {ImageFront} Back Image: {ImageBack} HP: {HP} Physical Attack: {PhysicalAttackStat} Special Attack: {SpecialAttackStat} Physical Defense: {PhysicalDefenseStat} Special Defense: {SpecialDefenseStat} Description: {Description}";
+        }
         public PokemonType PrimaryType
         {
             get
