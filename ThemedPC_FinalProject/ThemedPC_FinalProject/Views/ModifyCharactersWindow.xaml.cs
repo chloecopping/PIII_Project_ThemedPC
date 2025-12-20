@@ -1,10 +1,8 @@
-﻿using Microsoft.Win32;
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
+using System.IO;
 using System.Text;
 using System.Windows;
 using ThemedPC_FinalProject.Models;
-using ThemedPC_FinalProject.repo;
-using System.IO;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -17,10 +15,11 @@ namespace ThemedPC_FinalProject.Views
         public ModifyCharactersWindow(ObservableCollection<Pokemon> _pokemon)
         {
             InitializeComponent();
-            lbPokemon.ItemsSource = _pokemon;
+
+            //lbPokemon.ItemsSource = "../AppData/Pokemon.csv";
         }
 
-        private string _locationToSave = "../AppData/Pokemon.csv";
+        private string FilePath = "../AppData/Pokemon.csv";
         private int _saveCount;
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
         {
@@ -40,6 +39,20 @@ namespace ThemedPC_FinalProject.Views
             //    WritePokeToFile();
             //    _saveCount = _pokemon.Count();
             ////}
+            ///
+
+            try
+            {
+                string data = lbPokemon.ItemStringFormat;
+
+                File.WriteAllText(FilePath, data);
+
+                MessageBox.Show("Pokemon saved 😁");
+            }
+            catch (Exception)
+            {
+                MessageBox.Show("Pokemon could not be save 😔");
+            }
         }
 
         private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
@@ -54,6 +67,60 @@ namespace ThemedPC_FinalProject.Views
             //}
 
             //return string.Empty;
+
+        }
+
+        //private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
+        //{
+        //    File.WriteAllText(FilePath, string.Empty);
+        //}
+
+        private void Btn_CreateClicked(object sender, RoutedEventArgs e)
+        {
+            if (ValidateInput())
+            {
+
+               lbPokemon.Items.Add(MakePoke());
+
+            }
+        }
+
+        public Pokemon MakePoke()
+        {
+            if (cmbSecondaryType.SelectedValue is "None")
+            {
+                return new Pokemon
+                {
+                    Name = txtName.Name,
+                    ElementalType = new OneElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.SelectedValue.ToString())),
+                    SecondaryType = PokemonType.None,
+                    ImageFront = txtBackImgUrl.Text,
+                    ImageBack = txtBackImgUrl.Text,
+                    HP = int.Parse(txtHP.Text),
+                    PhysicalAttackStat = Double.Parse(txtPhysAttack.Text),
+                    SpecialAttackStat = Double.Parse(txtSpecialAttack.Text),
+                    PhysicalDefenseStat = Double.Parse(txtPhysDef.Text),
+                    SpecialDefenseStat = Double.Parse(txtSpecialDef.Text),
+
+                };
+            }
+            else
+            {
+                return new Pokemon
+                {
+                    Name = txtName.Name,
+                    ElementalType = new TwoElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.Text), (PokemonType)Enum.Parse(typeof(PokemonType), cmbSecondaryType.Text)),
+                    ImageFront = txtBackImgUrl.Text,
+                    ImageBack = txtBackImgUrl.Text,
+                    HP = int.Parse(txtHP.Text),
+                    PhysicalAttackStat = Double.Parse(txtPhysAttack.Text),
+                    SpecialAttackStat = Double.Parse(txtSpecialAttack.Text),
+                    PhysicalDefenseStat = Double.Parse(txtPhysDef.Text),
+                    SpecialDefenseStat = Double.Parse(txtSpecialDef.Text),
+                };
+            }
+
+//            pokemon.CSVData =  $"{txtName.Text.ToString()},{cmbPrimaryType.SelectedValue.ToString()},{cmbPrimaryType.SelectedValue.ToString()},{txtFrontImgUrl.Text},{txtBackImgUrl.Text},{txtHP.Text},{txtPhysAttack.Text},{txtSpecialAttack.Text},{txtPhysDef.Text},{txtSpecialDef.Text},{txtDescription.Text}";
 
         }
 
@@ -77,71 +144,73 @@ namespace ThemedPC_FinalProject.Views
         //    }
         //}
 
-        //private bool ValidateInput()
-        //{
-        //    StringBuilder error = new StringBuilder();
+        private bool ValidateInput()
+        {
+            StringBuilder error = new StringBuilder();
 
-        //    if (string.IsNullOrEmpty(txtPName.Text))
-        //    {
-        //        error.AppendLine("A pokemon needs a name 😡");
-        //    }
+            if (string.IsNullOrEmpty(txtName.Text))
+            {
+                error.AppendLine("A pokemon needs a name 😡");
+            }
 
-        //    if (string.IsNullOrEmpty(primaryType.Text))
-        //    {
-        //        error.AppendLine("A pokemon needs a type 😁");
-        //    }
+            if (string.IsNullOrEmpty(cmbPrimaryType.Text))
+            {
+                error.AppendLine("A pokemon needs a type 😁");
+            }
 
-        //    if (string.IsNullOrEmpty(secondaryType.Text))
-        //    {
-        //        error.AppendLine("A pokemon needs a type 😁");
-        //    }
+            if (string.IsNullOrEmpty(cmbSecondaryType.Text))
+            {
+                error.AppendLine("A pokemon needs a type 😁");
+            }
 
-        //    if (string.IsNullOrEmpty(txtFrontImgUrl.Text))
-        //    {
-        //        error.AppendLine("Please give the pokemon a body 🤣");
-        //    }
+            if (string.IsNullOrEmpty(txtFrontImgUrl.Text))
+            {
+                error.AppendLine("Please give the pokemon a body 🤣");
+            }
 
-        //    if (string.IsNullOrEmpty(txtBackImgUrl.Text))
-        //    {
-        //        error.AppendLine("Please give the pokemon a body 🤣");
-        //    }
+            if (string.IsNullOrEmpty(txtBackImgUrl.Text))
+            {
+                error.AppendLine("Please give the pokemon a body 🤣");
+            }
 
-        //    if (string.IsNullOrEmpty(txtDescription.Text))
-        //    {
-        //        error.AppendLine("Please explain the pokemon");
-        //    }
+            if (string.IsNullOrEmpty(txtDescription.Text))
+            {
+                error.AppendLine("Please explain the pokemon");
+            }
 
-        //    if (string.IsNullOrEmpty(txtHP.Text)){
-        //        error.AppendLine("Give the pokemon a default HP");
-        //    }
+            if (string.IsNullOrEmpty(txtHP.Text))
+            {
+                error.AppendLine("Give the pokemon a default HP");
+            }
 
-        //    if (string.IsNullOrEmpty(txtPhysAttack.Text)){
-        //        error.AppendLine("Give the pokemon a default Physical Attack");
-        //    }
+            if (string.IsNullOrEmpty(txtPhysAttack.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Attack");
+            }
 
-        //    if (string.IsNullOrEmpty(txtSpecialAttack.Text))
-        //    {
-        //        error.AppendLine("Give the pokemon a default Physical Attack");
-        //    }
+            if (string.IsNullOrEmpty(txtSpecialAttack.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Attack");
+            }
 
-        //    if (string.IsNullOrEmpty(txtPhysDef.Text))
-        //    {
-        //        error.AppendLine("Give the pokemon a default Physical Defense");
-        //    }
+            if (string.IsNullOrEmpty(txtPhysDef.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Defense");
+            }
 
-        //    if (string.IsNullOrEmpty(txtPhysDef.Text))
-        //    {
-        //        error.AppendLine("Give the pokemon a default Physical Defense");
-        //    }
+            if (string.IsNullOrEmpty(txtPhysDef.Text))
+            {
+                error.AppendLine("Give the pokemon a default Physical Defense");
+            }
 
-        //    if (string.IsNullOrEmpty(error.ToString()))
-        //    {
-        //        return true;
-        //    }
+            if (string.IsNullOrEmpty(error.ToString()))
+            {
+                return true;
+            }
 
-        //    MessageBox.Show(error.ToString(), "Missing Elements !", MessageBoxButton.OK, MessageBoxImage.Error);
-        //    return false;
+            MessageBox.Show(error.ToString(), "Missing Elements !", MessageBoxButton.OK, MessageBoxImage.Error);
+            return false;
 
-        //}
+        }
     }
 }

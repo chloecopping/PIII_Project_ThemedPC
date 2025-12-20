@@ -156,7 +156,7 @@
                     {
                         PokemonType primaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
-                        _pokemonType = new OneElementalType(primaryType);
+                        ElementalType = new OneElementalType(primaryType);
                         _secondaryType = PokemonType.None;
                     }
                     else
@@ -165,7 +165,7 @@
                         PokemonType secondaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
                         _secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
-                        _pokemonType = new TwoElementalType(primaryType, _secondaryType);
+                        ElementalType = new TwoElementalType(primaryType, _secondaryType);
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
@@ -195,6 +195,7 @@
             {
                 return _pokemonType.PrimaryType;
             }
+
         }
         public PokemonType SecondaryType
         {
@@ -203,6 +204,10 @@
                 if (_secondaryType is not PokemonType.None)
                     return _secondaryType;
                 return PokemonType.None;
+            }
+            set
+            {
+                _secondaryType = value;
             }
         }
         public Attack[] MoveSet
@@ -219,6 +224,17 @@
         public Pokemon Clone()
         {
             return (Pokemon)this.MemberwiseClone();
+        }
+        public OneElementalType ElementalType
+        {
+            get
+            {
+                return _pokemonType;
+            }
+            set
+            {
+                _pokemonType = value;
+            }
         }
         #endregion
 

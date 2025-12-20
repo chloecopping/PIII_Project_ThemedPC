@@ -35,10 +35,10 @@
         </Grid.ColumnDefinitions>
 
         <Label Content="Name:" Grid.Row="0" Grid.Column="0"/>
-        <TextBox x:Name="txtPName"  Grid.Row="0" Grid.Column="1" Width="100" />
+        <TextBox x:Name="txtName"  Grid.Row="0" Grid.Column="1" Width="100" />
 
         <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
-        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="primaryType">
+        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="cmbPrimaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -59,8 +59,9 @@
             <ComboBoxItem>Fairy</ComboBoxItem>
         </ComboBox>
 
+        
         <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
-        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="secondaryType">
+        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="cmbSecondaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
             <ComboBoxItem>Fire</ComboBoxItem>
             <ComboBoxItem>Water</ComboBoxItem>
@@ -122,12 +123,17 @@
                 <ColumnDefinition Width="auto"/>
             </Grid.ColumnDefinitions>
 
-            <Button Content="Save" Width="100" Grid.Column="0" Margin="200,0,20,0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
-            <Button Content="Clear All" Width="100" Grid.Column="1"/>
-        </Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
 
+            <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
+            <Button Content="Clear All" Width="100" Grid.Column="1" Grid.Row="0" Height="26" VerticalAlignment="Top"/>
+            <Button Content="Create Pokemon" Width="100" Grid.Column="2" Grid.Row="0" Click="Btn_CreateClicked"/>
+        </Grid>
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
-            <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0">
+            <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <Grid>
@@ -144,11 +150,9 @@
                                 <ColumnDefinition Width="auto"/>
                                 <ColumnDefinition Width="auto"/>
                             </Grid.ColumnDefinitions>
-                             
-                            
 
                             <Label Content="Name:" FontWeight="Bold"/>
-                            <Label Content="{Binding Name}" Grid.Column="0"/>
+                            <Label Content="{Binding Name}" Grid.Column="1"/>
 
                             <Label Content="Primary Type:" FontWeight="Bold"/>
                             <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
@@ -181,7 +185,7 @@
 
                             <Label Content="Special Defense:" FontWeight="Bold"/>
                             <Label Content="{Binding SpecialDefenseStat}" Grid.Column="10"/>
-                            
+
                         </Grid>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
