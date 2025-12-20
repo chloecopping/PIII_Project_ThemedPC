@@ -59,19 +59,6 @@ namespace ThemedPC_FinalProject.Views
             }
         }
 
-        private void Btn_CreateClicked(object sender, RoutedEventArgs e)
-        {
-            if (ValidateInput())
-            {
-                _pokemon.Add(GetPokemon());
-
-                lbPokemon.ItemsSource = _pokemon;
-                lbPokemon.Items.Refresh();
-
-                BtnClear_Clicked(sender, e);
-            }
-        }
-
         private bool ValidateInput()
         {
             StringBuilder error = new StringBuilder();
