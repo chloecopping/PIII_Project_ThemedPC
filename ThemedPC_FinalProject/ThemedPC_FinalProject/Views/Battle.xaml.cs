@@ -75,6 +75,7 @@ namespace ThemedPC_FinalProject.Views
         private void Attack2_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK2 = 1;
+            npc.HP -= AdjustAttack(npc, player, ATTACK2);
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
@@ -85,6 +86,7 @@ namespace ThemedPC_FinalProject.Views
         private void Attack3_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK3 = 2;
+            npc.HP -= AdjustAttack(npc, player, ATTACK3);
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
@@ -93,7 +95,8 @@ namespace ThemedPC_FinalProject.Views
 
         private void Attack4_Click(object sender, RoutedEventArgs e)
         {
-            const int ATTACK3 = 2;
+            const int ATTACK4 = 3;
+            npc.HP -= AdjustAttack(npc, player, ATTACK4);
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
@@ -132,7 +135,8 @@ namespace ThemedPC_FinalProject.Views
                     npc.HP += random.Next(THIRTY_PERCENT, FIFTY_PERCENT);
                 }
             }
-                NPCHealthBar.Value = npc.HP;
+            NPCHealthBar.Value = npc.HP;
+            HealthBar.Value = player.HP;
         }
         private void Heal()
         {
