@@ -5,8 +5,116 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ThemedPC_FinalProject.Views"
         mc:Ignorable="d"
-        Title="ModifyCharacterWindow2" Height="450" Width="800">
+        Title="ModifyCharacterWindow2" SizeToContent="WidthAndHeight">
     <Grid>
-        
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Content="Name:" Grid.Row="0" Grid.Column="0"/>
+        <TextBox x:Name="txtName"  Grid.Row="0" Grid.Column="1" Width="100" />
+
+        <Label Content="Primary Type:" Grid.Row="1" Grid.Column="0"/>
+        <ComboBox Grid.Row="1" Grid.Column="1" Width="100" x:Name="cmbPrimaryType">
+            <ComboBoxItem>Normal</ComboBoxItem>
+            <ComboBoxItem>Fire</ComboBoxItem>
+            <ComboBoxItem>Water</ComboBoxItem>
+            <ComboBoxItem>Electric</ComboBoxItem>
+            <ComboBoxItem>Grass</ComboBoxItem>
+            <ComboBoxItem>Ice</ComboBoxItem>
+            <ComboBoxItem>Fighting</ComboBoxItem>
+            <ComboBoxItem>Poison</ComboBoxItem>
+            <ComboBoxItem>Ground</ComboBoxItem>
+            <ComboBoxItem>Flying</ComboBoxItem>
+            <ComboBoxItem>Psychic</ComboBoxItem>
+            <ComboBoxItem>Bug</ComboBoxItem>
+            <ComboBoxItem>Rock</ComboBoxItem>
+            <ComboBoxItem>Ghost</ComboBoxItem>
+            <ComboBoxItem>Dragon</ComboBoxItem>
+            <ComboBoxItem>Dark</ComboBoxItem>
+            <ComboBoxItem>Steel</ComboBoxItem>
+            <ComboBoxItem>Fairy</ComboBoxItem>
+        </ComboBox>
+
+
+        <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
+        <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="cmbSecondaryType">
+            <ComboBoxItem>Normal</ComboBoxItem>
+            <ComboBoxItem>Fire</ComboBoxItem>
+            <ComboBoxItem>Water</ComboBoxItem>
+            <ComboBoxItem>Electric</ComboBoxItem>
+            <ComboBoxItem>Grass</ComboBoxItem>
+            <ComboBoxItem>Ice</ComboBoxItem>
+            <ComboBoxItem>Fighting</ComboBoxItem>
+            <ComboBoxItem>Poison</ComboBoxItem>
+            <ComboBoxItem>Ground</ComboBoxItem>
+            <ComboBoxItem>Flying</ComboBoxItem>
+            <ComboBoxItem>Psychic</ComboBoxItem>
+            <ComboBoxItem>Bug</ComboBoxItem>
+            <ComboBoxItem>Rock</ComboBoxItem>
+            <ComboBoxItem>Ghost</ComboBoxItem>
+            <ComboBoxItem>Dragon</ComboBoxItem>
+            <ComboBoxItem>Dark</ComboBoxItem>
+            <ComboBoxItem>Steel</ComboBoxItem>
+            <ComboBoxItem>Fairy</ComboBoxItem>
+            <ComboBoxItem>Fairy</ComboBoxItem>
+            <ComboBoxItem>None</ComboBoxItem>
+        </ComboBox>
+
+        <Label Content="Front Image Url:" Grid.Row="3" Grid.Column="0"/>
+        <TextBox x:Name="txtFrontImgUrl"  Grid.Row="3" Grid.Column="1" Width="100"/>
+
+        <Label Content="Back Image Url:" Grid.Row="4" Grid.Column="0"/>
+        <TextBox x:Name="txtBackImgUrl"  Grid.Row="4" Grid.Column="1" Width="100" />
+
+
+        <Label Content="Description:" Grid.Row="5" Grid.Column="0"/>
+        <TextBox x:Name="txtDescription"  Grid.Row="5" Grid.Column="1" Width="100" />
+
+        <Label Content="Stats:" Grid.Row="6" Margin="0 100 0 0"/>
+
+
+        <Label Content="HP:" Grid.Row="7" Grid.Column="0"/>
+        <TextBox x:Name="txtHP"  Grid.Row="7" Grid.Column="1" Width="100" />
+
+
+        <Label Content="Physical Attack:" Grid.Row="8" Grid.Column="0"/>
+        <TextBox x:Name="txtPhysAttack"  Grid.Row="8" Grid.Column="1" Width="100" />
+
+
+        <Label Content="Special Attack:" Grid.Row="9" Grid.Column="0"/>
+        <TextBox x:Name="txtSpecialAttack"  Grid.Row="9" Grid.Column="1" Width="100"/>
+
+
+        <Label Content="Physical Defense:" Grid.Row="10" Grid.Column="0"/>
+        <TextBox x:Name="txtPhysDef"  Grid.Row="10" Grid.Column="1" Width="100" />
+
+        <Label Content="Special Defense:" Grid.Row="11" Grid.Column="0"/>
+        <TextBox x:Name="txtSpecialDef"  Grid.Row="11" Grid.Column="1" Width="100"/>
+
+        <Button Content="Close" Grid.Row="12" Grid.Column="2"/>
     </Grid>
 </Window>
