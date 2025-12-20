@@ -10,7 +10,7 @@ namespace ThemedPC_FinalProject.Models
     {
         #region DataFields
         private string _name;
-        private PokemonType _type = PokemonType.Normal;
+        private PokemonType _type;
         private double _power;
         private string _statType;
         #endregion

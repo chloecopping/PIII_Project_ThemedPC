@@ -197,20 +197,20 @@
                 {
                     string[] pokemonInfo = value.Split(",");
                     Name = pokemonInfo[NAME];
-                    if (pokemonInfo[TYPE2] == "None")
+                    if (pokemonInfo[TYPE2] == "None") // Checks if a pokemon has two types or one
                     {
                         PokemonType primaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
-                        ElementalType = new OneElementalType(primaryType);
-                        _secondaryType = PokemonType.None;
+                        ElementalType = new OneElementalType(primaryType); // sets pokemon to one Type (that way it uses STAB/TypeAdvantage accordingly)
+                        SecondaryType = PokemonType.None;
                     }
                     else
                     {
                         PokemonType primaryType = new PokemonType();
                         PokemonType secondaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
-                        _secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
-                        ElementalType = new TwoElementalType(primaryType, _secondaryType);
+                        SecondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
+                        ElementalType = new TwoElementalType(primaryType, _secondaryType); // sets pokemon to one Type (that way it uses STAB/TypeAdvantage accordingly)
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
@@ -229,11 +229,17 @@
                 }
             }
         }
-
+        /// <summary>
+        /// Returns a Pokemon but just as a string
+        /// </summary>
+        /// <returns></returns>
         public override string ToString()
         {
             return $"Name: {Name} Primary Type: {PrimaryType} Secondary Type: {SecondaryType} Front Image: {ImageFront} Back Image: {ImageBack} HP: {HP} Physical Attack: {PhysicalAttackStat} Special Attack: {SpecialAttackStat} Physical Defense: {PhysicalDefenseStat} Special Defense: {SpecialDefenseStat} Description: {Description}";
         }
+        /// <summary>
+        /// Property for primarytype of a pokemon
+        /// </summary>
         public PokemonType PrimaryType
         {
             get
@@ -242,6 +248,9 @@
             }
 
         }
+        /// <summary>
+        /// Property of a secondary type of a pokemon
+        /// </summary>
         public PokemonType SecondaryType
         {
             get
@@ -255,6 +264,9 @@
                 _secondaryType = value;
             }
         }
+        /// <summary>
+        /// List of 4 attacks of a pokemon
+        /// </summary>
         public Attack[] MoveSet
         {
             get
@@ -266,10 +278,17 @@
                 _moveset = value;
             }
         }
+        /// <summary>
+        /// Clones a pokemon object
+        /// </summary>
+        /// <returns></returns>
         public Pokemon Clone()
         {
             return (Pokemon)this.MemberwiseClone();
         }
+        /// <summary>
+        /// Property for the type of class the pokemon is
+        /// </summary>
         public OneElementalType ElementalType
         {
             get
