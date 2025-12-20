@@ -16,7 +16,7 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            lbPokemon.ItemsSource = "../AppData/Pokemon.csv";
+            //lbPokemon.ItemsSource = "../AppData/Pokemon.csv";
         }
 
         private string FilePath = "../AppData/Pokemon.csv";
@@ -80,7 +80,7 @@ namespace ThemedPC_FinalProject.Views
             if (ValidateInput())
             {
 
-                MakePoke();
+               lbPokemon.Items.Add(MakePoke());
 
             }
         }
@@ -109,8 +109,7 @@ namespace ThemedPC_FinalProject.Views
                 return new Pokemon
                 {
                     Name = txtName.Name,
-                    ElementalType = new TwoElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.SelectedValue.ToString()), (PokemonType)Enum.Parse(typeof(PokemonType), cmbSecondaryType.SelectedValue.ToString())),
-                    SecondaryType = PokemonType.None,
+                    ElementalType = new TwoElementalType((PokemonType)Enum.Parse(typeof(PokemonType), cmbPrimaryType.Text), (PokemonType)Enum.Parse(typeof(PokemonType), cmbSecondaryType.Text)),
                     ImageFront = txtBackImgUrl.Text,
                     ImageBack = txtBackImgUrl.Text,
                     HP = int.Parse(txtHP.Text),
