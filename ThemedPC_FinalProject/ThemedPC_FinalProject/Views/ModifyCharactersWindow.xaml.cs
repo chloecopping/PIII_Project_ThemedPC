@@ -42,15 +42,20 @@ namespace ThemedPC_FinalProject.Views
             ////}
         }
 
-       /* private string lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
-            StringBuilder info = new StringBuilder();
+            //string info = string.Empty;
 
-            for (int index = 0; index < _pokemon.Count; index++)
-            {
-                Pokemon player = _pokemon[index];
-            }
-        }*/
+            //for (int index = 0; index < _pokemon.Count; index++)
+            //{
+            //    Pokemon player = _pokemon[index];
+
+            //    return player.ToString();
+            //}
+
+            //return string.Empty;
+
+        }
 
         //private void WritePokeToFile()
         //{
