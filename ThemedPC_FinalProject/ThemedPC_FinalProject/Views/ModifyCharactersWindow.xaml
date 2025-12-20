@@ -127,7 +127,7 @@
         </Grid>
 
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
-            <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0">
+            <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200" MaxWidth="400">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <Grid>

@@ -57,6 +57,11 @@ namespace ThemedPC_FinalProject.Views
 
         }
 
+        private void lbPokemon_Scroll(object sender, System.Windows.Controls.Primitives.ScrollEventArgs e)
+        {
+
+        }
+
         //private void WritePokeToFile()
         //{
         //    try
