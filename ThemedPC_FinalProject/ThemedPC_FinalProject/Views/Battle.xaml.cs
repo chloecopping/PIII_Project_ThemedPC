@@ -1,20 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
-using ThemedPC_FinalProject.Views;
-using ThemedPC_FinalProject.repo;
+﻿using System.Windows;
 using ThemedPC_FinalProject.Models;
-using System.Security.Cryptography.Pkcs;
 
 namespace ThemedPC_FinalProject.Views
 {
@@ -70,13 +55,16 @@ namespace ThemedPC_FinalProject.Views
         }
         private int AdjustAttack(Pokemon defender, Pokemon offender, int attack)
         {
-            defender.HP -= (int)offender.TakeDamage();
+            if (offender.MoveSet[attack].StatType == "PhysicalAttack")
+                defender.HP = defender.HP - (int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.PhysicalDefenseStat / 20));
+            else
+                defender.HP = defender.HP - (int)(defender.TakeDamage(offender.MoveSet[attack], offender) - (defender.SpecialDefenseStat / 20));
             return defender.HP;
         }
         private void Attack1_Click(object sender, RoutedEventArgs e)
         {
             const int ATTACK1 = 0;
-            NPCHealthBar.DataContext = AdjustAttack(npc,player,ATTACK1);
+            NPCHealthBar.DataContext = AdjustAttack(npc, player, ATTACK1);
         }
 
         private void Attack2_Click(object sender, RoutedEventArgs e)
