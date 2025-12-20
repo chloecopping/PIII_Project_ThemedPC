@@ -17,9 +17,11 @@ namespace ThemedPC_FinalProject.Views
         public ModifyCharactersWindow(ObservableCollection<Pokemon> _pokemon)
         {
             InitializeComponent();
+
+            lbPokemon.ItemsSource = "../AppData/Pokemon";
         }
 
-        private string _locationToSave = "../AppData/Pokemon.csv";
+        private string FilePath = "../AppData/Pokemon.csv";
         private int _saveCount;
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
         {
@@ -39,6 +41,20 @@ namespace ThemedPC_FinalProject.Views
             //    WritePokeToFile();
             //    _saveCount = _pokemon.Count();
             ////}
+            ///
+
+            try
+            {
+                string data = lbPokemon.ItemStringFormat;
+
+                File.WriteAllText(FilePath, data);
+
+                MessageBox.Show("Pokemon saved 😁");
+            }
+            catch (Exception)
+            {
+                MessageBox.Show("Pokemon could not be save 😔");
+            }
         }
 
         private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
