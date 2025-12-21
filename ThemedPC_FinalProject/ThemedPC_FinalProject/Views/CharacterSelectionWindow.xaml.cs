@@ -23,7 +23,8 @@ namespace ThemedPC_FinalProject
                 _pokemon.Add(pokemon);
             }
 
-            lbPlayPoke.Items = "./AppData/CustomPokemon.csv";
+            lbPlayPoke.ItemsSource = "./AppData/Pokemon.csv";
+
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
         private ObservableCollection<Attack> _attack = new ObservableCollection<Attack>();

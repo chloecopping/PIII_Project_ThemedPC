@@ -9,6 +9,8 @@ namespace ThemedPC_FinalProject.Views
     /// <summary>
     /// Interaction logic for ModifyCharactersWindow.xaml
     /// </summary>
+    /// 
+
     public partial class ModifyCharactersWindow : Window
     {
 
@@ -16,13 +18,14 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            //foreach (Pokemon pokemon in _pokemon)
-            //{
-            //    lbPokemon.Items.Add(pokemon);
-            //}
+            foreach (Pokemon pokemon in _pokemon)
+            {
+                lbPokemon.Items.Add(pokemon);
+            }
         }
 
-        private string FilePath = "./AppData/CustomPokemon.csv";
+
+        private string FilePath = "./AppData/Pokemon.csv";
         private int _saveCount;
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
         { 
@@ -36,6 +39,9 @@ namespace ThemedPC_FinalProject.Views
                 }
 
                 MessageBox.Show("Pokemon saved 😁");
+
+                CharacterSelectionWindow characterSelectionWindow = new CharacterSelectionWindow();
+                this.Close();
             }
             catch (Exception)
             {
