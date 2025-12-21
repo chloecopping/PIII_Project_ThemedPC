@@ -15,6 +15,9 @@ namespace ThemedPC_FinalProject.Models
         private string _statType;
         #endregion
         #region Properties & Methods
+        /// <summary>
+        /// Property for a name of an attack
+        /// </summary>
         public string Name
         {
             get
@@ -26,6 +29,9 @@ namespace ThemedPC_FinalProject.Models
                 _name = value;
             }
         }
+        /// <summary>
+        /// Property for a type of attack
+        /// </summary>
         public PokemonType Type
         {
             get
@@ -37,6 +43,9 @@ namespace ThemedPC_FinalProject.Models
                 _type = value;
             }
         }
+        /// <summary>
+        /// Property for a power of an attack
+        /// </summary>
         public double Power
         {
             get
@@ -48,6 +57,9 @@ namespace ThemedPC_FinalProject.Models
                 _power = value;
             }
         }
+        /// <summary>
+        /// Property for the StatType of a Pokemon
+        /// </summary>
         public string StatType
         {
             get
@@ -59,6 +71,9 @@ namespace ThemedPC_FinalProject.Models
                 _statType = value;
             }
         }
+        /// <summary>
+        /// Sets the attack properties from a comma-separated values (CSV) string.
+        /// </summary>
         public string CSVData
         {
             set

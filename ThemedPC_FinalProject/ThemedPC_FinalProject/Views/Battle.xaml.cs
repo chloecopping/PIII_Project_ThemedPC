@@ -140,7 +140,6 @@ namespace ThemedPC_FinalProject.Views
                     npc.HP += random.Next(THIRTY_PERCENT, FIFTY_PERCENT);
                 }
             }
-            NPCHealthBar.Value = npc.HP;
             HealthBar.Value = player.HP;
         }
         private void RestButton_Click(object sender, RoutedEventArgs e)
