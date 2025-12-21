@@ -20,7 +20,10 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharacterWindow2 : Window
     {
-
+        /// <summary>
+        /// Resets Values in ModifyCharacterWindow
+        /// </summary>
+        /// <param name="pokemon"></param>
         public ModifyCharacterWindow2(Pokemon pokemon)
         {
             InitializeComponent();
@@ -33,13 +36,14 @@ namespace ThemedPC_FinalProject.Views
             this.DataContext = pokemon;
         }
         /// <summary>
-        /// marks changes have been saved
+        /// marks changes have been saved and returns to ModifyCharacterWindow
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
         private void Btn_CloseClicked(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("Changes have been saved");
+            this.Close();
         }
     }
 }
