@@ -18,10 +18,10 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            foreach (Pokemon pokemon in _pokemon)
-            {
-                lbPokemon.Items.Add(pokemon);
-            }
+            //foreach (Pokemon pokemon in _pokemon)
+            //{
+            //    lbPokemon.Items.Add(pokemon);
+            //}
         }
 
 
