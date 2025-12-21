@@ -16,7 +16,6 @@ namespace ThemedPC_FinalProject
     {
         public CharacterSelectionWindow()
         {
-            int checkIndex = 0;
             InitializeComponent();
             foreach (Attack attack in Data.SeedAttacks())
             {
@@ -26,13 +25,17 @@ namespace ThemedPC_FinalProject
             {
                 _pokemon.Add(pokemon);
             }
-
+            // adds pokemon and attacks to a data field
             lbPlayPoke.ItemsSource = "./AppData/Pokemon.csv";
 
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
         private ObservableCollection<Attack> _attack = new ObservableCollection<Attack>();
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon1(object sender, RoutedEventArgs e)
         {
             const int Index = 0;
@@ -48,6 +51,15 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
+        /// <summary>
+        /// gets a pokemon and attacks for player
+        /// </summary>
+        /// <param name="attack1"></param>
+        /// <param name="attack2"></param>
+        /// <param name="attack3"></param>
+        /// <param name="attack4"></param>
+        /// <param name="pokemonNumber"></param>
+        /// <returns></returns>
         private Pokemon GetPlayerPokemon(int attack1, int attack2, int attack3, int attack4, int pokemonNumber)
         {
             Pokemon player = _pokemon[pokemonNumber].Clone();
@@ -57,6 +69,14 @@ namespace ThemedPC_FinalProject
             player.MoveSet[attack4] = GetRandomAttack();
             return player;
         }
+        /// <summary>
+        /// gets random for npc Attacks/Pokemon
+        /// </summary>
+        /// <param name="attack1"></param>
+        /// <param name="attack2"></param>
+        /// <param name="attack3"></param>
+        /// <param name="attack4"></param>
+        /// <returns></returns>
         private Pokemon GetRandomPokemonAll(int attack1, int attack2, int attack3, int attack4)
         {
             Pokemon NPC = GetRandomPokemon();
@@ -67,6 +87,11 @@ namespace ThemedPC_FinalProject
 
             return NPC;
         }
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon2(object sender, RoutedEventArgs e)
         {
             const int Index = 1;
@@ -82,7 +107,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon3(object sender, RoutedEventArgs e)
         {
             const int Index = 3;
@@ -98,7 +127,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon4(object sender, RoutedEventArgs e)
         {
             const int Index = 3;
@@ -114,7 +147,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon5(object sender, RoutedEventArgs e)
         {
             const int Index = 4;
@@ -130,7 +167,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon6(object sender, RoutedEventArgs e)
         {
             const int Index = 5;
@@ -146,7 +187,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon7(object sender, RoutedEventArgs e)
         {
             const int Index = 6;
@@ -162,7 +207,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon8(object sender, RoutedEventArgs e)
         {
             const int Index = 7;
@@ -178,7 +227,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon9(object sender, RoutedEventArgs e)
         {
             const int Index = 8;
@@ -194,7 +247,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon10(object sender, RoutedEventArgs e)
         {
             const int Index = 9;
@@ -210,7 +267,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon11(object sender, RoutedEventArgs e)
         {
             const int Index = 10;
@@ -226,7 +287,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon12(object sender, RoutedEventArgs e)
         {
             const int Index = 11;
@@ -242,7 +307,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon13(object sender, RoutedEventArgs e)
         {
             const int Index = 12;
@@ -258,7 +327,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon14(object sender, RoutedEventArgs e)
         {
             const int Index = 13;
@@ -274,7 +347,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon15(object sender, RoutedEventArgs e)
         {
             const int Index = 14;
@@ -290,7 +367,11 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
-
+        /// <summary>
+        /// initiates battle with chosen pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_ClickPokemon16(object sender, RoutedEventArgs e)
         {
             const int Index = 15;
@@ -306,18 +387,27 @@ namespace ThemedPC_FinalProject
             NPC = null;
             this.Close();
         }
+        // retrieves a random pokemon
         private Pokemon GetRandomPokemon()
         {
             Random random = new Random();
             Pokemon NPC = _pokemon[random.Next(0, _pokemon.Count)].Clone();
             return NPC;
         }
+        /// <summary>
+        /// opens menu to modify pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_AddClicked(object sender, RoutedEventArgs e)
         {
             ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow(_pokemon);
             modifyCharactersWindow.Show();
         }
-
+        /// <summary>
+        /// Retrieves random attack
+        /// </summary>
+        /// <returns></returns>
         public Attack GetRandomAttack()
         {
             Random random = new Random();

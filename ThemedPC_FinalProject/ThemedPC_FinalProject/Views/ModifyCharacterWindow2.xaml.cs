@@ -29,10 +29,14 @@ namespace ThemedPC_FinalProject.Views
             cmbSecondaryType.Items.Clear();
             cmbPrimaryType.ItemsSource = Enum.GetValues(typeof(PokemonType));
             cmbSecondaryType.ItemsSource = Enum.GetValues(typeof(PokemonType));
-
+            // sets data to pokemon
             this.DataContext = pokemon;
         }
-
+        /// <summary>
+        /// marks changes have been saved
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_CloseClicked(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("Changes have been saved");

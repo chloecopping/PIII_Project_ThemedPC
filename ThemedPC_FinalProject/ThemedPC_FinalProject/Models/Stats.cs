@@ -14,6 +14,9 @@ namespace ThemedPC_FinalProject.Models
         private static int _losses;
         #endregion
         #region Properties & Methods
+        /// <summary>
+        /// Property for number of wins
+        /// </summary>
         public static int Wins
         {
             get
@@ -25,6 +28,9 @@ namespace ThemedPC_FinalProject.Models
                 _wins = value;
             }
         }
+        /// <summary>
+        /// Property for number of losses
+        /// </summary>
         public static int Losses
         {
             get
@@ -36,6 +42,9 @@ namespace ThemedPC_FinalProject.Models
                 _losses = value;
             }
         }
+        /// <summary>
+        /// Gets or sets the win and loss statistics as a comma-separated values (CSV) string.
+        /// </summary>
         public static string CSVData
         {
             get
@@ -56,6 +65,7 @@ namespace ThemedPC_FinalProject.Models
                     throw new Exception($"Error: {e.Message}");
                 }
             }
+            // if the CSV file never changes from the one we created, it should never fail unless it corrupts/deleted
             #endregion
 
         }
