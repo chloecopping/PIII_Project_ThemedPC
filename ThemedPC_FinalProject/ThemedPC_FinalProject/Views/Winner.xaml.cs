@@ -35,6 +35,7 @@ namespace ThemedPC_FinalProject.Views
         {
             MainWindow mainWindow = new MainWindow();
             mainWindow.Show();
+            this.Close();
         }
         private void WriteToStatFile()
         {

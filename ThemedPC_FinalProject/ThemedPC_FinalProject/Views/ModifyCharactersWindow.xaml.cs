@@ -16,39 +16,24 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            foreach (Pokemon pokemon in _pokemon)
-            {
-                lbPokemon.Items.Add(pokemon);
-            }
+            //foreach (Pokemon pokemon in _pokemon)
+            //{
+            //    lbPokemon.Items.Add(pokemon);
+            //}
         }
 
-        private string FilePath = "../AppData/Pokemon.csv";
+        private string FilePath = "./AppData/CustomPokemon.csv";
         private int _saveCount;
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
-        {
-            ////if (string.IsNullOrEmpty(_locationToSave))
-            ////{
-            ////    SaveFileDialog saveFileDialog = new SaveFileDialog();
-            ////    saveFileDialog.Filter = "CSV File | *.csv";
-
-            ////    if (saveFileDialog.ShowDialog() == true)
-            ////    {
-            ////        _locationToSave = saveFileDialog.FileName;
-            ////    }
-            ////}
-
-            ////if (!string.IsNullOrEmpty(_locationToSave))
-            ////{
-            //    WritePokeToFile();
-            //    _saveCount = _pokemon.Count();
-            ////}
-            ///
-
+        { 
             try
             {
-                string data = lbPokemon.ItemStringFormat;
 
-                File.WriteAllText(FilePath, data);
+                lbPokemon.Items.Refresh();
+                foreach (Pokemon poke in lbPokemon.Items)
+                {
+                    File.AppendAllText(FilePath, $"{poke.Name},{poke.PrimaryType},{poke.SecondaryType},{poke.ImageFront},{poke.ImageBack},{poke.HP},{poke.PhysicalAttackStat},{poke.SpecialAttackStat},{poke.PhysicalDefenseStat},{poke.SpecialAttackStat},{poke.Description}");
+                }
 
                 MessageBox.Show("Pokemon saved 😁");
             }
@@ -57,12 +42,6 @@ namespace ThemedPC_FinalProject.Views
                 MessageBox.Show("Pokemon could not be save 😔");
             }
         }
-
-
-        //private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
-        //{
-        //    File.WriteAllText(FilePath, string.Empty);
-        //}
 
         private void Btn_CreateClicked(object sender, RoutedEventArgs e)
         {
@@ -110,29 +89,7 @@ namespace ThemedPC_FinalProject.Views
                 };
             }
 
-            //            pokemon.CSVData =  $"{txtName.Text.ToString()},{cmbPrimaryType.SelectedValue.ToString()},{cmbPrimaryType.SelectedValue.ToString()},{txtFrontImgUrl.Text},{txtBackImgUrl.Text},{txtHP.Text},{txtPhysAttack.Text},{txtSpecialAttack.Text},{txtPhysDef.Text},{txtSpecialDef.Text},{txtDescription.Text}";
-
         }
-
-        //private void WritePokeToFile()
-        //{
-        //    try
-        //    {
-        //        if (ValidateInput())
-        //        {
-        //           StringBuilder allPoke = new StringBuilder();
-
-        //           foreach (Pokemon pokemon in _pokemon)
-        //               allPoke.Append(pokemon.CSVData);
-
-        //           File.WriteAllText(_locationToSave, allPoke.ToString());
-        //        }
-        //    }
-        //    catch (Exception) 
-        //    {
-        //        MessageBox.Show("Error saving data");
-        //    }
-        //}
 
         private bool ValidateInput()
         {

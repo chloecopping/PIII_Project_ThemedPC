@@ -59,7 +59,7 @@
             <ComboBoxItem>Fairy</ComboBoxItem>
         </ComboBox>
 
-        
+
         <Label Content="Secondary Type:" Grid.Row="2" Grid.Column="0"/>
         <ComboBox Grid.Row="2" Grid.Column="1"  Width="100" x:Name="cmbSecondaryType">
             <ComboBoxItem>Normal</ComboBoxItem>
@@ -128,7 +128,7 @@
                 <RowDefinition Height="auto"/>
             </Grid.RowDefinitions>
 
-            <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Height="26" Click="Btn_SaveClicked" VerticalAlignment="Top"/>
+            <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Click="Btn_SaveClicked"/>
             <Button Content="Clear All" Width="100" Grid.Column="1" Grid.Row="0" Height="26" VerticalAlignment="Top"/>
             <Button Content="Create Pokemon" Width="100" Grid.Column="2" Grid.Row="0" Click="Btn_CreateClicked"/>
         </Grid>
@@ -136,20 +136,20 @@
             <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200" SelectionChanged="lbPokemon_SelectionChanged" >
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                            <Grid>
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                    <ColumnDefinition Width="auto"/>
-                                </Grid.ColumnDefinitions>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                            </Grid.ColumnDefinitions>
 
                             <TextBlock>
 
@@ -194,6 +194,7 @@
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
+
         </Grid>
     </Grid>
 </Window>

@@ -22,6 +22,8 @@ namespace ThemedPC_FinalProject
             {
                 _pokemon.Add(pokemon);
             }
+
+            lbPlayPoke.Items = "./AppData/CustomPokemon.csv";
         }
         private ObservableCollection<Pokemon> _pokemon = new ObservableCollection<Pokemon>();
         private ObservableCollection<Attack> _attack = new ObservableCollection<Attack>();
@@ -166,5 +168,6 @@ namespace ThemedPC_FinalProject
             return attack;
 
         }
+
     }
 }
