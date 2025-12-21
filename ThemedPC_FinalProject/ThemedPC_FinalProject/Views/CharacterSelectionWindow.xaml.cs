@@ -1,8 +1,5 @@
 ﻿using System.Collections.ObjectModel;
-using System.Numerics;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Media;
 using ThemedPC_FinalProject.Models;
 using ThemedPC_FinalProject.repo;
 using ThemedPC_FinalProject.Views;
@@ -399,10 +396,11 @@ namespace ThemedPC_FinalProject
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        private void Btn_AddClicked(object sender, RoutedEventArgs e)
+        private void Btn_CreatePokemonClicked(object sender, RoutedEventArgs e)
         {
             ModifyCharactersWindow modifyCharactersWindow = new ModifyCharactersWindow(_pokemon);
             modifyCharactersWindow.Show();
+            this.Close();
         }
         /// <summary>
         /// Retrieves random attack

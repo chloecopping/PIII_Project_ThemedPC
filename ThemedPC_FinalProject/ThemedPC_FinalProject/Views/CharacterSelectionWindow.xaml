@@ -23,7 +23,7 @@
         </Grid.ColumnDefinitions>
 
         <!-- Add New Character (link to ModifyCharacterWindow) -->
-        <Button Margin="10 232 0 102" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_AddClicked"
+        <Button Margin="10 232 0 102" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_CreatePokemonClicked"
                 Background="#00B7C7" BorderBrush="Transparent">
             <Image Source="/Images/AddPokeBtn.png" Width="150"/>
         </Button>

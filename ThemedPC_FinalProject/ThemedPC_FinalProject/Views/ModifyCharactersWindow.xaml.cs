@@ -46,6 +46,7 @@ namespace ThemedPC_FinalProject.Views
                 MessageBox.Show("Pokemon saved 😁");
 
                 CharacterSelectionWindow characterSelectionWindow = new CharacterSelectionWindow();
+                characterSelectionWindow.Show();
                 this.Close();
             }
             catch (Exception)

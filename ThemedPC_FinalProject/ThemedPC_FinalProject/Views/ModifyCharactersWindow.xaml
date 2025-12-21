@@ -131,7 +131,7 @@
             </Grid.RowDefinitions>
 
             <!-- Character Modification Buttons -->
-            <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Click="Btn_SaveClicked" Grid.RowSpan="2"/>
+            <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Click="Btn_SaveClicked" Grid.RowSpan="2" Height="20" VerticalAlignment="Top"/>
             <TextBlock Text="*Double Click After Opening Modify Window To Delete Pokemon" Grid.Row="0" Height="26" VerticalAlignment="Top" Margin="4 -38 14 0" Grid.ColumnSpan="2" Grid.Column="2"/>
             <Button Content="Create Pokemon" Width="100" Grid.Column="3" Grid.Row="0" Click="Btn_CreateClicked" Margin="33 0 34 0" Grid.RowSpan="2"/>
         </Grid>
