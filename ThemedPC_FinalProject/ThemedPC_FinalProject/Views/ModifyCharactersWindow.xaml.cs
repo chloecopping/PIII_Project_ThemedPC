@@ -196,5 +196,10 @@ namespace ThemedPC_FinalProject.Views
                 modifyWindow.ShowDialog();
             }
         }
+
+        private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
+        {
+            lbPokemon.Items.Clear();
+        }
     }
 }
