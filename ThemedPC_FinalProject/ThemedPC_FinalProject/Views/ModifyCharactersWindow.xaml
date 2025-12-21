@@ -132,10 +132,15 @@
 
             <!-- Character Modification Buttons -->
             <Button Content="Save" Width="100" Grid.Column="0" Grid.Row="0" Click="Btn_SaveClicked" Grid.RowSpan="2" Height="20" VerticalAlignment="Top"/>
-            <TextBlock Text="*Double Click After Opening Modify Window To Delete Pokemon" Grid.Row="0" Height="26" VerticalAlignment="Top" Margin="4 -38 14 0" Grid.ColumnSpan="2" Grid.Column="2"/>
             <Button Content="Create Pokemon" Width="100" Grid.Column="3" Grid.Row="0" Click="Btn_CreateClicked" Margin="33 0 34 0" Grid.RowSpan="2"/>
+
+            <!-- Delete Specifications-->
+            <TextBlock Text="*Double Click After Opening Modify Window To Delete Pokemon." Grid.Row="0" Height="26" Margin="4 -38 14 0" Grid.ColumnSpan="2" Grid.Column="2"/>
         </Grid>
-        
+
+        <!-- Modify Specifications -->
+        <TextBlock Text="To Modify a created Pokemon click on it's row." Grid.Row="0" Grid.Column="2"/>
+
         <!--- ListBox, Display Formated Character Info-->
         <Grid Grid.Row="6" Grid.Column="2" Margin="100 0 0 0">
             <ListBox x:Name ="lbPokemon" Margin="0 -116 0 0" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200" SelectionChanged="lbPokemon_SelectionChanged" MouseDoubleClick="Delete_MouseDoubleClick">
