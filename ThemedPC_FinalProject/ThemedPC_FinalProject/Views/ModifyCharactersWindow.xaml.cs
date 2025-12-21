@@ -175,17 +175,6 @@ namespace ThemedPC_FinalProject.Views
 
         }
 
-        private void lbPokemon_MouseDoubleClick(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
-        {
-            Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;
-
-            if(modifyCharacter != null)
-            {
-                ModifyCharacterWindow2 modifyWindow = new ModifyCharacterWindow2(modifyCharacter);
-                modifyWindow.ShowDialog();
-            }
-        }
-
         private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;
@@ -197,7 +186,7 @@ namespace ThemedPC_FinalProject.Views
             }
         }
 
-        private void Btn_DeleteClicked(object sender, RoutedEventArgs e)
+        private void Delete_MouseDoubleClick(object sender, RoutedEventArgs e)
         {
             lbPokemon.Items.Remove(lbPokemon.SelectedItem);
         }
