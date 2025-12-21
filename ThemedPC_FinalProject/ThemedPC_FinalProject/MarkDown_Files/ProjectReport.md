@@ -43,10 +43,10 @@ Stats stores the players Wins/Losses
 
 ### Contributions 
 
-Chloe: Did all the UI elements and implementing buttons.
+Chloe: Did all the UI elements and implementing buttons and some backend.
 
 William: Created all classes and helped implement some UI elements that needed more of a backend approach.
-Focused on the UI for Battle since it contains Majority of the logic
+Focused on the UI for Battle and Winner since it contains Majority of the logic
 
 Both: Feedback when asked.
 
@@ -57,7 +57,12 @@ None
 
 ### App Snapshots
 
-**TODO**
+![Image](../Images/AppSnapshots/Screenshot-2025-12-20-222141.png)
+![Image](../Images/AppSnapshots/Screenshot-2025-12-20-222439.png)
+![Image](../Images/AppSnapshots/Screenshot-2025-12-20-222520.png)
+![Image](../Images/AppSnapshots/Screenshot-2025-12-20-222752.png)
+![Image](../Images/AppSnapshots/Screenshot-2025-12-20-222835.png)
+![Image](../Images/AppSnapshots/Screenshot-2025-12-20-222913.png)
 
 ### Future Work
 
