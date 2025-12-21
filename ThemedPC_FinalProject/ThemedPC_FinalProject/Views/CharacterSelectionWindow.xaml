@@ -112,5 +112,70 @@
 
         </Grid>
 
+        <Grid Grid.Column="2" Width="200">
+            <ListBox x:Name ="lbPlayPoke" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                                <ColumnDefinition Width="auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <TextBlock>
+
+                   <Label Content="Name:" FontWeight="Bold" Grid.Column="0"/>
+                   <Label Content="{Binding Name}" Grid.Column="1"/>
+
+                   <Label Content="Primary Type:" FontWeight="Bold"/>
+                   <Label Content="{Binding PrimaryType}" Grid.Column="1"/>
+
+                   <Label Content="Secondary Type:" FontWeight="Bold"/>
+                   <Label Content="{Binding SecondaryType}" Grid.Column="2"/>
+
+                   <Label Content="Front Image Url:" FontWeight="Bold"/>
+                   <Label Content="{Binding ImageFront}" Grid.Column="3"/>
+
+                   <Label Content="Back Image Url:"  FontWeight="Bold"/>
+                   <Label Content="{Binding ImageBack}" Grid.Column="4"/>
+
+                   <Label Content="Description:" FontWeight="Bold"/>
+                   <Label Content="{Binding Description}" Grid.Column="5"/>
+
+                   <Label Content="Stats:" FontWeight="Bold"/>
+
+                   <Label Content="HP:" FontWeight="Bold"/>
+                   <Label Content="{Binding HP}" Grid.Column="6"/>
+
+                   <Label Content="Physical Attack:" FontWeight="Bold"/>
+                   <Label Content="{Binding PhysicalAttackStat}" Grid.Column="7"/>
+
+                   <Label Content="Special Attack:" FontWeight="Bold"/>
+                   <Label Content="{Binding SpecialAttackStat}" Grid.Column="8"/>
+
+                   <Label Content="Physical Defens:" FontWeight="Bold"/>
+                   <Label Content="{Binding PhysicalDefenseStat}" Grid.Column="9"/>
+
+                   <Label Content="Special Defense:" FontWeight="Bold"/>
+                   <Label Content="{Binding SpecialDefenseStat}" Grid.Column="10"/>
+
+                            </TextBlock>
+
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+
+        </Grid>
+        
     </Grid>
 </Window>
