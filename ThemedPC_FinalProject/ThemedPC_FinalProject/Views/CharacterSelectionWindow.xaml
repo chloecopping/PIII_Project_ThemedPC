@@ -22,13 +22,12 @@
             <ColumnDefinition Width="auto"/>
         </Grid.ColumnDefinitions>
 
-        <Button Margin="10,232,0,102" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_AddClicked"
+        <!-- Add New Character (link to ModifyCharacterWindow) -->
+        <Button Margin="10 232 0 102" Grid.Row="0" Grid.Column="0" HorizontalAlignment="Left" Click="Btn_AddClicked"
                 Background="#00B7C7" BorderBrush="Transparent">
             <Image Source="/Images/AddPokeBtn.png" Width="150"/>
         </Button>
         
-        <Button Content="Load" Margin="10, 0, 0, 0" Height="25" Width="40" Grid.Row="0"/>
-
         <Grid Grid.Column="1" Margin="100,0, 0, 0" x:Name="PokemonGrid">
             <Grid.RowDefinitions>
                 <RowDefinition Height="auto"/>
@@ -45,6 +44,7 @@
             </Grid.ColumnDefinitions>
 
 
+            <!-- Pick Default Character to Play With -->
             <Button Height="90" Width="90" Grid.Column="0" Grid.Row="0" HorizontalAlignment="Right" Click="Btn_ClickPokemon1"
                     x:Name="Snorlax"
                     x:Uid="0">
@@ -112,6 +112,7 @@
 
         </Grid>
 
+        <!-- Display Custom Pokemon -->
         <Grid Grid.Column="2" Width="200">
             <ListBox x:Name ="lbPlayPoke" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200">
                 <ListBox.ItemTemplate>

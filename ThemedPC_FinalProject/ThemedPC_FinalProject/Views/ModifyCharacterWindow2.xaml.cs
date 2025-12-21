@@ -20,6 +20,7 @@ namespace ThemedPC_FinalProject.Views
     /// </summary>
     public partial class ModifyCharacterWindow2 : Window
     {
+
         public ModifyCharacterWindow2(Pokemon pokemon)
         {
             InitializeComponent();
