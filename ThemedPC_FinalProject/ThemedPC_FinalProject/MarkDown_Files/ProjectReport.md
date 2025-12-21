@@ -53,13 +53,22 @@ Both: Feedback when asked.
 
 ### App Setup
 
+None
+
 ### App Snapshots
 
 **TODO**
 
 ### Future Work
 
-**TODO**
+### UI: 
+Modifiying chracters and seecting characters could be a lot more 
+dynamic but we were running out time to implement it.
+
+### Classes 
+
+Using a simpler approach. The code was more complicated then it should
+have been, but it was too late to delete it.
 
 ### Appendix A: Team Contract
 

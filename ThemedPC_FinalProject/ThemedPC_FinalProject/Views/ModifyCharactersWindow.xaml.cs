@@ -18,11 +18,10 @@ namespace ThemedPC_FinalProject.Views
         {
             InitializeComponent();
 
-            foreach (Pokemon pokemon in _pokemon)
-            {
-                lbPokemon.Items.Add(pokemon);
-            }
-            // adds pokemon to a list
+            //foreach (Pokemon pokemon in _pokemon)
+            //{
+            //    lbPokemon.Items.Add(pokemon);
+            //}
         }
 
 
@@ -190,26 +189,7 @@ namespace ThemedPC_FinalProject.Views
             return false;
 
         }
-        /// <summary>
-        /// opens window to modify a character
-        /// </summary>
-        /// <param name="sender"></param>
-        /// <param name="e"></param>
-        private void lbPokemon_MouseDoubleClick(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
-        {
-            Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;
 
-            if(modifyCharacter != null)
-            {
-                ModifyCharacterWindow2 modifyWindow = new ModifyCharacterWindow2(modifyCharacter);
-                modifyWindow.ShowDialog();
-            }
-        }
-        /// <summary>
-        /// changes selection of a pokemon
-        /// </summary>
-        /// <param name="sender"></param>
-        /// <param name="e"></param>
         private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;
@@ -219,6 +199,11 @@ namespace ThemedPC_FinalProject.Views
                 ModifyCharacterWindow2 modifyWindow = new ModifyCharacterWindow2(modifyCharacter);
                 modifyWindow.ShowDialog();
             }
+        }
+
+        private void Delete_MouseDoubleClick(object sender, RoutedEventArgs e)
+        {
+            lbPokemon.Items.Remove(lbPokemon.SelectedItem);
         }
     }
 }
