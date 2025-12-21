@@ -35,6 +35,7 @@ namespace ThemedPC_FinalProject.Views
             }
         }
         private void Btn_FightClicked(object sender, RoutedEventArgs e)
+        
         {
             AttackButton.Visibility = Visibility.Collapsed;
             RestButton.Visibility = Visibility.Collapsed;
@@ -72,6 +73,7 @@ namespace ThemedPC_FinalProject.Views
             const int ATTACK1 = 0;
             npc.HP -= AdjustAttack(npc, player, ATTACK1);
             NPCHealthBar.Value = npc.HP;
+            HealthBar.Value = player.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
             CheckWin();
@@ -84,6 +86,8 @@ namespace ThemedPC_FinalProject.Views
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
+            NPCHealthBar.Value = npc.HP;
+            HealthBar.Value = player.HP;
             CheckWin();
 
         }
@@ -92,9 +96,9 @@ namespace ThemedPC_FinalProject.Views
         {
             const int ATTACK3 = 2;
             npc.HP -= AdjustAttack(npc, player, ATTACK3);
-            NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
+            NPCHealthBar.Value = npc.HP;
             CheckWin();
         }
 
@@ -140,8 +144,6 @@ namespace ThemedPC_FinalProject.Views
                     npc.HP += random.Next(THIRTY_PERCENT, FIFTY_PERCENT);
                 }
             }
-            NPCHealthBar.Value = npc.HP;
-            HealthBar.Value = player.HP;
         }
         private void RestButton_Click(object sender, RoutedEventArgs e)
         {

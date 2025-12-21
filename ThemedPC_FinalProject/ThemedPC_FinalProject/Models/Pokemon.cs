@@ -20,6 +20,9 @@
         const int MAX_ATTACKS = 4;
         #endregion
         #region Properties & Methods
+        /// <summary>
+        /// Propert for a Name of a Pokemon
+        /// </summary>
         public string Name
         {
             get
@@ -31,6 +34,9 @@
                 _name = value;
             }
         }
+        /// <summary>
+        /// Property for HP of a pokemon
+        /// </summary>
         public int HP
         {
             get
@@ -39,9 +45,13 @@
             }
             set
             {
-                _hp = value;
+                if (value >= 0)
+                    _hp = value;
             }
         }
+        /// <summary>
+        /// Physical Attack Stat of a pokemon
+        /// </summary>
         public double PhysicalAttackStat
         {
             get
@@ -50,9 +60,13 @@
             }
             set
             {
-                _physicalAttackStat = value;
+                if (value >= 0)
+                    _physicalAttackStat = value;
             }
         }
+        /// <summary>
+        /// Special Attack Stat of a pokemon
+        /// </summary>
         public double SpecialAttackStat
         {
             get
@@ -61,9 +75,13 @@
             }
             set
             {
+                if (value >= 0)
                 _specialAttackStat = value;
             }
         }
+        /// <summary>
+        /// Physical Defense Stat of a pokemon
+        /// </summary>
         public double PhysicalDefenseStat
         {
             get
@@ -72,10 +90,14 @@
             }
             set
             {
-                _physicalDefenseStat = value;
+                if (value >= 0)
+                    _physicalDefenseStat = value;
             }
 
         }
+        /// <summary>
+        /// Special Defense Stat of a pokemon
+        /// </summary>
         public double SpecialDefenseStat
         {
             get
@@ -84,9 +106,13 @@
             }
             set
             {
-                _specialDefenseStat = value;
+                if (value >= 0)
+                    _specialDefenseStat = value;
             }
         }
+        /// <summary>
+        /// Front of an Image for a pokemon
+        /// </summary>
         public string ImageFront
         {
             get
@@ -98,6 +124,9 @@
                 _imageFront = value;
             }
         }
+        /// <summary>
+        /// back of an image for a pokemon
+        /// </summary>
         public string ImageBack
         {
             get
@@ -109,6 +138,9 @@
                 _imageBack = value;
             }
         }
+        /// <summary>
+        /// Pokedex Description of an image
+        /// </summary>
         public string Description
         {
             get
@@ -128,16 +160,29 @@
             }
             set
             {
-                _maxHP = value;
+                if (value >= 0)
+                    _maxHP = value;
             }
         }
         public double TakeDamage(Attack attack, Pokemon opponent)
         {
+            const int ADJUST_ATTACK = 10;
+            double attackTotal;
             if (attack.StatType == "PhysicalAttack")
-                return _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / 10;
+                attackTotal = _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / ADJUST_ATTACK;
             else
-                return _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / 10;
+                attackTotal = _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.SpecialAttackStat) / ADJUST_ATTACK;
+
+            if (attackTotal < 0)
+                attackTotal = 0;
+            return attackTotal;
+
+            // returns the total damage done to a pokemon using its STAB, advantage, the attack's power and the pokemon's attack Stat
+            // if an attack results in an negative
         }
+        /// <summary>
+        /// Gets or sets the Pokémon data as a comma-separated values (CSV) string.
+        /// </summary>
         public string CSVData
         {
             get
@@ -152,20 +197,20 @@
                 {
                     string[] pokemonInfo = value.Split(",");
                     Name = pokemonInfo[NAME];
-                    if (pokemonInfo[TYPE2] == "None")
+                    if (pokemonInfo[TYPE2] == "None") // Checks if a pokemon has two types or one
                     {
                         PokemonType primaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
-                        ElementalType = new OneElementalType(primaryType);
-                        _secondaryType = PokemonType.None;
+                        ElementalType = new OneElementalType(primaryType); // sets pokemon to one Type (that way it uses STAB/TypeAdvantage accordingly)
+                        SecondaryType = PokemonType.None;
                     }
                     else
                     {
                         PokemonType primaryType = new PokemonType();
                         PokemonType secondaryType = new PokemonType();
                         primaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE1]);
-                        _secondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
-                        ElementalType = new TwoElementalType(primaryType, _secondaryType);
+                        SecondaryType = (PokemonType)Enum.Parse(typeof(PokemonType), pokemonInfo[TYPE2]);
+                        ElementalType = new TwoElementalType(primaryType, _secondaryType); // sets pokemon to one Type (that way it uses STAB/TypeAdvantage accordingly)
                     }
                     ImageFront = pokemonInfo[IMAGEFRONT];
                     ImageBack = pokemonInfo[IMAGEBACK];
@@ -184,11 +229,17 @@
                 }
             }
         }
-
+        /// <summary>
+        /// Returns a Pokemon but just as a string
+        /// </summary>
+        /// <returns></returns>
         public override string ToString()
         {
             return $"Name: {Name} Primary Type: {PrimaryType} Secondary Type: {SecondaryType} Front Image: {ImageFront} Back Image: {ImageBack} HP: {HP} Physical Attack: {PhysicalAttackStat} Special Attack: {SpecialAttackStat} Physical Defense: {PhysicalDefenseStat} Special Defense: {SpecialDefenseStat} Description: {Description}";
         }
+        /// <summary>
+        /// Property for primarytype of a pokemon
+        /// </summary>
         public PokemonType PrimaryType
         {
             get
@@ -197,6 +248,9 @@
             }
 
         }
+        /// <summary>
+        /// Property of a secondary type of a pokemon
+        /// </summary>
         public PokemonType SecondaryType
         {
             get
@@ -210,6 +264,9 @@
                 _secondaryType = value;
             }
         }
+        /// <summary>
+        /// List of 4 attacks of a pokemon
+        /// </summary>
         public Attack[] MoveSet
         {
             get
@@ -221,10 +278,17 @@
                 _moveset = value;
             }
         }
+        /// <summary>
+        /// Clones a pokemon object
+        /// </summary>
+        /// <returns></returns>
         public Pokemon Clone()
         {
             return (Pokemon)this.MemberwiseClone();
         }
+        /// <summary>
+        /// Property for the type of class the pokemon is
+        /// </summary>
         public OneElementalType ElementalType
         {
             get

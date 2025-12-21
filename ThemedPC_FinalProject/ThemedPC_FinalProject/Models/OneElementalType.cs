@@ -74,21 +74,23 @@ namespace ThemedPC_FinalProject.Models
         /// <returns>double</returns>
         public virtual double STAB(PokemonType attackType, PokemonType primarytype, PokemonType secondaryType)
         {
+            //STAB stands for Same Type Attack Bonus
             const double REUGULAR_ATTACK = 1;
             const double BONUS_ATTACK = 1.5;
 
-            if (attackType == primarytype)
+            if (attackType == primarytype) // if the attack's type matches the pokemon's type it receives a bonus attack
             {
-                return BONUS_ATTACK;
+                return BONUS_ATTACK; // returns 1.5
             }
-            return REUGULAR_ATTACK;
+            return REUGULAR_ATTACK; // returns 1
         }
         /// <summary>
         /// Checks if the opposing Pokemon is weak against an attack
         /// </summary>
         /// <param name="attackType"></param>
         /// <returns>double</returns>
-        public virtual double TypeAdvantage(PokemonType attackType)
+        public virtual double 
+            TypeAdvantage(PokemonType attackType)
         {
             return AdvantageChart[(int)attackType,(int)PrimaryType];
             // Example if the attack if Fire and the player is Grass, it returns 2 for 2x damage
@@ -126,6 +128,10 @@ namespace ThemedPC_FinalProject.Models
         }
         #endregion
         #region Constructor
+        /// <summary>
+        /// Instance of OneElementalType
+        /// </summary>
+        /// <param name="type"></param>
         public OneElementalType(PokemonType type)
         {
             PrimaryType = type;
