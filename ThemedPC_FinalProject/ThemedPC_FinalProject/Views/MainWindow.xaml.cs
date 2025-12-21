@@ -22,7 +22,11 @@ namespace ThemedPC_FinalProject
         {
             InitializeComponent();
         }
-
+        /// <summary>
+        /// opens character window
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_PlayClicked(object sender, RoutedEventArgs e)
         {
             CharacterSelectionWindow characterSelectionWindow = new CharacterSelectionWindow();

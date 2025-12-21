@@ -22,17 +22,23 @@ namespace ThemedPC_FinalProject.Views
             {
                 lbPokemon.Items.Add(pokemon);
             }
+            // adds pokemon to a list
         }
 
 
         private string FilePath = "./AppData/Pokemon.csv";
         private int _saveCount;
+        /// <summary>
+        /// Saves pokemon to CSV file
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_SaveClicked(object sender, RoutedEventArgs e)
         { 
             try
             {
 
-                lbPokemon.Items.Refresh();
+                lbPokemon.Items.Refresh(); //refreshes page
                 foreach (Pokemon poke in lbPokemon.Items)
                 {
                     File.AppendAllText(FilePath, $"{poke.Name},{poke.PrimaryType},{poke.SecondaryType},{poke.ImageFront},{poke.ImageBack},{poke.HP},{poke.PhysicalAttackStat},{poke.SpecialAttackStat},{poke.PhysicalDefenseStat},{poke.SpecialAttackStat},{poke.Description}");
@@ -48,7 +54,11 @@ namespace ThemedPC_FinalProject.Views
                 MessageBox.Show("Pokemon could not be save 😔");
             }
         }
-
+        /// <summary>
+        /// Creates a pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Btn_CreateClicked(object sender, RoutedEventArgs e)
         {
             if (ValidateInput())
@@ -58,7 +68,10 @@ namespace ThemedPC_FinalProject.Views
 
             }
         }
-
+        /// <summary>
+        /// gets a pokemon from the attributes selected
+        /// </summary>
+        /// <returns>Pokemon</returns>
         public Pokemon MakePoke()
         {
             if (cmbSecondaryType.SelectedValue is "None")
@@ -96,7 +109,10 @@ namespace ThemedPC_FinalProject.Views
             }
 
         }
-
+        /// <summary>
+        /// Validates the input of a pokemon
+        /// </summary>
+        /// <returns></returns>
         private bool ValidateInput()
         {
             StringBuilder error = new StringBuilder();
@@ -174,7 +190,11 @@ namespace ThemedPC_FinalProject.Views
             return false;
 
         }
-
+        /// <summary>
+        /// opens window to modify a character
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void lbPokemon_MouseDoubleClick(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;
@@ -185,7 +205,11 @@ namespace ThemedPC_FinalProject.Views
                 modifyWindow.ShowDialog();
             }
         }
-
+        /// <summary>
+        /// changes selection of a pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void lbPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
         {
             Pokemon modifyCharacter = lbPokemon.SelectedItem as Pokemon;

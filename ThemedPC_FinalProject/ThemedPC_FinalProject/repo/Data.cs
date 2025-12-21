@@ -12,6 +12,11 @@ namespace ThemedPC_FinalProject.repo
     {
         private static string _pokemonFile = "./AppData/Pokemon.csv";
         private static string _attackFile = "./AppData/Attacks.csv";
+        /// <summary>
+        /// Fetches the pokemon from the CSV
+        /// </summary>
+        /// <returns></returns>
+        /// <exception cref="Exception"></exception>
         public static List<Pokemon> SeedPokemon()
         {
             List<Pokemon> everyPokemon = new List<Pokemon>();
@@ -19,6 +24,7 @@ namespace ThemedPC_FinalProject.repo
             {
                 try
                 {
+                    // loops for every pokemon in a CSV File
                     string[] allPokemon = File.ReadAllLines(_pokemonFile);
 
                     foreach (string pokemon in allPokemon) 
@@ -35,6 +41,7 @@ namespace ThemedPC_FinalProject.repo
         }
         public static List<Attack> SeedAttacks()
         {
+            // loops for every attack in a CSV File
             List<Attack> attacksList = new List<Attack>();
             if (File.Exists(_attackFile))
             {
