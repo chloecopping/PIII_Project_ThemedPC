@@ -73,9 +73,9 @@ namespace ThemedPC_FinalProject.Views
             const int ATTACK1 = 0;
             npc.HP -= AdjustAttack(npc, player, ATTACK1);
             NPCHealthBar.Value = npc.HP;
-            HealthBar.Value = player.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
+            HealthBar.Value = player.HP;
             CheckWin();
         }
 
@@ -86,7 +86,6 @@ namespace ThemedPC_FinalProject.Views
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
-            NPCHealthBar.Value = npc.HP;
             HealthBar.Value = player.HP;
             CheckWin();
 
@@ -96,9 +95,10 @@ namespace ThemedPC_FinalProject.Views
         {
             const int ATTACK3 = 2;
             npc.HP -= AdjustAttack(npc, player, ATTACK3);
+            NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
-            NPCHealthBar.Value = npc.HP;
+            HealthBar.Value = player.HP;
             CheckWin();
         }
 
@@ -109,6 +109,7 @@ namespace ThemedPC_FinalProject.Views
             NPCHealthBar.Value = npc.HP;
             Btn_ReturnClick(sender, e);
             NPCTurn();
+            HealthBar.Value = player.HP;
             CheckWin();
         }
         private void NPCTurn()

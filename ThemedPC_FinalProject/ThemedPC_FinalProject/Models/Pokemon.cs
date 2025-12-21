@@ -45,7 +45,6 @@
             }
             set
             {
-                if (value >= 0)
                     _hp = value;
             }
         }
@@ -172,9 +171,6 @@
                 attackTotal = _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.PhysicalAttackStat) / ADJUST_ATTACK;
             else
                 attackTotal = _pokemonType.STAB(attack.Type, opponent.PrimaryType, opponent.SecondaryType) * _pokemonType.TypeAdvantage(attack.Type) * (attack.Power + opponent.SpecialAttackStat) / ADJUST_ATTACK;
-
-            if (attackTotal < 0)
-                attackTotal = 0;
             return attackTotal;
 
             // returns the total damage done to a pokemon using its STAB, advantage, the attack's power and the pokemon's attack Stat
