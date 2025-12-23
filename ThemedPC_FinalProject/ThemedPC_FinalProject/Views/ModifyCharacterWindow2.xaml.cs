@@ -13,6 +13,15 @@ using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
 
+//===========================================================================================
+/// Author: Chloe Copping & William Domingue - Fraser
+// Date: December 2025
+// 
+// Project: Final Project/  ModifyCharactersWindow2.xaml.cs
+// Description:
+//             Interaction logic for ModifyCharactersWindow2.xaml
+//============================================================================================
+
 namespace ThemedPC_FinalProject.Views
 {
     /// <summary>

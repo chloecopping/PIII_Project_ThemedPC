@@ -4,6 +4,14 @@ using ThemedPC_FinalProject.Models;
 using ThemedPC_FinalProject.repo;
 using ThemedPC_FinalProject.Views;
 
+//===========================================================================================
+/// Author: Chloe Copping & William Domingue - Fraser
+// Date: December 2025
+// 
+// Project: Final Project/ CharacterSelectionWindow.xaml.cs
+// Description:
+//             Interaction logic for CharacterSelectionWindow.xaml
+//============================================================================================
 namespace ThemedPC_FinalProject
 {
     /// <summary>

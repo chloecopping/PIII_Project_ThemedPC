@@ -4,6 +4,16 @@ using System.Text;
 using System.Windows;
 using ThemedPC_FinalProject.Models;
 
+//===========================================================================================
+/// Author: Chloe Copping & William Domingue - Fraser
+// Date: December 2025
+// 
+// Project: Final Project/  ModifyCharactersWindow.xaml.cs
+// Description:
+//             Interaction logic for ModifyCharactersWindow.xaml
+//============================================================================================
+
+
 namespace ThemedPC_FinalProject.Views
 {
     /// <summary>

@@ -11,6 +11,16 @@ using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
 using ThemedPC_FinalProject.repo;
 
+
+//===========================================================================================
+/// Author: Chloe Copping & William Domingue - Fraser
+// Date: December 2025
+// 
+// Project: Final Project/ MainWindow.xaml.cs
+// Description:
+//             Interaction logic for MainWindow.xaml
+//============================================================================================
+
 namespace ThemedPC_FinalProject
 {
     /// <summary>

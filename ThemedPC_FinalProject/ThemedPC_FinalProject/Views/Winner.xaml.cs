@@ -14,6 +14,16 @@ using System.Windows.Shapes;
 using ThemedPC_FinalProject.Models;
 using System.IO;
 
+
+//===========================================================================================
+/// Author: Chloe Copping & William Domingue - Fraser
+// Date: December 2025
+// 
+// Project: Final Project/  Winner.xaml.cs
+// Description:
+//             Interaction logic for Winner.xaml
+//============================================================================================
+
 namespace ThemedPC_FinalProject.Views
 {
     /// <summary>
