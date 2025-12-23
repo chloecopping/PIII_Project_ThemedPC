@@ -414,5 +414,32 @@ namespace ThemedPC_FinalProject
 
         }
 
+        /// <summary>
+        /// Allows user to play with custom pokemon
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        private void lbPlayPokemon_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+        {
+            Pokemon player = lbPlayPoke.SelectedItem as Pokemon;
+
+            if (player != null)
+            {
+                const int ATTACK_ONE = 0;
+                const int ATTACK_TWO = 1;
+                const int ATTACK_THREE = 2;
+                const int ATTACK_FOUR = 3;
+                Pokemon NPC = GetRandomPokemonAll(ATTACK_ONE, ATTACK_TWO, ATTACK_THREE, ATTACK_FOUR);
+                Battle battleWindow = new Battle(player, NPC);
+                battleWindow.Show();
+                player = null;
+                NPC = null;
+                this.Close();
+            }
+            else
+            {
+                MessageBox.Show("Cannot play with nothing");
+            }
+        }
     }
 }

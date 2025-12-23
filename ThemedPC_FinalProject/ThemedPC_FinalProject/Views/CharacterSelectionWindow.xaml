@@ -114,7 +114,7 @@
 
         <!-- Display Custom Pokemon -->
         <Grid Grid.Column="2" Width="200">
-            <ListBox x:Name ="lbPlayPoke" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200">
+            <ListBox x:Name ="lbPlayPoke" ScrollViewer.HorizontalScrollBarVisibility="Visible" ScrollViewer.VerticalScrollBarVisibility="Visible" MaxHeight="200" SelectionChanged="lbPlayPokemon_SelectionChanged" >
                 <ListBox.ItemTemplate>
                     <DataTemplate>
                         <Grid>
