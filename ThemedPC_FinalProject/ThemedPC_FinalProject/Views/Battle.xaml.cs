@@ -17,6 +17,11 @@ namespace ThemedPC_FinalProject.Views
     {
         private Pokemon player = null;
         private Pokemon npc = null;
+        /// <summary>
+        /// instance of a battle window
+        /// </summary>
+        /// <param name="p1"></param>
+        /// <param name="p2"></param>
         public Battle(Pokemon p1, Pokemon p2)
         {
             InitializeComponent();

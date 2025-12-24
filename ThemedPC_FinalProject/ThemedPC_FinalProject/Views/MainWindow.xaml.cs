@@ -28,6 +28,9 @@ namespace ThemedPC_FinalProject
     /// </summary>
     public partial class MainWindow : Window
     {
+        /// <summary>
+        /// Instance of MainWindow
+        /// </summary>
         public MainWindow()
         {
             InitializeComponent();

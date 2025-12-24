@@ -32,6 +32,10 @@ namespace ThemedPC_FinalProject.Views
     public partial class Winner : Window
     {
         private string _saveLocation = "./AppData/Stats.csv";
+        /// <summary>
+        /// Instance of Winner window
+        /// </summary>
+        /// <param name="winningPokemon"></param>
         public Winner(Pokemon winningPokemon)
         {
             InitializeComponent();

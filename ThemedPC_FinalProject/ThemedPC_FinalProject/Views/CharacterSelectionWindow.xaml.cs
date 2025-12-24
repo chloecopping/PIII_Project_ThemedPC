@@ -19,6 +19,9 @@ namespace ThemedPC_FinalProject
     /// </summary>
     public partial class CharacterSelectionWindow : Window
     {
+        /// <summary>
+        /// instance  of a character selection window
+        /// </summary>
         public CharacterSelectionWindow()
         {
             InitializeComponent();

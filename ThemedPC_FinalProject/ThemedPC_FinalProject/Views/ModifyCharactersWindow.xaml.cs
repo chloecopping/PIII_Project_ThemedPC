@@ -23,7 +23,10 @@ namespace ThemedPC_FinalProject.Views
 
     public partial class ModifyCharactersWindow : Window
     {
-
+        /// <summary>
+        /// instance of Modify Character Window
+        /// </summary>
+        /// <param name="_pokemon"></param>
         public ModifyCharactersWindow(ObservableCollection<Pokemon> _pokemon)
         {
             InitializeComponent();
