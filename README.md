@@ -1,9 +1,34 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/a_lH1U0K)
-# <div align='center'>(420-3P6-AB) Programming III <br>Fall 2025</div>
+# ⚡ ThemedPC — Pokémon Battle Arena
 
-## <div align='center'>Course Project - Details on Teams - Class Notebook </div>
+## 📖 About the Project
 
-### [Teams - Class Notebook](https://johnabbott.sharepoint.com/sites/F25-4203P6AB-00001/_layouts/15/Doc.aspx?sourcedoc={7446a5a5-3313-4b65-8c1b-06c946b5b11e}&action=edit&wd=target%28_Content%20Library%2FProject.one%7C58155daf-7e12-4eb6-acd0-da055f01ab30%2FInstructions%20V1.0%20%5BWorth%2010%25%5D%7C8120625c-0fbc-47b9-a605-e4e3e4109c83%2F%29&wdorigin=NavigationUrl)
-* **Worth**: 10%
-* 📅 **Due**: Check submission date on Teams - Class Notebook
-* 📥**Submission**: Submit through Github classroom
+ThemedPC is a turn-based Pokémon battle simulator for Windows, built in C# with WPF. You choose a Pokémon and battle a randomly selected computer opponent. Each turn you can **Fight** with one of four moves, **Rest** to heal, or **Run** to forfeit.
+
+**Who it's for:**
+- **Pokémon fans and casual players** get a quick, offline battle game with no setup. It keeps the core of a Pokémon battle (type advantages, attack power, and super effective vs. not very effective moves) but simplifies it so a match takes only a few minutes.
+- **Programming students** get a readable example of object-oriented design. Classes model the Pokémon and their types, and inheritance separates single- and dual-type Pokémon. The data is stored in plain CSV files, so the project is easy to study and extend.
+
+## 🎓 Purpose and Context
+
+This was the final course project for **Programming III (420-3P6-AB), Fall 2025** at John Abbott College, built for **Topic 4: Battle Arena Game**.
+
+The goal was to plan, design and build a complete desktop application using object-oriented programming, from planning documents and class diagrams through to a working, styled UI.
+
+**Team ThemedPC**
+- **Chloe Copping:** UI design, all windows and buttons, and some backend work
+- **William Domingue-Fraser:** class design and battle logic, plus the Battle and Winner screens
+
+## ✨ Other Details
+
+- **17 Pokémon** with sprites, stats and Pokédex entries, plus **48 moves** split into physical and special attacks
+- **All 18 types**, using a full type effectiveness chart (2×, 1×, 0.5× or 0× damage)
+- **Add, edit or delete Pokémon:** double-click a Pokémon to change its stats, types or description
+- **Win/loss tracking** that's saved between sessions
+- **CSV data:** Pokémon, moves, the type chart and stats are all stored in `AppData/`
+- **Sprites** come from [PokeAPI](https://github.com/PokeAPI/sprites), so an internet connection is needed for the images
+- **Built with:** C#, .NET 9, WPF and Visual Studio
+- **To run it:** open `ThemedPC_FinalProject/ThemedPC_FinalProject.sln` in Visual Studio 2022 or later and press **F5**
+
+---
+
+*A student project made for learning purposes. Pokémon and all related names are trademarks of Nintendo, Game Freak and The Pokémon Company. This project is not affiliated with or endorsed by them.*
